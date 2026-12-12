@@ -777,8 +777,20 @@
       ],
       "hypothesis": "1,000件超のカードを持つindex.html/calendar.htmlで初期レンダリング（レイアウト・ペイント）コストが下がり、特にスマホでの表示速度・INPが改善して、Core Web Vitals評価と訪問時の直帰抑制に寄与するはず。",
       "verify_after": "2026-11-19",
-      "result": "",
+      "result": "変化なし: 2026-12-12 08:09時点のGA4スナップショット（過去7日間）もセッション0件・ページビュー0件で、効果は測定不能。validate_site.pyは全項目通過しサイト破損なし。",
       "commit": "bae5859b52a7a593839872f5f529dd1501dc5280"
+    },
+    {
+      "date": "2026-12-12 08:12",
+      "analysis": "GA4スナップショット（過去7日、2026-12-12 08:09取得）はセッション0件・ページビュー0件で、データ不十分期が継続。前回entry（2026-11-16 content-visibility）はverify_after経過のため「変化なし」と記録。event_jsonld()を確認すると、startDate/endDateが日付のみで、祭りデータの約半数（time_startがHH:MM形式の537件）が持つ開始・終了時刻が構造化データに反映されていなかった（過去の学習記録に時刻付与の改善は無し）。",
+      "action": "scripts/generate_html.py に _jsonld_time() ヘルパー（厳密なHH:MM形式のみ許可し「不明」「頃」「日没」等は除外）と import re を追加し、event_jsonld() で time_start が有効な祭りの startDate を 'YYYY-MM-DDTHH:MM:00+09:00'（JST）形式に、date_end と time_end も有効な場合は endDate も時刻付きにした（終了が開始より前になる場合は日付のみのまま）。表示HTMLは変更なし、JSON-LDのみ。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "Event構造化データに開始時刻とタイムゾーンが入ることで、Googleのイベントリッチリザルトで正確な開催時刻が表示可能になり（時刻欠落時の推奨警告も減る）、イベント検索での表示機会とクリック率の向上に寄与するはず。",
+      "verify_after": "2026-12-15",
+      "result": "",
+      "commit": "c5762d13780a6a6faff1f9815a3fd042ff127bee"
     }
   ]
 }
