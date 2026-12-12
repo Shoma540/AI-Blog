@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 07:31",
+  "last_updated": "2026-12-12 20:13",
   "festivals": [
     {
       "id": "festival_001",
@@ -68929,7 +68929,7 @@
       "trust_level": "中",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "year_comparison": {
         "changed": true,
@@ -68988,7 +68988,7 @@
       "trust_level": "中",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "year_comparison": {
         "changed": true,
@@ -69041,7 +69041,7 @@
       "trust_level": "低",
       "conflict_note": "⚠️ 矛盾：JapanTravelの2027年ページでは「2月上旬開催・会場は城北グラウンド」とあり、公式サイト（2月13日・14日／飯山城址公園）と異なる。公式情報を優先。",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "year_comparison": {
         "changed": true,
@@ -69093,7 +69093,7 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "year_comparison": {
         "changed": false,
@@ -69146,7 +69146,7 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "year_comparison": {
         "changed": false,
@@ -69157,6 +69157,166 @@
       "city": "函館市",
       "date_start": "2027-01-08",
       "date_end": "2027-01-30"
+    },
+    {
+      "id": "festival_1145",
+      "alternate_names": [
+        "国府宮はだか祭",
+        "尾張大國霊神社 儺追神事"
+      ],
+      "similar_name_warning": false,
+      "date_note": "毎年旧暦1月13日開催。2027年は2月19日（金）と民間ブログが記載（旧暦換算とも一致）。公式発表は未確認。",
+      "time_start": "15:00",
+      "time_end": "不明",
+      "rain_policy": "不明",
+      "organizer": "尾張大國霊神社（国府宮）",
+      "genre": [
+        "裸祭り",
+        "神事"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "奈良時代に起源をもつと伝わる儺追神事。裸男が神男に触れて厄を落とそうと押し合う。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "名鉄国府宮駅から徒歩約3分",
+      "official_url": "",
+      "sns_accounts": {
+        "instagram": ""
+      },
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://watabi.org/articles/konomiya-hadaka-matsuri-2027",
+          "site_name": "watabi",
+          "is_official": false,
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "url": "https://aichinow.pref.aichi.jp/events/detail/229/",
+          "site_name": "Aichi Now（愛知県公式観光サイト・2026年情報）",
+          "is_official": true,
+          "retrieved_date": "2026-12-12"
+        }
+      ],
+      "trust_level": "低",
+      "conflict_note": "",
+      "requires_check": true,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "name": "国府宮はだか祭（儺追神事）",
+      "prefecture": "愛知県",
+      "city": "稲沢市",
+      "date_start": "2027-02-19",
+      "date_end": "2027-02-19"
+    },
+    {
+      "id": "festival_1146",
+      "alternate_names": [
+        "湯沢犬っこまつり"
+      ],
+      "similar_name_warning": false,
+      "date_note": "毎年2月第2土曜とその翌日に開催。2027年日程はイベント情報サイト掲載（公式発表未確認）。",
+      "time_start": "18:00",
+      "time_end": "20:30",
+      "rain_policy": "不明",
+      "organizer": "犬っこまつり実行委員会（湯沢市観光物産協会内）",
+      "genre": [
+        "雪まつり",
+        "小正月行事"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "約400年前に始まったと伝わる小正月行事。米粉の犬っこや雪で作った犬っこ・お堂を飾り、厄除けを祈る。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "湯沢市総合体育館周辺（JR湯沢駅から徒歩圏）",
+      "official_url": "",
+      "sns_accounts": {
+        "instagram": ""
+      },
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.iwafu.com/en/events/1175361",
+          "site_name": "iwafu",
+          "is_official": false,
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "url": "https://rurubu.jp/andmore/spot/20001031",
+          "site_name": "るるぶ&more（開催傾向）",
+          "is_official": false,
+          "retrieved_date": "2026-12-12"
+        }
+      ],
+      "trust_level": "低",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "name": "犬っこまつり",
+      "prefecture": "秋田県",
+      "city": "湯沢市",
+      "date_start": "2027-02-13",
+      "date_end": "2027-02-14"
+    },
+    {
+      "id": "festival_1147",
+      "alternate_names": [
+        "飛騨古川 三寺まいり"
+      ],
+      "similar_name_warning": false,
+      "date_note": "毎年1月15日の伝統行事（岐阜県観光連盟記載）。2027年の時間・詳細は未発表。",
+      "time_start": "不明",
+      "time_end": "不明",
+      "rain_policy": "不明",
+      "organizer": "飛騨市観光協会ほか",
+      "genre": [
+        "伝統行事",
+        "ろうそく"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "親鸞聖人の遺徳をしのび、円光寺・真宗寺・本光寺の3寺を詣でる200年以上続く行事。瀬戸川沿いに千本ろうそくや雪像ろうそくが灯る。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "JR飛騨古川駅から徒歩約5分",
+      "official_url": "",
+      "sns_accounts": {
+        "instagram": ""
+      },
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.kankou-gifu.jp/event/1286/",
+          "site_name": "岐阜の旅ガイド（岐阜県観光連盟）",
+          "is_official": true,
+          "retrieved_date": "2026-12-12"
+        }
+      ],
+      "trust_level": "低",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "name": "三寺まいり",
+      "prefecture": "岐阜県",
+      "city": "飛騨市",
+      "date_start": "2027-01-15",
+      "date_end": "2027-01-15"
     }
   ]
 }
