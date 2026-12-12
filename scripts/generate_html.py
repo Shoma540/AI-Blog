@@ -1,6 +1,7 @@
 import html
 import json
 import os
+import re
 from datetime import datetime
 from urllib.parse import quote
 
@@ -583,6 +584,17 @@ def festival_card_html(f, img_path_prefix="", index=None):
 </div>"""
 
 
+def _jsonld_time(value):
+    """'HH:MM' 形式の妥当な時刻ならそのまま返し、それ以外（不明・頃・日没等）は None を返す。"""
+    if not isinstance(value, str) or not re.fullmatch(r'\d{2}:\d{2}', value):
+        return None
+    try:
+        datetime.strptime(value, '%H:%M')
+    except ValueError:
+        return None
+    return value
+
+
 def event_jsonld(festivals):
     """祭りリストから schema.org Event の構造化データ（JSON-LD）を生成する。
     startDateが無い/不正な祭りは対象外（Eventの必須項目のため）。
@@ -613,11 +625,20 @@ def event_jsonld(festivals):
                 },
             },
         }
+        start_time = _jsonld_time(f.get('time_start'))
+        if start_time:
+            event["startDate"] = f"{date_start}T{start_time}:00+09:00"
         date_end = f.get('date_end', '')
         if date_end and date_end != '不明':
             try:
                 datetime.strptime(date_end, '%Y-%m-%d')
                 event["endDate"] = date_end
+                end_time = _jsonld_time(f.get('time_end'))
+                if start_time and end_time:
+                    end_dt = f"{date_end}T{end_time}:00+09:00"
+                    # 終了が開始より前になる（日付またぎ等）場合は時刻を付けない
+                    if end_dt >= event["startDate"]:
+                        event["endDate"] = end_dt
             except ValueError:
                 pass
         history_desc = f.get('history_description', '')
