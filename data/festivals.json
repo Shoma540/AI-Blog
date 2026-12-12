@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-16 18:04",
+  "last_updated": "2026-12-12 07:31",
   "festivals": [
     {
       "id": "festival_001",
@@ -68571,7 +68571,7 @@
       "trust_level": "高",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "year_comparison": {
         "changed": false,
@@ -68632,7 +68632,7 @@
       "trust_level": "中",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "year_comparison": {
         "changed": false,
@@ -68685,7 +68685,7 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": true,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "year_comparison": {
         "changed": true,
@@ -68739,7 +68739,7 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": true,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "year_comparison": {
         "changed": true,
@@ -68809,7 +68809,7 @@
       "trust_level": "高",
       "conflict_note": "⚠️ 矛盾：入場料が媒体により異なる（大人1,800円／2,000円）。公式サイトで要確認。",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "year_comparison": {
         "changed": false,
@@ -68875,12 +68875,288 @@
       "trust_level": "高",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "year_comparison": {
         "changed": false,
         "details": ""
       }
+    },
+    {
+      "id": "festival_1140",
+      "alternate_names": [
+        "第51回弘前城雪燈籠まつり"
+      ],
+      "similar_name_warning": false,
+      "date_note": "2027年は2月10日〜14日の5日間（実務者委員会で実施計画案承認との報道）。点灯時間は未発表。大雪像のテーマは岩木山神社楼門。プロジェクションマッピング・雪の滑り台は今回実施しないとの報道。",
+      "time_start": "",
+      "time_end": "",
+      "rain_policy": "不明",
+      "organizer": "弘前城雪燈籠まつり運営委員会（弘前市・弘前観光コンベンション協会等）",
+      "genre": [
+        "雪まつり",
+        "ライトアップ"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "1977年に始まった冬の祭り。弘前公園内に雪燈籠やミニかまくらが並び、蓮池周辺にロウソクを灯したミニかまくらが並ぶ。2026年に第50回を迎えた。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "弘前公園（JR弘前駅からバス約15分）",
+      "official_url": "",
+      "sns_accounts": {
+        "instagram": ""
+      },
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://news.yahoo.co.jp/articles/021342f2191d072806486961f639c2b2ce812aca",
+          "site_name": "Yahoo!ニュース（ABA青森朝日放送）",
+          "is_official": false,
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "url": "https://watabi.org/articles/hirosaki-snow-lantern-festival-guide",
+          "site_name": "watabi",
+          "is_official": false,
+          "retrieved_date": "2026-12-12"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "year_comparison": {
+        "changed": true,
+        "details": "昨年：2026年2月6日〜11日（6日間） → 今年：2027年2月10日〜14日（5日間）"
+      },
+      "name": "弘前城雪燈籠まつり",
+      "prefecture": "青森県",
+      "city": "弘前市",
+      "date_start": "2027-02-10",
+      "date_end": "2027-02-14"
+    },
+    {
+      "id": "festival_1141",
+      "alternate_names": [
+        "第41回白川郷ライトアップ",
+        "白川郷ライトアップイベント"
+      ],
+      "similar_name_warning": false,
+      "date_note": "2027年1月11日・17日・24日・31日の全4回。完全事前予約制・入場チケット制（当日来場不可）。時間は17:30〜19:30とする情報あり（公式で要確認）。",
+      "time_start": "17:30",
+      "time_end": "19:30",
+      "rain_policy": "不明",
+      "organizer": "白川郷観光協会",
+      "genre": [
+        "ライトアップ"
+      ],
+      "scale": "その他",
+      "is_free": false,
+      "price": "入場は事前予約制（村内宿泊・指定駐車場予約・路線バス・ツアー等）。展望台は別途チケット要。料金詳細は公式で要確認",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "世界遺産・白川郷合掌造り集落を冬季にライトアップするイベント。2027年で第41回。",
+      "food_stalls": "不明",
+      "crowd_level": "非常に混雑（予約制で入場制限）",
+      "visitors": "不明",
+      "access": "白川郷（荻町集落）。高山・金沢・白川郷IC方面から。入場は予約手段に限る",
+      "official_url": "https://shirakawa-go.gr.jp/",
+      "sns_accounts": {
+        "instagram": ""
+      },
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.kankou-gifu.jp/event/detail_1287.html",
+          "site_name": "岐阜の旅ガイド（岐阜県観光連盟）",
+          "is_official": true,
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "url": "https://www.trvlogue.com/ja/shirakawa-go-light-up-tour-2027",
+          "site_name": "trvlogue",
+          "is_official": false,
+          "retrieved_date": "2026-12-12"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "year_comparison": {
+        "changed": true,
+        "details": "昨年：2026年1月12日・18日・25日・2月1日 → 今年：2027年1月11日・17日・24日・31日"
+      },
+      "name": "白川郷ライトアップ",
+      "prefecture": "岐阜県",
+      "city": "大野郡白川村",
+      "date_start": "2027-01-11",
+      "date_end": "2027-01-31"
+    },
+    {
+      "id": "festival_1142",
+      "alternate_names": [
+        "第44回いいやま雪まつり",
+        "飯山雪まつり"
+      ],
+      "similar_name_warning": false,
+      "date_note": "公式サイトで第44回は2027年2月13日（土）・14日（日）と告知。出店ブースは10:00〜16:00（予定）。",
+      "time_start": "",
+      "time_end": "",
+      "rain_policy": "不明",
+      "organizer": "いいやま雪まつり実行委員会",
+      "genre": [
+        "雪まつり"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "40年以上続く雪国・飯山の冬祭り。市民による雪像づくりで知られる。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "メイン会場：飯山城址公園（JR飯山駅から徒歩圏）",
+      "official_url": "https://www.isnowfes.org/",
+      "sns_accounts": {
+        "instagram": ""
+      },
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.isnowfes.org/",
+          "site_name": "いいやま雪まつり公式サイト",
+          "is_official": true,
+          "retrieved_date": "2026-12-12"
+        }
+      ],
+      "trust_level": "低",
+      "conflict_note": "⚠️ 矛盾：JapanTravelの2027年ページでは「2月上旬開催・会場は城北グラウンド」とあり、公式サイト（2月13日・14日／飯山城址公園）と異なる。公式情報を優先。",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "year_comparison": {
+        "changed": true,
+        "details": "昨年：2026年2月7日〜8日 → 今年：2027年2月13日〜14日"
+      },
+      "name": "いいやま雪まつり",
+      "prefecture": "長野県",
+      "city": "飯山市",
+      "date_start": "2027-02-13",
+      "date_end": "2027-02-14"
+    },
+    {
+      "id": "festival_1143",
+      "alternate_names": [
+        "湯沢冬花火"
+      ],
+      "similar_name_warning": false,
+      "date_note": "GALA湯沢スキー場での打ち上げは2027年1月23日（土）17:45頃から予定。天候等により変更の場合あり。湯沢町内の他ゲレンデの日程は未確認。",
+      "time_start": "17:45",
+      "time_end": "",
+      "rain_policy": "天候等により変更の場合あり",
+      "organizer": "不明（問い合わせ：GALA湯沢スキー場）",
+      "genre": [
+        "花火"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "上越新幹線GALA湯沢駅下車すぐ／越後湯沢駅からシャトルバス・タクシー約5分",
+      "official_url": "",
+      "sns_accounts": {
+        "instagram": ""
+      },
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://niigata-kankou.or.jp/event/detail_43856.html",
+          "site_name": "にいがた観光ナビ（新潟県観光協会）",
+          "is_official": true,
+          "retrieved_date": "2026-12-12"
+        }
+      ],
+      "trust_level": "低",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "year_comparison": {
+        "changed": false,
+        "details": ""
+      },
+      "name": "湯沢冬花火（GALA湯沢）",
+      "prefecture": "新潟県",
+      "city": "南魚沼郡湯沢町",
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23"
+    },
+    {
+      "id": "festival_1144",
+      "alternate_names": [
+        "Hakodate Winter Lights はこだて冬花火",
+        "湯の川温泉冬花火"
+      ],
+      "similar_name_warning": false,
+      "date_note": "2027年1月の毎週金・土曜日、計8回（1/8・9・15・16・22・23・29・30）。各日18:00から約10分間。",
+      "time_start": "18:00",
+      "time_end": "18:10",
+      "rain_policy": "不明",
+      "organizer": "Hakodate Winter Lights（函館ウィンターライツ）実行委員会",
+      "genre": [
+        "花火"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "函館市松倉川下流（湯の川温泉）から打ち上げ。市電湯の川温泉電停付近",
+      "official_url": "",
+      "sns_accounts": {
+        "instagram": ""
+      },
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.iwafu.com/jp/events/1173889",
+          "site_name": "iwafu",
+          "is_official": false,
+          "retrieved_date": "2026-12-12"
+        }
+      ],
+      "trust_level": "低",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "year_comparison": {
+        "changed": false,
+        "details": ""
+      },
+      "name": "はこだて冬花火（湯の川温泉）",
+      "prefecture": "北海道",
+      "city": "函館市",
+      "date_start": "2027-01-08",
+      "date_end": "2027-01-30"
     }
   ]
 }
