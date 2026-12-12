@@ -791,6 +791,18 @@
       "verify_after": "2026-12-15",
       "result": "",
       "commit": "c5762d13780a6a6faff1f9815a3fd042ff127bee"
+    },
+    {
+      "date": "2026-12-12 20:15",
+      "analysis": "GA4過去7日セッション0件（データ不十分期）。構造化データの充実テーマから選定。",
+      "action": "検証失敗のため見送り: 確認役の理由「data/analytics_snapshot.json も変更されており、変更ファイルは scripts/generate_html.py と docs/ だけというルールを満たしていない」（案: event_jsonld() に alternate_names を alternateName として追加。ゲート2は問題なし。snapshot の変更は10-1のfetch_analytics.py実行による fetched_at 更新のみ）",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "",
+      "verify_after": "",
+      "result": "見送り（未push）",
+      "commit": ""
     }
   ]
 }
