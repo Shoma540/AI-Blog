@@ -815,6 +815,18 @@
       "verify_after": "2026-12-16",
       "result": "",
       "commit": "7d7cefd1826b4ae06fd37dd2b6b41cd3ec465886"
+    },
+    {
+      "date": "2026-12-13 18:05",
+      "analysis": "GA4過去7日セッション0件（データ不十分期が継続）。未評価entry(12-12 08:12, 12-13 12:10)はverify_after未到来。event_jsonld()は全Eventに一律eventStatus=EventScheduledを出力しており、名称に【2026年中止】等と明記された中止済みの祭り8件（火の国まつり・筑後川花火大会・三国花火など）も「予定どおり開催」と構造化データ上で誤って伝えていた。",
+      "action": "scripts/generate_html.py の event_jsonld() で、祭り名に【…中止…】を含む場合は eventStatus を https://schema.org/EventCancelled、それ以外は従来どおり EventScheduled を出力するようにした。表示HTMLは変更なし、JSON-LDのみ（影響8件・9ページ）。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "中止イベントの構造化データが正しくなることで、検索エンジンのイベント表示で誤情報（中止済みを開催予定と表示）が出なくなり、構造化データ全体の信頼性が上がってリッチリザルト掲載・検索流入の改善につながるはず。",
+      "verify_after": "2026-12-16",
+      "result": "",
+      "commit": "76fd65c8813ddbda416c13cda7ef0c6afc002c0f"
     }
   ]
 }
