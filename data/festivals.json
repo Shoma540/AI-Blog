@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 20:13",
+  "last_updated": "2026-12-13 12:09",
   "festivals": [
     {
       "id": "festival_001",
@@ -69206,7 +69206,7 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": true,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "name": "国府宮はだか祭（儺追神事）",
       "prefecture": "愛知県",
@@ -69261,7 +69261,7 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "name": "犬っこまつり",
       "prefecture": "秋田県",
@@ -69310,13 +69310,66 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "name": "三寺まいり",
       "prefecture": "岐阜県",
       "city": "飛騨市",
       "date_start": "2027-01-15",
       "date_end": "2027-01-15"
+    },
+    {
+      "id": "festival_1148",
+      "name": "新野の雪祭り",
+      "alternate_names": [],
+      "similar_name_warning": true,
+      "prefecture": "長野県",
+      "city": "下伊那郡阿南町",
+      "date_start": "2027-01-14",
+      "date_end": "2027-01-15",
+      "date_note": "14日夜から15日朝にかけて夜通し行われる（イベント情報サイト記載）。※同町の「新野の盆踊り」とは別行事。",
+      "time_start": "不明",
+      "time_end": "不明",
+      "rain_policy": "不明",
+      "organizer": "不明（問い合わせ: 阿南町 0260-22-4055）",
+      "genre": [
+        "伝統行事",
+        "田楽"
+      ],
+      "scale": "国指定重要無形民俗文化財",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "おみくじで選ばれた者がご神体の仮面を着けて神となり、祝福の唱えごとや大地の生命力を甦らせる舞を披露する。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "JR飯田線温田駅からバス約40分／三遠南信道天龍峡ICから車約40分（駐車場なし）",
+      "official_url": "",
+      "sns_accounts": {
+        "instagram": ""
+      },
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.nta.co.jp/kokunai/special/eventinfo/10649829.htm",
+          "site_name": "日本旅行 お出かけイベント情報",
+          "is_official": false,
+          "retrieved_date": "2026-12-13"
+        },
+        {
+          "url": "https://www.pref.nagano.lg.jp/minamichi/minamichi-kikaku/20261201-html.html",
+          "site_name": "長野県南信州地域振興局",
+          "is_official": true,
+          "retrieved_date": "2026-12-13"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": []
     }
   ]
 }
