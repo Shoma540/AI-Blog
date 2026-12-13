@@ -612,7 +612,12 @@ def event_jsonld(festivals):
             "@type": "Event",
             "name": f.get('name', ''),
             "startDate": date_start,
-            "eventStatus": "https://schema.org/EventScheduled",
+            # 名称に【…中止…】と明記された祭りは中止扱い、それ以外は予定どおり
+            "eventStatus": (
+                "https://schema.org/EventCancelled"
+                if re.search(r'【[^】]*中止[^】]*】', f.get('name', '') or '')
+                else "https://schema.org/EventScheduled"
+            ),
             "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
             "location": {
                 "@type": "Place",
