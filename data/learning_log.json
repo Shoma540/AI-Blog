@@ -803,6 +803,18 @@
       "verify_after": "",
       "result": "見送り（未push）",
       "commit": ""
+    },
+    {
+      "date": "2026-12-13 12:10",
+      "analysis": "GA4過去7日セッション0件（データ不十分期が継続）。前回entry(2026-12-12 08:12)はverify_after(12-15)未到来のため未評価。event_jsonld()は祭りの別表記(alternate_names)を構造化データに含めておらず、表記ゆれでの検索に対応できていなかった（前回は手順上のゲート判定で見送り、未push）。",
+      "action": "scripts/generate_html.py の event_jsonld() で、alternate_names のうち空・「不明」・正式名称と同一のものを除いた別表記を schema.org Event の alternateName（1件なら文字列、複数なら配列）として出力するようにした。表示HTMLは変更なし、JSON-LDのみ。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "別表記（例: 大阪天神祭、世田谷ボロ市）がEvent構造化データに入ることで、表記ゆれのクエリでも検索エンジンが該当祭りと結び付けやすくなり、オーガニック検索からの表示・流入が増えるはず。",
+      "verify_after": "2026-12-16",
+      "result": "",
+      "commit": "7d7cefd1826b4ae06fd37dd2b6b41cd3ec465886"
     }
   ]
 }
