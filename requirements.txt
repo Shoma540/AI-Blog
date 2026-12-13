@@ -1,4 +1,4 @@
-requests>=2.31
-google-analytics-data>=0.18
-cffi
-cryptography
+requests==2.34.2
+google-analytics-data==0.23.3
+cffi==2.1.1
+cryptography==50.0.2
