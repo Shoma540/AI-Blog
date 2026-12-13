@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 12:09",
+  "last_updated": "2026-12-13 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -69366,6 +69366,66 @@
         }
       ],
       "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1149",
+      "name": "第24回長野灯明まつり",
+      "alternate_names": [
+        "長野灯明まつり"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "長野県",
+      "city": "長野市",
+      "date_start": "2027-02-10",
+      "date_end": "2027-02-14",
+      "date_note": "2027年2月10日(水)〜2月14日(日)の5日間、各日18:00〜21:00（長野市公式ページ 2026-11-16更新で掲載）。前回・第23回は2026年2月20日〜23日に開催。詳細は長野灯明まつり公式ホームページで発表予定。",
+      "time_start": "18:00",
+      "time_end": "21:00",
+      "rain_policy": "不明",
+      "organizer": "不明",
+      "genre": [
+        "ライトアップ"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "無料（JapanTravel掲載情報）",
+      "ticket_url": "不明",
+      "history_years": "不明",
+      "history_description": "善光寺を中心に長野市中心市街地を灯りで彩る冬の行事。2027年は第24回。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "不明",
+      "official_url": "https://www.city.nagano.nagano.jp/n150800/kanko/p006155.html",
+      "sns_accounts": {
+        "instagram": "不明"
+      },
+      "video_url": "不明",
+      "sources": [
+        {
+          "url": "https://www.city.nagano.nagano.jp/n150800/kanko/p006155.html",
+          "site_name": "長野市公式ホームページ",
+          "is_official": true,
+          "retrieved_date": "2026-12-13"
+        },
+        {
+          "url": "https://en.japantravel.com/nagano/nagano-lantern-festival/18778",
+          "site_name": "JapanTravel",
+          "is_official": false,
+          "retrieved_date": "2026-12-13"
+        },
+        {
+          "url": "https://watabi.org/articles/nagano-tomyo-festival-2027",
+          "site_name": "watabi.org",
+          "is_official": false,
+          "retrieved_date": "2026-12-13"
+        }
+      ],
+      "trust_level": "高",
       "conflict_note": "",
       "requires_check": false,
       "diff_status": "NEW",
