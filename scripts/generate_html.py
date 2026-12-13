@@ -641,6 +641,13 @@ def event_jsonld(festivals):
                         event["endDate"] = end_dt
             except ValueError:
                 pass
+        alt_names = [
+            a.strip() for a in (f.get('alternate_names') or [])
+            if isinstance(a, str) and a.strip() and a.strip() != '不明'
+            and a.strip() != f.get('name', '')
+        ]
+        if alt_names:
+            event["alternateName"] = alt_names if len(alt_names) > 1 else alt_names[0]
         history_desc = f.get('history_description', '')
         if history_desc and history_desc != '不明':
             event["description"] = history_desc
