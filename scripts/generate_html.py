@@ -666,6 +666,15 @@ def event_jsonld(festivals):
         official_url = f.get('official_url', '')
         if official_url and official_url != '不明':
             event["url"] = official_url
+        # 公式SNSアカウント（http(s)始まりの有効なURLのみ）を sameAs として関連付ける
+        sns = f.get('sns_accounts') or {}
+        same_as = []
+        if isinstance(sns, dict):
+            for v in sns.values():
+                if isinstance(v, str) and v.strip().startswith(('http://', 'https://')) and v.strip() not in same_as:
+                    same_as.append(v.strip())
+        if same_as:
+            event["sameAs"] = same_as if len(same_as) > 1 else same_as[0]
         organizer = f.get('organizer', '')
         if organizer and organizer != '不明':
             event["organizer"] = {"@type": "Organization", "name": organizer}
