@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 18:03",
+  "last_updated": "2026-12-14 12:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -2981,16 +2981,17 @@
     },
     {
       "id": "festival_044",
-      "name": "西大寺会陽",
+      "name": "西大寺会陽【2027年 宝木争奪戦など中止】",
       "alternate_names": [
+        "西大寺会陽",
         "西大寺裸祭り"
       ],
       "similar_name_warning": false,
       "prefecture": "岡山県",
       "city": "岡山市東区",
-      "date_start": "2026-02-21",
-      "date_end": "2026-02-21",
-      "date_note": "毎年2月第3土曜日開催。2026年は2月21日(土)、宝木投下は22時。複数ソースで一致。",
+      "date_start": "中止",
+      "date_end": "中止",
+      "date_note": "2027年（第518会）は、西大寺会陽奉賛会が2026年10月20日、2026年2月の会陽で参加者2人が死亡した事故を受け「安全が確保できない」として、宝木争奪戦や地押しなど奉賛会主催の行事を一切行わないと決定（共同通信・KSB瀬戸内海放送報道）。関連の「会陽冬花火」も2027年は見送りと報道。2028年以降は外部有識者委員会の提言を踏まえて判断予定。西大寺観音院側の宗教行事の扱いは不明。例年は2月第3土曜日開催（2026年は2月21日）。",
       "time_start": "不明",
       "time_end": "不明",
       "rain_policy": "不明",
@@ -3037,13 +3038,38 @@
           "site_name": "OHK岡山放送",
           "is_official": false,
           "retrieved_date": "2026-08-12"
+        },
+        {
+          "url": "https://kumanichi.com/articles/2048678",
+          "site_name": "熊本日日新聞（共同通信配信）",
+          "is_official": false,
+          "retrieved_date": "2026-12-14"
+        },
+        {
+          "url": "https://news.ksb.co.jp/article/16926463",
+          "site_name": "KSB瀬戸内海放送",
+          "is_official": false,
+          "retrieved_date": "2026-12-14"
+        },
+        {
+          "url": "https://watabi.org/articles/saidaiji-eyo-2027-guide",
+          "site_name": "watabi.org",
+          "is_official": false,
+          "retrieved_date": "2026-12-14"
         }
       ],
       "trust_level": "高",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "UNCHANGED",
-      "updated_fields": [],
+      "diff_status": "UPDATED",
+      "updated_fields": [
+        "name",
+        "alternate_names",
+        "date_start",
+        "date_end",
+        "date_note",
+        "sources"
+      ],
       "year_comparison": {
         "changed": false,
         "details": ""
@@ -69426,6 +69452,60 @@
         }
       ],
       "trust_level": "高",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1150",
+      "name": "第29回小樽雪あかりの路",
+      "alternate_names": [
+        "小樽雪あかりの路"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "北海道",
+      "city": "小樽市",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-13",
+      "date_note": "2027年2月6日(土)〜2月13日(土)（北海道観光機構公式サイト・iwafu掲載）。実行委員会公式サイトでは本ページ確認時点で第29回の日程記事を確認できず。点灯時間は前回（2026年）17:00〜21:00で、2027年の時間は不明。",
+      "time_start": "不明",
+      "time_end": "不明",
+      "rain_policy": "不明",
+      "organizer": "小樽雪あかりの路実行委員会",
+      "genre": [
+        "ライトアップ"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "無料",
+      "ticket_url": "不明",
+      "history_years": "不明",
+      "history_description": "小樽運河や旧国鉄手宮線跡などをスノーキャンドルや浮き玉キャンドルで灯す冬のイベント。2027年は第29回。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "運河会場ほか市内一円",
+      "official_url": "https://yukiakarinomichi.org/",
+      "sns_accounts": {
+        "instagram": "不明"
+      },
+      "video_url": "不明",
+      "sources": [
+        {
+          "url": "https://www.visit-hokkaido.jp/event/detail_11004.html",
+          "site_name": "北海道公式観光サイト HOKKAIDO LOVE!",
+          "is_official": true,
+          "retrieved_date": "2026-12-14"
+        },
+        {
+          "url": "https://www.iwafu.com/en/events/1033781",
+          "site_name": "iwafu",
+          "is_official": false,
+          "retrieved_date": "2026-12-14"
+        }
+      ],
+      "trust_level": "中",
       "conflict_note": "",
       "requires_check": false,
       "diff_status": "NEW",
