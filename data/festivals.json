@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 12:03",
+  "last_updated": "2026-12-14 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -3061,15 +3061,8 @@
       "trust_level": "高",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "UPDATED",
-      "updated_fields": [
-        "name",
-        "alternate_names",
-        "date_start",
-        "date_end",
-        "date_note",
-        "sources"
-      ],
+      "diff_status": "UNCHANGED",
+      "updated_fields": [],
       "year_comparison": {
         "changed": false,
         "details": ""
@@ -66851,13 +66844,23 @@
           "site_name": "watabi",
           "is_official": false,
           "retrieved_date": "2026-11-16"
+        },
+        {
+          "url": "https://www.iwafu.com/jp/events/1041122",
+          "site_name": "iwafu.com",
+          "is_official": false,
+          "retrieved_date": "2026-12-14"
         }
       ],
       "trust_level": "低",
-      "conflict_note": "",
+      "conflict_note": "⚠️ 矛盾: iwafu.com では2027年2月13日（土）〜14日（日）と記載（2026年日程の流用の可能性）。2月第2金・土曜ルールでは2月12日（金）〜13日（土）。公式発表未確認。",
       "requires_check": true,
-      "diff_status": "UNCHANGED",
-      "updated_fields": [],
+      "diff_status": "UPDATED",
+      "updated_fields": [
+        "conflict_note",
+        "sources",
+        "requires_check"
+      ],
       "year_comparison": {
         "changed": false,
         "details": ""
@@ -69508,7 +69511,7 @@
       "trust_level": "中",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": []
     }
   ]
