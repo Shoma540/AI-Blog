@@ -656,6 +656,13 @@ def event_jsonld(festivals):
         history_desc = f.get('history_description', '')
         if history_desc and history_desc != '不明':
             event["description"] = history_desc
+        else:
+            # 由来が不明な祭りも、既知の項目（所在地・ジャンル）だけで説明文を組み立てる（推測は加えない）
+            genres = [g for g in (f.get('genre') or []) if isinstance(g, str) and g.strip() and g != '不明']
+            place = f"{pref}{city}".strip()
+            if place:
+                genre_part = f"（{'・'.join(genres)}）" if genres else ""
+                event["description"] = f"{place}で開催される「{f.get('name', '')}」{genre_part}の開催情報。"
         official_url = f.get('official_url', '')
         if official_url and official_url != '不明':
             event["url"] = official_url
