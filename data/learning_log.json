@@ -827,6 +827,18 @@
       "verify_after": "2026-12-16",
       "result": "",
       "commit": "76fd65c8813ddbda416c13cda7ef0c6afc002c0f"
+    },
+    {
+      "date": "2026-12-14 12:05",
+      "analysis": "GA4過去7日セッション0件（データ不十分期が継続）。未評価entry(12-12 08:12, 12-13 12:10, 12-13 18:05)はverify_after未到来。event_jsonld()は history_description が「不明」の祭り（1081件中278件）でEventのdescriptionを出力しておらず、Googleが推奨する説明文が欠けていた。",
+      "action": "scripts/generate_html.py の event_jsonld() で、history_description が空・「不明」の場合に、既知の所在地（都道府県+市区町村）とジャンルだけから「〇〇で開催される「祭り名」（ジャンル）の開催情報。」という説明文を description として出力するようにした（推測は加えない）。表示HTMLは変更なし、JSON-LDのみ。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "由来不明の祭り278件のEvent構造化データにもdescriptionが入ることで、構造化データの充足度が上がり、検索エンジンのイベントリッチリザルト掲載・オーガニック検索流入の増加につながるはず。",
+      "verify_after": "2026-12-17",
+      "result": "",
+      "commit": "8c14f00f10a0a2531ea85b61708a3db86bbaa478"
     }
   ]
 }
