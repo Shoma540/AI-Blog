@@ -839,6 +839,18 @@
       "verify_after": "2026-12-17",
       "result": "",
       "commit": "8c14f00f10a0a2531ea85b61708a3db86bbaa478"
+    },
+    {
+      "date": "2026-12-14 18:07",
+      "analysis": "GA4過去7日セッション0件（データ不十分期）。構造化データ（Event JSON-LD）は公式サイトURLは持つが、祭りの公式SNSアカウントとの関連付けが無かった。",
+      "action": "scripts/generate_html.py の event_jsonld() で、sns_accounts のうち http(s) 始まりの有効なURL（重複除外）を schema.org Event の sameAs プロパティとして出力するようにした（41件の祭りが該当、都道府県・月別ページのJSON-LDに反映）。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "検索エンジンが祭りエンティティと公式SNSを結び付けやすくなり、イベントのリッチリザルト・ナレッジ表示の精度が上がって、検索流入（organic）が増えるはず。",
+      "verify_after": "2026-12-17",
+      "result": "",
+      "commit": "772040a365d6d7a1f4f302e4a6bee4b1d90ea61a"
     }
   ]
 }
