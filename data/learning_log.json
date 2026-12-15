@@ -789,7 +789,7 @@
       ],
       "hypothesis": "Event構造化データに開始時刻とタイムゾーンが入ることで、Googleのイベントリッチリザルトで正確な開催時刻が表示可能になり（時刻欠落時の推奨警告も減る）、イベント検索での表示機会とクリック率の向上に寄与するはず。",
       "verify_after": "2026-12-15",
-      "result": "",
+      "result": "変化なし（2026-12-15時点のGA4過去7日セッション0件・PV0件で、実施前と同じく流入なし）",
       "commit": "c5762d13780a6a6faff1f9815a3fd042ff127bee"
     },
     {
@@ -851,6 +851,18 @@
       "verify_after": "2026-12-17",
       "result": "",
       "commit": "772040a365d6d7a1f4f302e4a6bee4b1d90ea61a"
+    },
+    {
+      "date": "2026-12-15 12:04",
+      "analysis": "GA4過去7日セッション0件（データ不十分期が継続）。12-12 08:12のentryはverify_after到来のため「変化なし」と記録。event_jsonld()は無料の祭りにのみOfferを出力しており、チケット販売ページ（ticket_url）を持つ有料の祭り37件ではEventにoffersが無かった。",
+      "action": "scripts/generate_html.py の event_jsonld() で、is_free が true でない祭りのうち ticket_url が http(s) 始まりの有効なURLのものに、schema.org Offer（url のみ。金額は推測しないため price は付けない）を offers として出力するようにした。表示HTMLは変更なし、JSON-LDのみ（月別5ページ・都道府県23ページに反映）。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "有料イベントの構造化データにチケット購入先が入ることで、検索エンジンのイベントリッチリザルトでチケット情報が表示されやすくなり、有料花火大会などのオーガニック検索流入が増えるはず。",
+      "verify_after": "2026-12-18",
+      "result": "",
+      "commit": "b0cfd6b9f8cc6363929d9fa95ad0b40eca67e883"
     }
   ]
 }
