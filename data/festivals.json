@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 18:03",
+  "last_updated": "2026-12-15 12:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -66855,12 +66855,8 @@
       "trust_level": "低",
       "conflict_note": "⚠️ 矛盾: iwafu.com では2027年2月13日（土）〜14日（日）と記載（2026年日程の流用の可能性）。2月第2金・土曜ルールでは2月12日（金）〜13日（土）。公式発表未確認。",
       "requires_check": true,
-      "diff_status": "UPDATED",
-      "updated_fields": [
-        "conflict_note",
-        "sources",
-        "requires_check"
-      ],
+      "diff_status": "UNCHANGED",
+      "updated_fields": [],
       "year_comparison": {
         "changed": false,
         "details": ""
@@ -69512,6 +69508,68 @@
       "conflict_note": "",
       "requires_check": false,
       "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1151",
+      "name": "第131回水戸の梅まつり",
+      "alternate_names": [
+        "水戸の梅まつり",
+        "偕楽園 梅まつり"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "茨城県",
+      "city": "水戸市",
+      "date_start": "2027-02-11",
+      "date_end": "2027-03-22",
+      "date_note": "会場は偕楽園・弘道館。夜のライトアップ「偕楽園 UME The Lights 2027」は2/12〜3/15の金・土・日・祝日と2/22（18:00〜20:30）。夜・梅・祭などの催し日程は未定",
+      "time_start": "06:00",
+      "time_end": "19:00",
+      "rain_policy": "不明",
+      "organizer": "水戸観光コンベンション協会（水戸の梅まつり公式サイト運営）",
+      "genre": [
+        "花まつり",
+        "ライトアップ"
+      ],
+      "scale": "その他",
+      "is_free": false,
+      "price": "偕楽園：大人500円・小中学生250円・満70歳以上250円／弘道館：大人420円・小中学生210円／ライトアップ当日券：高校生以上1,000円・小中学生500円（前売あり）",
+      "ticket_url": "不明",
+      "history_years": "不明",
+      "history_description": "日本三名園の一つ偕楽園と弘道館を会場に開かれる早春の梅まつり。2027年で第131回。偕楽園には約100品種・約3,000本の梅がある",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "不明",
+      "official_url": "https://www.mitokoumon.com/",
+      "sns_accounts": {
+        "instagram": "不明"
+      },
+      "video_url": "不明",
+      "sources": [
+        {
+          "url": "https://www.mitokoumon.com/",
+          "site_name": "水戸観光コンベンション協会公式",
+          "is_official": true,
+          "retrieved_date": "2026-12-15"
+        },
+        {
+          "url": "https://kaibutsu-blog.com/mito-ume-matsuri-2027-kairakuen-guide/",
+          "site_name": "水戸の梅まつり2027ガイド（2026-12-12時点）",
+          "is_official": false,
+          "retrieved_date": "2026-12-15"
+        },
+        {
+          "url": "https://watabi.org/articles/kairakuen-plum-festival-2027",
+          "site_name": "watabi",
+          "is_official": false,
+          "retrieved_date": "2026-12-15"
+        }
+      ],
+      "trust_level": "高",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
       "updated_fields": []
     }
   ]
