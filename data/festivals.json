@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 12:03",
+  "last_updated": "2026-12-15 18:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -69562,6 +69562,67 @@
         {
           "url": "https://watabi.org/articles/kairakuen-plum-festival-2027",
           "site_name": "watabi",
+          "is_official": false,
+          "retrieved_date": "2026-12-15"
+        }
+      ],
+      "trust_level": "高",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1152",
+      "name": "第62回あばしりオホーツク流氷まつり",
+      "alternate_names": [
+        "あばしりオホーツク流氷まつり",
+        "網走流氷まつり"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "北海道",
+      "city": "網走市",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-07",
+      "date_note": "時間は予定：2月6日10:00〜20:00、2月7日10:00〜16:00。点灯は日没〜20時（6日のみ）。詳細は後日発表",
+      "time_start": "10:00",
+      "time_end": "20:00",
+      "rain_policy": "不明",
+      "organizer": "あばしりオホーツク流氷まつり実行委員会（事務局：網走市観光課）",
+      "genre": [
+        "雪まつり"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "不明",
+      "history_years": "不明",
+      "history_description": "流氷の季節に網走で開かれる冬のまつり。2027年で第62回。テーマは「SAVE THE ICE SAVE THE EARTH」。雪像・氷像の展示、ステージ、ホタテ撒き、流氷輪投げなどの体験がある（内容は年により異なる）",
+      "food_stalls": "地元グルメの出店あり（詳細不明）",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "網走商港埠頭会場（網走市港町5）。JR網走駅から車で約5分",
+      "official_url": "https://visit-abashiri.jp/event/b9b5c81d6a90669b636d2b1511eafef4416fbcc5.html",
+      "sns_accounts": {
+        "instagram": "不明"
+      },
+      "video_url": "不明",
+      "sources": [
+        {
+          "url": "https://visit-abashiri.jp/event/b9b5c81d6a90669b636d2b1511eafef4416fbcc5.html",
+          "site_name": "網走市観光協会 visit-abashiri",
+          "is_official": true,
+          "retrieved_date": "2026-12-15"
+        },
+        {
+          "url": "https://www.visit-hokkaido.jp/event/detail_11032.html",
+          "site_name": "北海道公式観光サイト HOKKAIDO LOVE!",
+          "is_official": true,
+          "retrieved_date": "2026-12-15"
+        },
+        {
+          "url": "https://rurubu.jp/andmore/spot/20000984",
+          "site_name": "るるぶ&more",
           "is_official": false,
           "retrieved_date": "2026-12-15"
         }
