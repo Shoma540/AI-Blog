@@ -689,6 +689,12 @@ def event_jsonld(festivals):
             if official_url and official_url != '不明':
                 offer["url"] = official_url
             event["offers"] = offer
+        else:
+            # 有料の祭りは、チケット販売ページ（http(s)始まりの有効なURL）があれば Offer として示す
+            # （金額は推測しないため price は付けない）
+            ticket_url = f.get('ticket_url', '')
+            if isinstance(ticket_url, str) and ticket_url.strip().startswith(('http://', 'https://')):
+                event["offers"] = {"@type": "Offer", "url": ticket_url.strip()}
         events.append(event)
     if not events:
         return ""
