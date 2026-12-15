@@ -680,6 +680,8 @@ def event_jsonld(festivals):
             event["organizer"] = {"@type": "Organization", "name": organizer}
         event["image"] = get_image_url(f)
         if f.get('is_free') is True:
+            # 入場無料であることを Event 自体にも明示する（is_free が true の場合のみ。不明時は付けない）
+            event["isAccessibleForFree"] = True
             offer = {
                 "@type": "Offer",
                 "price": "0",
