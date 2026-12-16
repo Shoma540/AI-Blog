@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 18:04",
+  "last_updated": "2026-12-16 12:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -69628,6 +69628,60 @@
         }
       ],
       "trust_level": "高",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1153",
+      "name": "第83回熱海梅園梅まつり",
+      "alternate_names": [
+        "熱海梅園梅まつり"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "静岡県",
+      "city": "熱海市",
+      "date_start": "2027-01-09",
+      "date_end": "2027-03-07",
+      "date_note": "開園8:30〜16:00（梅まつり期間中の入園料はこの時間帯のみ）。2027年の園内行事予定（芸妓演芸会・大道芸・甘酒梅茶の無料サービス等）の詳細は未掲載",
+      "time_start": "08:30",
+      "time_end": "16:00",
+      "rain_policy": "不明",
+      "organizer": "不明（問合せ：熱海市観光協会）",
+      "genre": [
+        "花まつり"
+      ],
+      "scale": "その他",
+      "is_free": false,
+      "price": "一般300円、団体（11名以上）200円、熱海市民・市内宿泊者100円、中学生以下無料",
+      "ticket_url": "不明",
+      "history_years": 140,
+      "history_description": "熱海梅園は1886年（明治19年）開園。60品種・469本の梅が植えられ、日本一早咲きの梅とも言われる。梅まつりは2027年で第83回",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "熱海梅園（熱海市梅園町8-11）。JR熱海駅から「相の原団地」行きバス約15分「梅園」下車、またはJR来宮駅から徒歩約10分。今季は大型バス専用の無料駐車場なし",
+      "official_url": "https://www.ataminews.gr.jp/event/355/",
+      "sns_accounts": {
+        "instagram": "不明"
+      },
+      "video_url": "不明",
+      "sources": [
+        {
+          "url": "https://www.ataminews.gr.jp/event/355/",
+          "site_name": "熱海市観光協会 あたみニュース",
+          "is_official": true,
+          "retrieved_date": "2026-12-16"
+        },
+        {
+          "url": "https://eleschool-compass.com/taiken/column/ume-matsuri-2027.html",
+          "site_name": "スクールコンパス（2027梅まつりまとめ）",
+          "is_official": false,
+          "retrieved_date": "2026-12-16"
+        }
+      ],
+      "trust_level": "中",
       "conflict_note": "",
       "requires_check": false,
       "diff_status": "NEW",
