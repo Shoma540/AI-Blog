@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 12:04",
+  "last_updated": "2026-12-16 18:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -69677,6 +69677,60 @@
         {
           "url": "https://eleschool-compass.com/taiken/column/ume-matsuri-2027.html",
           "site_name": "スクールコンパス（2027梅まつりまとめ）",
+          "is_official": false,
+          "retrieved_date": "2026-12-16"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1154",
+      "name": "しあわせ回廊 なら瑠璃絵",
+      "alternate_names": [
+        "なら瑠璃絵"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "奈良県",
+      "city": "奈良市",
+      "date_start": "2027-02-08",
+      "date_end": "2027-02-14",
+      "date_note": "2027年の会期は奈良市観光協会の掲載による（主催公式サイトは2026年12月時点で未更新）。各会場で終了時刻が異なる。プログラム詳細は1月下旬に発表予定",
+      "time_start": "18:00",
+      "time_end": "21:00",
+      "rain_policy": "多少の雨天は開催。積雪・路面凍結・強風の場合は当日午後に公式サイト・Xで告知",
+      "organizer": "不明",
+      "genre": [
+        "ライトアップ"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "点灯の観覧は無料（一部の有料エリアあり。2027年の料金は未発表）",
+      "ticket_url": "不明",
+      "history_years": "不明",
+      "history_description": "奈良公園一帯（春日大社・興福寺・東大寺・奈良国立博物館など）を瑠璃色の光でつなぐ冬の光の催し。2010年から毎年開催とされる",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "奈良公園周辺。近鉄奈良駅から徒歩約5分、JR奈良駅から徒歩約20分またはバス約10分。専用駐車場なし",
+      "official_url": "https://rurie.jp/",
+      "sns_accounts": {
+        "instagram": "不明"
+      },
+      "video_url": "不明",
+      "sources": [
+        {
+          "url": "https://narashikanko.or.jp/event/detail_10267.html",
+          "site_name": "奈良市観光協会",
+          "is_official": true,
+          "retrieved_date": "2026-12-16"
+        },
+        {
+          "url": "https://watabi.org/articles/nara-rurie-2027",
+          "site_name": "watabi（2026-11-04更新）",
           "is_official": false,
           "retrieved_date": "2026-12-16"
         }
