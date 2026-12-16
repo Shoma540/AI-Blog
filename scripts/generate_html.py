@@ -663,6 +663,13 @@ def event_jsonld(festivals):
             if place:
                 genre_part = f"（{'・'.join(genres)}）" if genres else ""
                 event["description"] = f"{place}で開催される「{f.get('name', '')}」{genre_part}の開催情報。"
+        # ジャンル（花火・神輿など、空・「不明」は除く）を keywords として示す
+        kw = []
+        for g in (f.get('genre') or []):
+            if isinstance(g, str) and g.strip() and g.strip() != '不明' and g.strip() not in kw:
+                kw.append(g.strip())
+        if kw:
+            event["keywords"] = ",".join(kw)
         official_url = f.get('official_url', '')
         if official_url and official_url != '不明':
             event["url"] = official_url
