@@ -887,6 +887,18 @@
       "verify_after": "2026-12-19",
       "result": "",
       "commit": "8878a82e88f26c28ced4151186a51ce51ba7b59f"
+    },
+    {
+      "date": "2026-12-16 18:07",
+      "analysis": "GA4過去7日セッション0件（データ不十分期が継続）。verify_after到来の未評価entryは無し。event_jsonld()はofficial_urlが「不明」と完全一致する場合のみ除外しており、「不明（公式URL未確認）」等の説明文が入った12件の祭りで、Event.url（無料の場合はOffer.urlも）にURLでない文字列を出力していた（構造化データのエラー要因）。",
+      "action": "scripts/generate_html.py の event_jsonld() で、official_url は http(s) 始まりの有効なURLの場合のみ Event.url / Offer.url として出力するようにした。表示HTMLは変更なし、JSON-LDのみ（月別7・都道府県7ページに反映）。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "構造化データ内の無効なURL値が無くなることで、検索エンジンのリッチリザルト検証でのエラー・警告が減り、イベント構造化データ全体が正しく解釈されて検索流入の改善につながるはず。",
+      "verify_after": "2026-12-19",
+      "result": "",
+      "commit": "3fa4c51a1640d24221db57272372d4bb1c572171"
     }
   ]
 }
