@@ -670,8 +670,12 @@ def event_jsonld(festivals):
                 kw.append(g.strip())
         if kw:
             event["keywords"] = ",".join(kw)
+        # 公式サイトは http(s) 始まりの有効なURLのみ url として出力する（「不明（公式URL未確認）」等の文字列は除外）
         official_url = f.get('official_url', '')
-        if official_url and official_url != '不明':
+        official_url = official_url.strip() if isinstance(official_url, str) else ''
+        if not official_url.startswith(('http://', 'https://')):
+            official_url = ''
+        if official_url:
             event["url"] = official_url
         # 公式SNSアカウント（http(s)始まりの有効なURLのみ）を sameAs として関連付ける
         sns = f.get('sns_accounts') or {}
@@ -695,7 +699,7 @@ def event_jsonld(festivals):
                 "priceCurrency": "JPY",
                 "availability": "https://schema.org/InStock",
             }
-            if official_url and official_url != '不明':
+            if official_url:
                 offer["url"] = official_url
             event["offers"] = offer
         else:
