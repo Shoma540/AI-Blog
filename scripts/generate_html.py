@@ -687,7 +687,9 @@ def event_jsonld(festivals):
         if same_as:
             event["sameAs"] = same_as if len(same_as) > 1 else same_as[0]
         organizer = f.get('organizer', '')
-        if organizer and organizer != '不明':
+        organizer = organizer.strip() if isinstance(organizer, str) else ''
+        # 「不明（要確認）」など「不明」で始まる説明文は主催者名ではないため organizer として出力しない
+        if organizer and not organizer.startswith('不明'):
             event["organizer"] = {"@type": "Organization", "name": organizer}
             # 主催者の連絡先として、有効な公式サイトURLがあれば organizer.url にも示す（Google推奨プロパティ）
             if official_url:
