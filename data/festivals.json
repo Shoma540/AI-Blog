@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 18:04",
+  "last_updated": "2026-12-17 12:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -69736,6 +69736,54 @@
         }
       ],
       "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1155",
+      "name": "2027かつうらビッグひな祭り",
+      "alternate_names": [
+        "かつうらビッグひな祭り"
+      ],
+      "similar_name_warning": true,
+      "prefecture": "千葉県",
+      "city": "勝浦市",
+      "date_start": "2027-02-20",
+      "date_end": "2027-03-03",
+      "date_note": "2027年の会期は千葉県公式観光物産サイト「まるごとe! ちば」の掲載による。徳島県勝浦町の「阿波勝浦ビッグひな祭り」とは別の催し",
+      "time_start": "09:00",
+      "time_end": "18:00",
+      "rain_policy": "遠見岬神社の石段飾りは雨天時パネル展示",
+      "organizer": "ビッグひな祭り実行委員会（勝浦市観光商工課内）",
+      "genre": [
+        "ひな祭り"
+      ],
+      "scale": "その他",
+      "is_free": false,
+      "price": "勝浦市芸術文化交流センター（キュステ）入館料500円（中学生以下無料）。その他の展示は不明",
+      "ticket_url": "不明",
+      "history_years": "不明",
+      "history_description": "市内全体で約2万5千体のひな人形を飾る催し。キュステ大ホールに約7,000体、遠見岬神社の石段に約1,800体が並ぶ",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "JR外房線勝浦駅から徒歩約10分。車は圏央道市原鶴舞ICから約40分。墨名駐車場・出水駐車場（有料）",
+      "official_url": "https://www.city.katsuura.lg.jp/",
+      "sns_accounts": {
+        "instagram": "不明"
+      },
+      "video_url": "不明",
+      "sources": [
+        {
+          "url": "https://maruchiba.jp/event/detail_15934.html",
+          "site_name": "まるごとe! ちば（千葉県観光物産協会）",
+          "is_official": true,
+          "retrieved_date": "2026-12-17"
+        }
+      ],
+      "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
       "diff_status": "NEW",
