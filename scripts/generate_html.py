@@ -689,6 +689,9 @@ def event_jsonld(festivals):
         organizer = f.get('organizer', '')
         if organizer and organizer != '不明':
             event["organizer"] = {"@type": "Organization", "name": organizer}
+            # 主催者の連絡先として、有効な公式サイトURLがあれば organizer.url にも示す（Google推奨プロパティ）
+            if official_url:
+                event["organizer"]["url"] = official_url
         event["image"] = get_image_url(f)
         if f.get('is_free') is True:
             # 入場無料であることを Event 自体にも明示する（is_free が true の場合のみ。不明時は付けない）
