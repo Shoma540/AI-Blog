@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 12:03",
+  "last_updated": "2026-12-17 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -64900,13 +64900,13 @@
       "similar_name_warning": false,
       "prefecture": "山形県",
       "city": "山形市",
-      "date_start": "2025-12-27",
-      "date_end": "2026-02-23",
-      "date_note": "第61回。蔵王温泉スキー場で開催。期間中「冬のHANABI・松明滑走」は2026年2月7日(土)、「冬の働く車大集合」は1月25日(日)上の台ゲレンデ・2月23日(月・祝)大森ゲレンデで実施予定。",
+      "date_start": "2026-12-26",
+      "date_end": "2027-02-23",
+      "date_note": "2026-2027シーズン。蔵王温泉スキー場で開催。期間中「松明滑走・冬のHANABI」は2027年2月6日(土)上の台ゲレンデで実施予定（天候により中止の場合あり）。開催回数は未確認",
       "time_start": "不明",
       "time_end": "不明",
       "rain_policy": "不明",
-      "organizer": "蔵王温泉観光協会",
+      "organizer": "蔵王樹氷まつり協議会（問い合わせ：山形市観光案内センター）",
       "genre": [
         "花火"
       ],
@@ -64920,42 +64920,39 @@
       "crowd_level": "不明",
       "visitors": "不明",
       "access": "蔵王温泉スキー場（山形県山形市蔵王温泉）",
-      "official_url": "不明",
+      "official_url": "http://www.kankou.yamagata.yamagata.jp/zao/winter/jyuhyofes/",
       "sns_accounts": {
         "instagram": "不明"
       },
       "video_url": "不明",
       "sources": [
         {
-          "url": "https://www.airtrip.jp/travel-column/20605",
-          "site_name": "AirTrip",
+          "url": "https://www.enjoytokyo.jp/event/2095443/",
+          "site_name": "レッツエンジョイ東京",
           "is_official": false,
-          "retrieved_date": "2026-11-14"
+          "retrieved_date": "2026-12-17"
         },
         {
-          "url": "https://rurubu.jp/andmore/spot/20000891",
-          "site_name": "るるぶ&more",
-          "is_official": false,
-          "retrieved_date": "2026-11-14"
-        },
-        {
-          "url": "https://www.pref.yamagata.jp/documents/3470/ibekare20190221_1.pdf",
-          "site_name": "山形県",
-          "is_official": true,
-          "retrieved_date": "2026-11-14"
-        },
-        {
-          "url": "https://www.walkerplus.com/event/ar0206e376900/price.html",
+          "url": "https://www.walkerplus.com/event/ar0206e376900/",
           "site_name": "ウォーカープラス",
           "is_official": false,
-          "retrieved_date": "2026-11-14"
+          "retrieved_date": "2026-12-17"
         }
       ],
-      "trust_level": "高",
-      "conflict_note": "",
+      "trust_level": "中",
+      "conflict_note": "英語の観光情報サイト（Japan Travel）では2026-2027年の日程は未確定とされている",
       "requires_check": false,
-      "diff_status": "UNCHANGED",
-      "updated_fields": [],
+      "diff_status": "UPDATED",
+      "updated_fields": [
+        "date_start",
+        "date_end",
+        "date_note",
+        "organizer",
+        "official_url",
+        "sources",
+        "trust_level",
+        "conflict_note"
+      ],
       "year_comparison": {
         "changed": false,
         "details": ""
@@ -69786,7 +69783,7 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": []
     }
   ]
