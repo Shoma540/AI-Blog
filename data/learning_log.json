@@ -911,6 +911,18 @@
       "verify_after": "2026-12-20",
       "result": "",
       "commit": "cc6e2943b4d3c6f0c20670572f09fd863bbfac95"
+    },
+    {
+      "date": "2026-12-17 18:05",
+      "analysis": "GA4過去7日セッション0件（データ不十分期が継続）。verify_after到来の未評価entryは無し。event_jsonld()はorganizerが「不明」と完全一致する場合のみ除外しており、「不明（要確認）」「不明（問い合わせ窓口は〇〇観光協会）」等の説明文が入った25件の祭りで、主催者名でない文字列をEvent.organizer.nameに出力していた。",
+      "action": "scripts/generate_html.py の event_jsonld() で、organizer が「不明」で始まる場合は schema.org Event の organizer を出力しないようにした。表示HTMLは変更なし、JSON-LDのみ（index・月別6・都道府県19ページに反映）。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "構造化データ内の誤った主催者名（「不明（要確認）」等）が無くなることで、検索エンジンがイベント情報を正しく解釈し、リッチリザルトの品質評価が上がってオーガニック検索流入の改善につながるはず。",
+      "verify_after": "2026-12-20",
+      "result": "",
+      "commit": "b58adb0bdb20557741f0573cac0b48cc59b61185"
     }
   ]
 }
