@@ -935,6 +935,18 @@
       "verify_after": "2026-12-21",
       "result": "",
       "commit": "b71b69684847fe0b6807249092cd8b5cc54e8436"
+    },
+    {
+      "date": "2026-12-18 18:05",
+      "analysis": "GA4過去7日セッション0件（データ不十分期が継続）。verify_after到来の未評価entryは無し。event_jsonld()は市区町村が「不明」の祭り（4件）でも location.name を「三重県不明」のように連結し、addressLocality に「不明」を出力していた。",
+      "action": "scripts/generate_html.py の event_jsonld() で、city が「不明」で始まる場合は市区町村を空扱いとし、location.name は都道府県のみ・addressLocality は出力しないようにした（自動生成descriptionも「〇〇県で開催される…」に）。表示HTMLは変更なし、JSON-LDのみ（月別3・都道府県4ページに反映）。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "構造化データの所在地に「不明」という誤った地名が含まれなくなり、検索エンジンがイベントの開催地を正しく解釈できるようになって、地域名でのイベント検索結果での表示・オーガニック流入が改善するはず。",
+      "verify_after": "2026-12-21",
+      "result": "",
+      "commit": "f5b880b30bc88fd0eba63186fa3a6c3bf81e9265"
     }
   ]
 }
