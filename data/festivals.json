@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 18:03",
+  "last_updated": "2026-12-18 12:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -64942,17 +64942,8 @@
       "trust_level": "中",
       "conflict_note": "英語の観光情報サイト（Japan Travel）では2026-2027年の日程は未確定とされている",
       "requires_check": false,
-      "diff_status": "UPDATED",
-      "updated_fields": [
-        "date_start",
-        "date_end",
-        "date_note",
-        "organizer",
-        "official_url",
-        "sources",
-        "trust_level",
-        "conflict_note"
-      ],
+      "diff_status": "UNCHANGED",
+      "updated_fields": [],
       "year_comparison": {
         "changed": false,
         "details": ""
@@ -69784,6 +69775,53 @@
       "conflict_note": "",
       "requires_check": false,
       "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1156",
+      "name": "名古屋城冬まつり",
+      "alternate_names": [],
+      "similar_name_warning": false,
+      "prefecture": "愛知県",
+      "city": "名古屋市中区",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-11",
+      "date_note": "令和9年1月2日（土）〜1月11日（月・祝）。名古屋市報道発表（2026年11月27日）による。回数の記載なし",
+      "time_start": "09:00",
+      "time_end": "16:30",
+      "rain_policy": "天候により内容の中止・変更あり。1月11日の尾張柳生新陰流演武は雨天中止",
+      "organizer": "名古屋市観光文化交流局 名古屋城総合事務所",
+      "genre": [
+        "正月行事",
+        "伝統芸能"
+      ],
+      "scale": "その他",
+      "is_free": false,
+      "price": "名古屋城観覧料 大人1,000円、名古屋市内在住65歳以上300円、中学生以下無料。城子屋講座は有料500円・無料の回あり（要事前申込）",
+      "ticket_url": "不明",
+      "history_years": "不明",
+      "history_description": "名古屋城の新春行事。1月2日の初開門と尾張万歳、名古屋おもてなし武将隊等によるお出迎え、榧（かや）の実フィナンシェの限定販売、尾張柳生新陰流の解説・演武、石垣講座、福だるまの配布などを行う",
+      "food_stalls": "榧の実を使ったフィナンシェの限定販売（200円）。その他は不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "地下鉄名城線「名古屋城」駅から徒歩約5分（名古屋城公式サイトによる一般的な案内）",
+      "official_url": "https://www.nagoyajo.city.nagoya.jp/",
+      "sns_accounts": {
+        "instagram": "不明"
+      },
+      "video_url": "不明",
+      "sources": [
+        {
+          "url": "https://www.city.nagoya.jp/houdou/3003942/3003950/3006416.html",
+          "site_name": "名古屋市 報道発表",
+          "is_official": true,
+          "retrieved_date": "2026-12-18"
+        }
+      ],
+      "trust_level": "低",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
       "updated_fields": []
     }
   ]
