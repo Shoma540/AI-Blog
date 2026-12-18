@@ -608,6 +608,10 @@ def event_jsonld(festivals):
             continue
         pref = f.get('prefecture', '')
         city = f.get('city', '')
+        city = city.strip() if isinstance(city, str) else ''
+        # 市区町村が「不明」等の場合は所在地名・addressLocality に含めない（推測しない）
+        if city.startswith('不明'):
+            city = ''
         event = {
             "@type": "Event",
             "name": f.get('name', ''),
@@ -627,7 +631,7 @@ def event_jsonld(festivals):
                 "address": {
                     "@type": "PostalAddress",
                     "addressRegion": pref,
-                    "addressLocality": city,
+                    **({"addressLocality": city} if city else {}),
                     "addressCountry": "JP",
                 },
             },
