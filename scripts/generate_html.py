@@ -619,6 +619,8 @@ def event_jsonld(festivals):
                 else "https://schema.org/EventScheduled"
             ),
             "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            # 掲載情報（名称・説明文）は日本語であることを明示する
+            "inLanguage": "ja",
             "location": {
                 "@type": "Place",
                 "name": f"{pref}{city}".strip(),
