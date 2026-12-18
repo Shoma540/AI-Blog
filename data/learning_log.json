@@ -923,6 +923,18 @@
       "verify_after": "2026-12-20",
       "result": "",
       "commit": "b58adb0bdb20557741f0573cac0b48cc59b61185"
+    },
+    {
+      "date": "2026-12-18 12:10",
+      "analysis": "GA4過去7日セッション0件（データ不十分期が継続）。verify_after到来の2件（12-15の2entry）は「変化なし」と記録。schema.org Eventに inLanguage が無く、WebSiteにのみ ja 指定があった。",
+      "action": "scripts/generate_html.py の event_jsonld() で、全Eventに \"inLanguage\": \"ja\" を出力するようにした。表示HTMLは変更なし、JSON-LDのみ（index・月別12・都道府県47ページに反映）。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "イベント情報が日本語コンテンツであることが構造化データで明示され、日本語検索での関連付け・イベント検索結果での表示が改善しオーガニック流入が増えるはず。",
+      "verify_after": "2026-12-21",
+      "result": "",
+      "commit": "b71b69684847fe0b6807249092cd8b5cc54e8436"
     }
   ]
 }
