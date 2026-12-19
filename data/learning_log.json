@@ -959,6 +959,18 @@
       "verify_after": "",
       "result": "見送り（未push）: 再試行するなら終了済み（date_end が過去）の祭りを年の計算から外すこと",
       "commit": ""
+    },
+    {
+      "date": "2026-12-19 18:05",
+      "analysis": "GA4過去7日セッション0件（データ不十分期が継続）。同じ祭りがトップ・都道府県・月別の複数ページのJSON-LDに重複して出力されているが、同一Eventであることを示す識別子が無かった。",
+      "action": "scripts/generate_html.py の event_jsonld() で、祭りID（英数字・_・-のみ）から安定した \"@id\"（SITE_BASE_URL/#event-<id>）を各Eventに付与した。表示HTMLは変更なし。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "検索エンジンが複数ページの同一Eventを1つの実体として統合でき、リッチリザルトの重複・不整合が減り、イベント検索からの流入が安定する。",
+      "verify_after": "2026-12-22",
+      "result": "",
+      "commit": "b36f2e26de9a62e10031fe74676688a2f4f73a69"
     }
   ]
 }
