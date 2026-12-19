@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 12:03",
+  "last_updated": "2026-12-19 18:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -69833,7 +69833,7 @@
       },
       "video_url": "不明",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "crowd_level": "不明",
       "visitors": "不明",
@@ -69885,7 +69885,7 @@
       },
       "video_url": "不明",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "crowd_level": "不明",
       "visitors": "不明",
@@ -69922,6 +69922,61 @@
       "trust_level": "低",
       "requires_check": true,
       "id": "festival_1158"
+    },
+    {
+      "id": "festival_1159",
+      "name": "第52回層雲峡温泉氷瀑まつり",
+      "alternate_names": [
+        "層雲峡温泉氷瀑まつり",
+        "層雲峡氷瀑まつり"
+      ],
+      "similar_name_warning": true,
+      "prefecture": "北海道",
+      "city": "上川郡上川町",
+      "date_start": "2027-01-23",
+      "date_end": "2027-03-07",
+      "date_note": "期間中毎日開催。平日17:00〜21:30、土日祝11:00〜21:30（最終入場21:15）。※夏の「層雲峡温泉峡谷火まつり」とは別の行事",
+      "time_start": "11:00",
+      "time_end": "21:30",
+      "rain_policy": "不明",
+      "organizer": "第52回層雲峡温泉氷瀑まつり実行委員会",
+      "genre": [
+        "雪まつり",
+        "氷まつり",
+        "ライトアップ"
+      ],
+      "scale": "その他",
+      "is_free": false,
+      "price": "協力金1,000円",
+      "ticket_url": "",
+      "history_years": 51,
+      "history_description": "層雲峡温泉の冬の祭典。石狩川の水を吹き付けて作る氷の建造物群がライトアップされる（2027年が第52回）。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "上川町層雲峡温泉の特設会場",
+      "official_url": "https://sounkyo.net/hyoubaku/",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://sounkyo.net/hyoubaku/",
+          "site_name": "層雲峡観光協会 公式サイト",
+          "is_official": true,
+          "retrieved_date": "2026-12-19"
+        },
+        {
+          "url": "https://www.iwafu.com/jp/events/1169797",
+          "site_name": "iwafu",
+          "is_official": false,
+          "retrieved_date": "2026-12-19"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": []
     }
   ]
 }
