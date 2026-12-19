@@ -616,6 +616,12 @@ def event_jsonld(festivals):
             "@type": "Event",
             "name": f.get('name', ''),
             "startDate": date_start,
+        }
+        # 同じ祭りがトップ・都道府県・月別の複数ページに載るため、祭りIDから安定した @id を付け同一Eventと示す
+        fest_id = f.get('id', '')
+        if isinstance(fest_id, str) and re.fullmatch(r'[A-Za-z0-9_-]+', fest_id.strip()):
+            event["@id"] = f"{SITE_BASE_URL}/#event-{fest_id.strip()}"
+        event.update({
             # 名称に【…中止…】と明記された祭りは中止扱い、それ以外は予定どおり
             "eventStatus": (
                 "https://schema.org/EventCancelled"
@@ -635,7 +641,7 @@ def event_jsonld(festivals):
                     "addressCountry": "JP",
                 },
             },
-        }
+        })
         start_time = _jsonld_time(f.get('time_start'))
         if start_time:
             event["startDate"] = f"{date_start}T{start_time}:00+09:00"
