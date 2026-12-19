@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 18:03",
+  "last_updated": "2026-12-19 12:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -69823,6 +69823,105 @@
       "requires_check": false,
       "diff_status": "UNCHANGED",
       "updated_fields": []
+    },
+    {
+      "alternate_names": [],
+      "similar_name_warning": false,
+      "ticket_url": "不明",
+      "sns_accounts": {
+        "instagram": "不明"
+      },
+      "video_url": "不明",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "price": "",
+      "name": "洞爺湖温泉冬花火",
+      "prefecture": "北海道",
+      "city": "虻田郡洞爺湖町",
+      "date_start": "2027-02-03",
+      "date_end": "2027-02-12",
+      "date_note": "2027年2月3日（水）〜2月12日（金）の毎夜。北海道公式観光サイト等による",
+      "time_start": "20:30",
+      "time_end": "20:38",
+      "rain_policy": "荒天時は中止",
+      "organizer": "不明（問い合わせ：洞爺湖温泉観光協会）",
+      "genre": [
+        "花火"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "history_years": "不明",
+      "history_description": "冬の洞爺湖温泉街で毎夜約8分間打ち上げられる花火。花火の前後は温泉街の「にぎわい広場」も会場となる",
+      "food_stalls": "不明",
+      "access": "JR洞爺駅から車で約20分。洞爺湖温泉バスターミナルから徒歩約10分（会場：洞爺湖汽船本社前桟橋）。専用駐車場なし",
+      "official_url": "不明",
+      "sources": [
+        {
+          "url": "https://www.visit-hokkaido.jp/event/detail_11036.html",
+          "site_name": "北海道公式観光サイト GoodDay北海道",
+          "is_official": true,
+          "retrieved_date": "2026-12-19"
+        },
+        {
+          "url": "https://www.enjoytokyo.jp/event/2091959/",
+          "site_name": "レッツエンジョイ東京",
+          "is_official": false,
+          "retrieved_date": "2026-12-19"
+        }
+      ],
+      "trust_level": "中",
+      "requires_check": false,
+      "id": "festival_1157"
+    },
+    {
+      "alternate_names": [],
+      "similar_name_warning": false,
+      "ticket_url": "不明",
+      "sns_accounts": {
+        "instagram": "不明"
+      },
+      "video_url": "不明",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "price": "",
+      "name": "角館の火振りかまくら",
+      "prefecture": "秋田県",
+      "city": "仙北市角館町",
+      "date_start": "2027-02-14",
+      "date_end": "2027-02-14",
+      "date_note": "毎年2月14日開催の小正月行事（仙北市資料による）。2027年の公式発表は未確認",
+      "time_start": "不明",
+      "time_end": "不明",
+      "rain_policy": "不明",
+      "organizer": "不明",
+      "genre": [
+        "火祭り",
+        "小正月行事"
+      ],
+      "scale": "市指定",
+      "is_free": true,
+      "history_years": 400,
+      "history_description": "炭俵に縄を結び付けて火をつけ、円を描くように振り回して火で身体を清め、無病息災・家内安全を祈る小正月行事。400年以上の歴史を持つ仙北市指定無形民俗文化財",
+      "food_stalls": "不明",
+      "access": "不明",
+      "official_url": "不明",
+      "sources": [
+        {
+          "url": "https://www.city.semboku.akita.jp/file/12807.pdf",
+          "site_name": "仙北市",
+          "is_official": true,
+          "retrieved_date": "2026-12-19"
+        }
+      ],
+      "trust_level": "低",
+      "requires_check": true,
+      "id": "festival_1158"
     }
   ]
 }
