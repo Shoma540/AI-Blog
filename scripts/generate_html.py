@@ -544,17 +544,29 @@ def format_date(date_str):
         return date_str
 
 
+def date_time_html(date_str):
+    """表示用の日付文字列を返す。YYYY-MM-DD 形式なら <time datetime> で囲む（それ以外はエスケープのみ）。"""
+    label = esc(format_date(date_str))
+    if isinstance(date_str, str):
+        try:
+            datetime.strptime(date_str, '%Y-%m-%d')
+            return f'<time datetime="{date_str}">{label}</time>'
+        except ValueError:
+            pass
+    return label
+
+
 def festival_card_html(f, img_path_prefix="", index=None):
     trust = f.get('trust_level', '低')
     trust_color = TRUST_COLORS.get(trust, '#999')
     check_badge = '<span class="badge badge-check"><span aria-hidden="true">⚠️</span> 要確認</span>' if f.get('requires_check') else ''
     genres = f.get('genre') or []
     genre_badges = ''.join(f'<span class="badge badge-genre">{g}</span>' for g in genres[:2])
-    date_start = format_date(f.get('date_start', ''))
     date_end = f.get('date_end', '')
-    date_label = date_start
+    # 有効な日付（YYYY-MM-DD）は <time datetime> で囲み機械可読にする（表示文字列は従来どおり）
+    date_label = date_time_html(f.get('date_start', ''))
     if date_end and date_end != f.get('date_start', ''):
-        date_label += f" 〜 {format_date(date_end)}"
+        date_label += f" 〜 {date_time_html(date_end)}"
     pref = f.get('prefecture', '')
     city = f.get('city', '')
     location = f"{pref} {city}".strip()
@@ -572,7 +584,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
   <img class="card-img" src="{img_url}" alt="{esc(f.get('name',''))}" width="928" height="1152" {img_attrs}>
   <div class="card-body">
     <h3 class="card-name">{esc(f.get('name',''))}</h3>
-    <div class="card-date"><span aria-hidden="true">📅</span> {esc(date_label)}</div>
+    <div class="card-date"><span aria-hidden="true">📅</span> {date_label}</div>
     <div class="card-location"><span aria-hidden="true">📍</span> {esc(location)}</div>
     <div class="card-badges">
       {genre_badges}
