@@ -983,6 +983,18 @@
       "verify_after": "2026-12-23",
       "result": "",
       "commit": "06d441fc1c96d8b8b87f187fd96574a6e90dd04f"
+    },
+    {
+      "date": "2026-12-20 18:05",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期。祭りカードの日付が単なるテキストで、機械可読な日付情報がHTML本文に無かった。",
+      "action": "scripts/generate_html.py に date_time_html() を追加し、festival_card_html() の日付欄で YYYY-MM-DD 形式の開始日・終了日を <time datetime=\"YYYY-MM-DD\"> で囲むようにした。表示文字列は変更なし、「不明」「中止」「延期」等は従来どおりテキストのまま（全カード表示ページ）。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "本文中の日付が機械可読になり、検索エンジンや支援技術が開催日を正しく解釈しやすくなる。検索経由の流入・表示回数の増加につながるはず。",
+      "verify_after": "2026-12-23",
+      "result": "",
+      "commit": "56fe474d09459a795bc33e09480ca536f5fe9d20"
     }
   ]
 }
