@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 18:04",
+  "last_updated": "2026-12-20 12:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -69973,6 +69973,51 @@
         }
       ],
       "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1160",
+      "name": "鳥羽の火祭り",
+      "alternate_names": [],
+      "similar_name_warning": true,
+      "prefecture": "愛知県",
+      "city": "西尾市",
+      "date_start": "2027-02-14",
+      "date_end": "2027-02-14",
+      "date_note": "毎年2月第2日曜日開催。雨天時は2月15日（月）に延期。15:00頃みそぎ、19:30頃神事開始、20:00頃すずみに点火。※三重県鳥羽市の行事とは別",
+      "time_start": "15:00",
+      "time_end": "不明",
+      "rain_policy": "雨天時は翌日（2月15日）に延期",
+      "organizer": "不明（会場：鳥羽神明社。問い合わせ：西尾観光案内所）",
+      "genre": [
+        "火祭り",
+        "神事"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": 1200,
+      "history_description": "約1200年前に始まったとされる鳥羽神明社の神事。竹と茅で作った高さ約5mの「すずみ」に点火し、福地・乾地の二地区の奉仕者が炎の中から神木と十二縄を取り出して神前に供える。燃え具合と勝敗でその年の天候と豊凶を占う。",
+      "food_stalls": "不明",
+      "crowd_level": "混雑（臨時駐車場あり・公共交通機関推奨）",
+      "visitors": "不明",
+      "access": "名鉄蒲郡線「三河鳥羽」駅から徒歩約10分。会場：鳥羽神明社（西尾市鳥羽町西迫89）",
+      "official_url": "https://aichinow.pref.aichi.jp/events/detail/144/",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://aichinow.pref.aichi.jp/events/detail/144/",
+          "site_name": "Aichi Now（愛知県公式観光サイト）",
+          "is_official": true,
+          "retrieved_date": "2026-12-20"
+        }
+      ],
+      "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
       "diff_status": "NEW",
