@@ -720,6 +720,9 @@ def event_jsonld(festivals):
                 offer["url"] = official_url
             event["offers"] = offer
         else:
+            if f.get('is_free') is False:
+                # 有料と判明している祭り（is_free が false の場合のみ。不明時は付けない）は無料でないことを明示する
+                event["isAccessibleForFree"] = False
             # 有料の祭りは、チケット販売ページ（http(s)始まりの有効なURL）があれば Offer として示す
             # （金額は推測しないため price は付けない）
             ticket_url = f.get('ticket_url', '')
