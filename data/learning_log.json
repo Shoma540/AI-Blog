@@ -971,6 +971,18 @@
       "verify_after": "2026-12-22",
       "result": "",
       "commit": "b36f2e26de9a62e10031fe74676688a2f4f73a69"
+    },
+    {
+      "date": "2026-12-20 12:10",
+      "analysis": "GA4過去7日セッション0件（データ不十分期が継続）。無料の祭りには schema.org Event の isAccessibleForFree: true を出力していたが、有料と判明している祭り（is_free=false）には無料かどうかの情報が構造化データ上になく、無料/有料の区別が検索エンジンに伝わらなかった。",
+      "action": "scripts/generate_html.py の event_jsonld() で、is_free が false（有料と判明）の祭りに isAccessibleForFree: false を出力するようにした（不明時は付けない）。表示HTMLは変更なし、JSON-LDのみ（index・月別・都道府県の45ページ、Event 202件に反映）。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "検索エンジンが有料イベントを正しく区別でき、「無料 祭り」などの検索で無料の祭りが適切に表示され、検索結果の精度と流入の質が上がるはず。",
+      "verify_after": "2026-12-23",
+      "result": "",
+      "commit": "06d441fc1c96d8b8b87f187fd96574a6e90dd04f"
     }
   ]
 }
