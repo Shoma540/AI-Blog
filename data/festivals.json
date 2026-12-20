@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 12:03",
+  "last_updated": "2026-12-20 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -70020,8 +70020,121 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": []
+    },
+    {
+      "alternate_names": [
+        "横手の梵天",
+        "梵天奉納祭"
+      ],
+      "similar_name_warning": false,
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "sns_accounts": {},
+      "video_url": "",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "food_stalls": "不明",
+      "visitors": "不明",
+      "official_url": "",
+      "id": "festival_1161",
+      "name": "横手のぼんでん（旭岡山神社梵天奉納）",
+      "prefecture": "秋田県",
+      "city": "横手市",
+      "date_start": "2027-02-16",
+      "date_end": "2027-02-17",
+      "date_note": "例年2月16日にぼんでんコンクール（横手市役所前）、2月17日に旭岡山神社へ奉納。2027年の公式日程は未確認（横手の雪まつりは2029年まで日程変更の試行中のため要確認）。",
+      "time_start": "不明",
+      "time_end": "不明",
+      "rain_policy": "不明",
+      "organizer": "不明（問い合わせ：横手市観光協会）",
+      "genre": [
+        "神事",
+        "梵天"
+      ],
+      "scale": "その他",
+      "history_years": 181,
+      "history_description": "弘化2年（1845年）、横手城主・戸村十太夫が主催した巻狩りが起源と伝わる。豪華な飾りを付けた梵天を担いだ若者たちが市役所前から旭岡山神社まで約3.5kmを練り歩き、境内では先陣を争う激しい押し合いとなる。",
+      "crowd_level": "不明",
+      "access": "会場：横手市役所前〜旭岡山神社（秋田県横手市）。詳細は不明",
+      "sources": [
+        {
+          "url": "https://tabi-mag.jp/yokote-bonden/",
+          "site_name": "ニッポン旅マガジン",
+          "is_official": false,
+          "retrieved_date": "2026-12-20"
+        },
+        {
+          "url": "https://www.mlit.go.jp/tagengo-db/zhCN/R3-00445.html",
+          "site_name": "観光庁 多言語解説文データベース",
+          "is_official": true,
+          "retrieved_date": "2026-12-20"
+        }
+      ],
+      "trust_level": "中",
+      "requires_check": true
+    },
+    {
+      "alternate_names": [
+        "加勢鳥",
+        "カセ鳥まつり"
+      ],
+      "similar_name_warning": false,
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "sns_accounts": {},
+      "video_url": "",
+      "conflict_note": "⚠️ 矛盾：開催日をキヤノン「祭りと」は旧暦正月13日としており、他ソースの2月11日と一致しない",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "food_stalls": "不明",
+      "visitors": "不明",
+      "official_url": "",
+      "id": "festival_1162",
+      "name": "上山カセ鳥",
+      "prefecture": "山形県",
+      "city": "上山市",
+      "date_start": "2027-02-11",
+      "date_end": "2027-02-11",
+      "date_note": "例年2月11日開催。2027年の公式日程は未発表。",
+      "time_start": "10:00",
+      "time_end": "15:00",
+      "rain_policy": "不明",
+      "organizer": "不明",
+      "genre": [
+        "伝統行事"
+      ],
+      "scale": "その他",
+      "history_years": "不明",
+      "history_description": "ケンダイと呼ばれるわらの蓑をかぶった「カセ鳥」が「カッカッカーのカッカッカー」と叫びながら市内を練り歩き、見物人が水を浴びせて火伏せ・商売繁盛・五穀豊穣を願う小正月行事。",
+      "crowd_level": "不明",
+      "access": "会場：上山城周辺ほか市内（山形県上山市）。詳細は不明",
+      "sources": [
+        {
+          "url": "https://tabi-mag.jp/kasedori/",
+          "site_name": "ニッポン旅マガジン",
+          "is_official": false,
+          "retrieved_date": "2026-12-20"
+        },
+        {
+          "url": "https://en.japantravel.com/event/kasedori-festival/61096",
+          "site_name": "Japan Travel",
+          "is_official": false,
+          "retrieved_date": "2026-12-20"
+        },
+        {
+          "url": "https://canon.jp/biz/solution/contentspromotion/matsurito/matsuri/kaminoyama",
+          "site_name": "キヤノン 祭りと",
+          "is_official": false,
+          "retrieved_date": "2026-12-20"
+        }
+      ],
+      "trust_level": "中",
+      "requires_check": true
     }
   ]
 }
