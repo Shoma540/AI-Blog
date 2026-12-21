@@ -572,6 +572,14 @@ def festival_card_html(f, img_path_prefix="", index=None):
     location = f"{pref} {city}".strip()
     img_url = get_image_url(f)
     img_attrs = 'loading="eager" fetchpriority="high" decoding="async"' if index == 0 else 'loading="lazy" decoding="async"'
+    # カード画像は祭り本体の写真ではなくジャンル別の共通イラストのため、直後の見出し（祭り名）の重複読み上げを避け、
+    # 実際の内容（どのジャンルのイラストか）を代替テキストにする
+    img_file = select_image_filename(f)
+    alt_genre = next(
+        (g for g in list(GENRE_PRIORITY) + list(genres) if g in genres and GENRE_IMAGES.get(g) == img_file),
+        '祭り',
+    )
+    img_alt = f"{alt_genre}のイメージイラスト"
     official_url = f.get('official_url', '')
     official_link = ''
     if official_url and official_url != '不明' and official_url.startswith(('http://', 'https://')):
@@ -581,7 +589,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
             f'<span aria-hidden="true">🔗</span> 公式サイト</a>'
         )
     return f"""<div class="festival-card">
-  <img class="card-img" src="{img_url}" alt="{esc(f.get('name',''))}" width="928" height="1152" {img_attrs}>
+  <img class="card-img" src="{img_url}" alt="{esc(img_alt)}" width="928" height="1152" {img_attrs}>
   <div class="card-body">
     <h3 class="card-name">{esc(f.get('name',''))}</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> {date_label}</div>
