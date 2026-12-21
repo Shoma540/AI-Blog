@@ -561,7 +561,8 @@ def festival_card_html(f, img_path_prefix="", index=None):
     trust_color = TRUST_COLORS.get(trust, '#999')
     check_badge = '<span class="badge badge-check"><span aria-hidden="true">⚠️</span> 要確認</span>' if f.get('requires_check') else ''
     genres = f.get('genre') or []
-    genre_badges = ''.join(f'<span class="badge badge-genre">{g}</span>' for g in genres[:2])
+    # ジャンル名もデータ由来の文字列のため、祭り名・所在地と同様に HTML エスケープしてから表示する
+    genre_badges = ''.join(f'<span class="badge badge-genre">{esc(g)}</span>' for g in genres[:2])
     date_end = f.get('date_end', '')
     # 有効な日付（YYYY-MM-DD）は <time datetime> で囲み機械可読にする（表示文字列は従来どおり）
     date_label = date_time_html(f.get('date_start', ''))
