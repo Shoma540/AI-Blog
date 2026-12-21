@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 12:04",
+  "last_updated": "2026-12-21 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -70143,7 +70143,7 @@
       "video_url": "",
       "ticket_url": "",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "official_url": "",
       "history_years": 39,
@@ -70188,7 +70188,7 @@
       "video_url": "",
       "ticket_url": "",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "official_url": "",
       "history_years": "不明",
@@ -70241,7 +70241,7 @@
       "video_url": "",
       "ticket_url": "",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "official_url": "",
       "history_years": "不明",
@@ -70284,6 +70284,141 @@
       "trust_level": "低",
       "requires_check": true,
       "id": "festival_1165"
+    },
+    {
+      "alternate_names": [],
+      "similar_name_warning": false,
+      "sns_accounts": {},
+      "video_url": "",
+      "ticket_url": "",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "official_url": "",
+      "history_years": "不明",
+      "visitors": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "rain_policy": "不明",
+      "price": "",
+      "requires_check": false,
+      "trust_level": "低",
+      "history_description": "雪灯籠約1,000本のロウソクが冬の夜を照らすイベント。来場者も雪でオリジナルの雪ほたるを作れ、ピアノとチェロの演奏も行われる",
+      "scale": "その他",
+      "name": "七ヶ谷雪ほたる",
+      "prefecture": "新潟県",
+      "city": "岩船郡関川村",
+      "date_start": "2027-02-07",
+      "date_end": "2027-02-07",
+      "date_note": "16:30に雪灯籠へ点灯。事前予約不要",
+      "time_start": "16:30",
+      "time_end": "不明",
+      "organizer": "不明（問い合わせ：タランペクラブ）",
+      "genre": [
+        "雪灯り",
+        "冬祭り"
+      ],
+      "is_free": true,
+      "access": "JR米坂線「越後下関駅」から車で約10分",
+      "sources": [
+        {
+          "url": "https://niigata-kankou.or.jp/event/detail_14431.html",
+          "site_name": "にいがた観光ナビ",
+          "is_official": false,
+          "retrieved_date": "2026-12-21"
+        }
+      ],
+      "id": "festival_1166"
+    },
+    {
+      "alternate_names": [],
+      "similar_name_warning": false,
+      "sns_accounts": {},
+      "video_url": "",
+      "ticket_url": "",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "official_url": "",
+      "history_years": "不明",
+      "visitors": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "rain_policy": "不明",
+      "price": "",
+      "requires_check": false,
+      "trust_level": "低",
+      "history_description": "御神殿で厄除け・家内安全を祈る「幸せ星まつり神事」の後、巫女による福豆まき行事が行われる",
+      "scale": "その他",
+      "name": "鷲尾愛宕神社 大節分祭",
+      "prefecture": "福岡県",
+      "city": "福岡市西区",
+      "date_start": "2027-02-03",
+      "date_end": "2027-02-03",
+      "date_note": "毎年2月3日開催。神事の後、11:30から巫女による福豆まき",
+      "time_start": "11:30",
+      "time_end": "不明",
+      "organizer": "不明（会場：鷲尾愛宕神社）",
+      "genre": [
+        "節分",
+        "神事"
+      ],
+      "is_free": true,
+      "access": "福岡市地下鉄空港線「室見駅」から徒歩約15〜20分、西鉄バス「愛宕神社前」から徒歩約10分。駐車場あり",
+      "sources": [
+        {
+          "url": "https://www.crossroadfukuoka.jp/event/13573",
+          "site_name": "クロスロードふくおか",
+          "is_official": false,
+          "retrieved_date": "2026-12-21"
+        }
+      ],
+      "id": "festival_1167"
+    },
+    {
+      "alternate_names": [],
+      "similar_name_warning": false,
+      "sns_accounts": {},
+      "video_url": "",
+      "ticket_url": "",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "official_url": "",
+      "history_years": 27,
+      "visitors": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "rain_policy": "不明",
+      "price": "",
+      "requires_check": false,
+      "trust_level": "低",
+      "history_description": "上の段・上八沢などの町並みに約4,000個のアイスキャンドルが並び、雪像も展示される",
+      "scale": "その他",
+      "name": "第27回 信州木曽ふくしま雪灯りの散歩路",
+      "prefecture": "長野県",
+      "city": "木曽郡木曽町",
+      "date_start": "不明",
+      "date_end": "不明",
+      "date_note": "2027年2月上旬開催予定（詳細日程未発表）",
+      "time_start": "不明",
+      "time_end": "不明",
+      "organizer": "不明（問い合わせ：木曽おんたけ観光局ほか）",
+      "genre": [
+        "雪灯り",
+        "冬祭り"
+      ],
+      "is_free": true,
+      "access": "JR中央本線「木曽福島駅」から徒歩1〜15分",
+      "sources": [
+        {
+          "url": "https://www.iwafu.com/en/events/1052984",
+          "site_name": "iwafu",
+          "is_official": false,
+          "retrieved_date": "2026-12-21"
+        }
+      ],
+      "id": "festival_1168"
     }
   ]
 }
