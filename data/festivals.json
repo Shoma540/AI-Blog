@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 18:03",
+  "last_updated": "2026-12-21 12:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -70035,7 +70035,7 @@
       "sns_accounts": {},
       "video_url": "",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "food_stalls": "不明",
       "visitors": "不明",
@@ -70089,7 +70089,7 @@
       "sns_accounts": {},
       "video_url": "",
       "conflict_note": "⚠️ 矛盾：開催日をキヤノン「祭りと」は旧暦正月13日としており、他ソースの2月11日と一致しない",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "food_stalls": "不明",
       "visitors": "不明",
@@ -70135,6 +70135,155 @@
       ],
       "trust_level": "中",
       "requires_check": true
+    },
+    {
+      "alternate_names": [],
+      "similar_name_warning": false,
+      "sns_accounts": {},
+      "video_url": "",
+      "ticket_url": "",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "official_url": "",
+      "history_years": 39,
+      "visitors": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "rain_policy": "不明",
+      "name": "第39回北広島ふれあい雪まつり",
+      "prefecture": "北海道",
+      "city": "北広島市",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-07",
+      "date_note": "6日11:00〜19:00、7日10:00〜15:00",
+      "time_start": "10:00",
+      "time_end": "19:00",
+      "organizer": "北海道きたひろ観光協会",
+      "genre": [
+        "雪まつり",
+        "冬祭り"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "スカイランタン打ち上げは1基2,000円（事前申込制・12月10日締切）",
+      "history_description": "1989年頃から続く北広島市の冬のイベント。雪のジャンボすべり台、スノーボード体験、スノーモービルのそり引き、200個のスカイランタン打ち上げ（6日18:00〜）などが行われる。",
+      "access": "会場：北広島市総合体育館・イベント広場（北広島市共栄315）",
+      "sources": [
+        {
+          "url": "https://www.hokkaido-np.co.jp/event/83453/",
+          "site_name": "北海道新聞 道新イベント",
+          "is_official": false,
+          "retrieved_date": "2026-12-21"
+        }
+      ],
+      "trust_level": "低",
+      "requires_check": true,
+      "id": "festival_1163"
+    },
+    {
+      "alternate_names": [],
+      "similar_name_warning": false,
+      "sns_accounts": {},
+      "video_url": "",
+      "ticket_url": "",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "official_url": "",
+      "history_years": "不明",
+      "visitors": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "rain_policy": "不明",
+      "name": "湯河原梅林 梅の宴",
+      "prefecture": "神奈川県",
+      "city": "足柄下郡湯河原町",
+      "date_start": "2027-02-06",
+      "date_end": "2027-03-07",
+      "date_note": "2027年の期間はまとめサイト掲載情報（2026年は2月7日〜3月8日）。開花状況により変更の可能性あり",
+      "time_start": "09:00",
+      "time_end": "16:00",
+      "organizer": "不明",
+      "genre": [
+        "花まつり",
+        "梅まつり"
+      ],
+      "scale": "その他",
+      "is_free": false,
+      "price": "入園料300円（中学生以下・町民・町内宿泊者は無料）※2027年の公式料金は要確認",
+      "history_description": "幕山公園の山裾に約4,000本の紅白の梅が咲く梅林で、開花時期に合わせて「梅の宴」が開かれる。",
+      "access": "会場：幕山公園（湯河原町鍛冶屋）。JR湯河原駅からバス",
+      "sources": [
+        {
+          "url": "https://eleschool-compass.com/taiken/column/ume-matsuri-2027.html",
+          "site_name": "スクールコンパス",
+          "is_official": false,
+          "retrieved_date": "2026-12-21"
+        },
+        {
+          "url": "https://kanagawa-kankou.or.jp/event/844",
+          "site_name": "観光かながわNOW",
+          "is_official": true,
+          "retrieved_date": "2026-12-21"
+        }
+      ],
+      "trust_level": "低",
+      "requires_check": true,
+      "id": "festival_1164"
+    },
+    {
+      "alternate_names": [
+        "佐布里池梅まつり"
+      ],
+      "similar_name_warning": false,
+      "sns_accounts": {},
+      "video_url": "",
+      "ticket_url": "",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "official_url": "",
+      "history_years": "不明",
+      "visitors": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "rain_policy": "不明",
+      "name": "第36回佐布里池梅まつり",
+      "prefecture": "愛知県",
+      "city": "知多市",
+      "date_start": "2027-02-13",
+      "date_end": "2027-03-14",
+      "date_note": "2027年の期間はまとめサイト掲載情報。例年1月頃に公式発表（2026年は2月14日〜3月15日）",
+      "time_start": "10:00",
+      "time_end": "16:00",
+      "organizer": "佐布里池梅まつり実行委員会",
+      "genre": [
+        "花まつり",
+        "梅まつり"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "一部イベントは有料",
+      "history_description": "佐布里池周辺に25種類・約6,000本の梅が植えられた愛知県内有数の梅林で開かれる梅まつり。期間中はライトアップやウォーキング、グルメ出店などが行われる。",
+      "access": "名鉄常滑線「朝倉」駅から知多バス「梅の館口」下車徒歩5分",
+      "sources": [
+        {
+          "url": "https://eleschool-compass.com/taiken/column/ume-matsuri-2027.html",
+          "site_name": "スクールコンパス",
+          "is_official": false,
+          "retrieved_date": "2026-12-21"
+        },
+        {
+          "url": "https://aichinow.pref.aichi.jp/events/detail/84/",
+          "site_name": "Aichi Now（愛知県公式観光サイト）",
+          "is_official": true,
+          "retrieved_date": "2026-12-21"
+        }
+      ],
+      "trust_level": "低",
+      "requires_check": true,
+      "id": "festival_1165"
     }
   ]
 }
