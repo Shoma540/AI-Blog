@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 12:03",
+  "last_updated": "2026-12-22 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -70427,7 +70427,7 @@
       "video_url": "",
       "ticket_url": "",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "official_url": "",
       "visitors": "不明",
@@ -70472,7 +70472,7 @@
       "video_url": "",
       "ticket_url": "",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "official_url": "",
       "visitors": "不明",
@@ -70512,6 +70512,96 @@
           "url": "https://www.iwafu.com/en/events/1177414",
           "site_name": "iwafu",
           "is_official": false,
+          "retrieved_date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "alternate_names": [],
+      "similar_name_warning": false,
+      "sns_accounts": {},
+      "video_url": "",
+      "ticket_url": "",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "official_url": "",
+      "visitors": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "requires_check": false,
+      "trust_level": "低",
+      "scale": "その他",
+      "history_years": "不明",
+      "organizer": "不明",
+      "rain_policy": "不明",
+      "id": "festival_1171",
+      "name": "真清田神社 どんど焼き",
+      "prefecture": "愛知県",
+      "city": "一宮市",
+      "date_start": "2027-01-15",
+      "date_end": "2027-01-15",
+      "date_note": "小正月の行事",
+      "time_start": "08:30",
+      "time_end": "不明",
+      "genre": [
+        "火祭り",
+        "どんど焼き"
+      ],
+      "is_free": "不明",
+      "price": "",
+      "history_description": "尾張国一宮・真清田神社の境内本殿前で、古いお札や正月飾りをお焚き上げする。竹竿の先に餅を付けて火であぶり、無病息災を願う",
+      "access": "名鉄・JR尾張一宮駅から徒歩約8分／名神高速一宮ICから車で約20分（正月期間は駐車場利用不可）",
+      "sources": [
+        {
+          "url": "https://aichinow.pref.aichi.jp/events/detail/1931/",
+          "site_name": "Aichi Now（愛知県公式観光サイト）",
+          "is_official": true,
+          "retrieved_date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "alternate_names": [],
+      "similar_name_warning": false,
+      "sns_accounts": {},
+      "video_url": "",
+      "ticket_url": "",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "official_url": "",
+      "visitors": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "requires_check": false,
+      "trust_level": "低",
+      "scale": "その他",
+      "history_years": "不明",
+      "organizer": "不明",
+      "rain_policy": "不明",
+      "id": "festival_1172",
+      "name": "房総のむら どんど焼き",
+      "prefecture": "千葉県",
+      "city": "印旛郡栄町",
+      "date_start": "2027-01-09",
+      "date_end": "2027-01-09",
+      "date_note": "会場：千葉県立房総のむら 上総の農家",
+      "time_start": "10:00",
+      "time_end": "12:00",
+      "genre": [
+        "火祭り",
+        "どんど焼き"
+      ],
+      "is_free": false,
+      "price": "体験料300円（別途入場料が必要）",
+      "history_description": "正月飾りを燃やし、その火で餅を焼いて無病息災を祈る小正月の火祭りを、県立の体験博物館で再現・体験できる",
+      "access": "不明（会場：千葉県印旛郡栄町龍角寺1028 千葉県立房総のむら）",
+      "sources": [
+        {
+          "url": "https://maruchiba.jp/event/detail_13424.html",
+          "site_name": "まるごとe!ちば（千葉県公式観光物産サイト）",
+          "is_official": true,
           "retrieved_date": "2026-12-22"
         }
       ]
