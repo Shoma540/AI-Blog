@@ -570,6 +570,10 @@ def festival_card_html(f, img_path_prefix="", index=None):
         date_label += f" 〜 {date_time_html(date_end)}"
     pref = f.get('prefecture', '')
     city = f.get('city', '')
+    # 市区町村が「不明」のみ（補足なし）の場合は「〇〇県 不明」と見えないよう都道府県だけを表示する
+    # （補足付きの「不明（…）」は情報として残す）
+    if isinstance(city, str) and city.strip() == '不明':
+        city = ''
     location = f"{pref} {city}".strip()
     img_url = get_image_url(f)
     img_attrs = 'loading="eager" fetchpriority="high" decoding="async"' if index == 0 else 'loading="lazy" decoding="async"'
