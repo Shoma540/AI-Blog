@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 18:03",
+  "last_updated": "2026-12-22 12:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -70292,7 +70292,7 @@
       "video_url": "",
       "ticket_url": "",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "official_url": "",
       "history_years": "不明",
@@ -70337,7 +70337,7 @@
       "video_url": "",
       "ticket_url": "",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "official_url": "",
       "history_years": "不明",
@@ -70382,7 +70382,7 @@
       "video_url": "",
       "ticket_url": "",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "official_url": "",
       "history_years": 27,
@@ -70419,6 +70419,102 @@
         }
       ],
       "id": "festival_1168"
+    },
+    {
+      "alternate_names": [],
+      "similar_name_warning": false,
+      "sns_accounts": {},
+      "video_url": "",
+      "ticket_url": "",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "official_url": "",
+      "visitors": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "requires_check": false,
+      "trust_level": "低",
+      "scale": "その他",
+      "id": "festival_1169",
+      "name": "花背リゾート どんど焼きとお餅つき",
+      "prefecture": "京都府",
+      "city": "京都市左京区",
+      "date_start": "2027-01-17",
+      "date_end": "2027-01-17",
+      "date_note": "事前申込制（電話受付：2026年12月2日〜12月25日、山村都市交流の森 075-746-0439）",
+      "time_start": "10:00",
+      "time_end": "12:00",
+      "rain_policy": "荒天中止",
+      "organizer": "株式会社花背山の家協会・京都市",
+      "genre": [
+        "どんど焼き",
+        "小正月行事"
+      ],
+      "is_free": false,
+      "price": "中学生以上1,500円、小学生1,000円、3歳以上の未就学児500円",
+      "history_years": "不明",
+      "history_description": "花背の山村都市交流の森で行われる小正月のどんど焼きとお餅つき体験",
+      "access": "京阪出町柳駅から京都バス32系統（広河原行き）「花背交流の森前」下車すぐ（約90分）。駐車場あり（1台500円/日）",
+      "sources": [
+        {
+          "url": "https://ja.kyoto.travel/event/single.php?event_id=16179",
+          "site_name": "京都観光Navi",
+          "is_official": true,
+          "retrieved_date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "alternate_names": [],
+      "similar_name_warning": false,
+      "sns_accounts": {},
+      "video_url": "",
+      "ticket_url": "",
+      "conflict_note": "",
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "official_url": "",
+      "visitors": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "requires_check": false,
+      "trust_level": "低",
+      "scale": "その他",
+      "id": "festival_1170",
+      "name": "第50回戦国肥後国衆まつり",
+      "prefecture": "熊本県",
+      "city": "玉名郡和水町",
+      "date_start": "2027-02-14",
+      "date_end": "2027-02-14",
+      "date_note": "第50回の節目。合戦再現の参加者募集は2027年1月4日17時締切",
+      "time_start": "09:30",
+      "time_end": "15:30",
+      "rain_policy": "不明",
+      "organizer": "不明",
+      "genre": [
+        "歴史祭り",
+        "武者行列"
+      ],
+      "is_free": true,
+      "price": "",
+      "history_years": "不明",
+      "history_description": "戦国時代末期の肥後国衆一揆「和仁田中城の戦い」を伝える祭り。甲冑姿の武者行列や火縄銃・刀による合戦再現、火縄銃演武、地元神楽、木製そりで競う「先陣修羅レース」、楽市・楽座などが行われる",
+      "access": "不明（会場：和水町多目的広場）",
+      "sources": [
+        {
+          "url": "https://www.iwafu.com/jp/articles/346",
+          "site_name": "iwafu",
+          "is_official": false,
+          "retrieved_date": "2026-12-22"
+        },
+        {
+          "url": "https://www.iwafu.com/en/events/1177414",
+          "site_name": "iwafu",
+          "is_official": false,
+          "retrieved_date": "2026-12-22"
+        }
+      ]
     }
   ]
 }
