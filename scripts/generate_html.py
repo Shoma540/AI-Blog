@@ -589,7 +589,8 @@ def festival_card_html(f, img_path_prefix="", index=None):
             f'rel="noopener noreferrer" aria-label="{esc(f.get("name",""))}の公式サイト（新しいタブで開きます）">'
             f'<span aria-hidden="true">🔗</span> 公式サイト</a>'
         )
-    return f"""<div class="festival-card">
+    # 各カードは単独で完結した祭り情報のため、意味的な区切りとして <article> で囲む（見た目はクラスのCSSで従来どおり）
+    return f"""<article class="festival-card">
   <img class="card-img" src="{img_url}" alt="{esc(img_alt)}" width="928" height="1152" {img_attrs}>
   <div class="card-body">
     <h3 class="card-name">{esc(f.get('name',''))}</h3>
@@ -602,7 +603,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     </div>
     {official_link}
   </div>
-</div>"""
+</article>"""
 
 
 def _jsonld_time(value):
