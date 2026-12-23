@@ -537,6 +537,10 @@ def select_image_filename(festival):
 def format_date(date_str):
     if not date_str:
         return "日程未定"
+    # 日程が未発表・未確認で「不明」と記録された祭りは、空の場合と同じく「日程未定」と表示する
+    # （カードに「📅 不明」とだけ出ると情報の欠落に見えるため。中止・延期などの表記はそのまま）
+    if isinstance(date_str, str) and date_str.strip() == '不明':
+        return "日程未定"
     try:
         d = datetime.strptime(date_str, '%Y-%m-%d')
         return f"{d.month}月{d.day}日"
