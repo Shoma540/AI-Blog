@@ -544,16 +544,27 @@ def format_date(date_str):
         return date_str
 
 
-def date_time_html(date_str):
-    """表示用の日付文字列を返す。YYYY-MM-DD 形式なら <time datetime> で囲む（それ以外はエスケープのみ）。"""
+def date_time_html(date_str, with_year=False):
+    """表示用の日付文字列を返す。YYYY-MM-DD 形式なら <time datetime> で囲む（それ以外はエスケープのみ）。
+    with_year=True のときは「2026年12月1日」のように年も表示する。"""
     label = esc(format_date(date_str))
     if isinstance(date_str, str):
         try:
-            datetime.strptime(date_str, '%Y-%m-%d')
+            d = datetime.strptime(date_str, '%Y-%m-%d')
+            if with_year:
+                label = esc(f"{d.year}年{d.month}月{d.day}日")
             return f'<time datetime="{date_str}">{label}</time>'
         except ValueError:
             pass
     return label
+
+
+def _spans_years(date_start, date_end):
+    """開始日と終了日がともに YYYY-MM-DD 形式で、年をまたぐ場合に True を返す。"""
+    try:
+        return datetime.strptime(date_start, '%Y-%m-%d').year != datetime.strptime(date_end, '%Y-%m-%d').year
+    except (TypeError, ValueError):
+        return False
 
 
 def festival_card_html(f, img_path_prefix="", index=None):
@@ -565,9 +576,12 @@ def festival_card_html(f, img_path_prefix="", index=None):
     genre_badges = ''.join(f'<span class="badge badge-genre">{esc(g)}</span>' for g in genres[:2])
     date_end = f.get('date_end', '')
     # 有効な日付（YYYY-MM-DD）は <time datetime> で囲み機械可読にする（表示文字列は従来どおり）
-    date_label = date_time_html(f.get('date_start', ''))
-    if date_end and date_end != f.get('date_start', ''):
-        date_label += f" 〜 {date_time_html(date_end)}"
+    date_start = f.get('date_start', '')
+    # 年をまたぐ開催期間（例: 12月1日〜1月17日）は月日だけだとどの年か分かりにくいため、両端に年を付ける
+    with_year = bool(date_end) and _spans_years(date_start, date_end)
+    date_label = date_time_html(date_start, with_year=with_year)
+    if date_end and date_end != date_start:
+        date_label += f" 〜 {date_time_html(date_end, with_year=with_year)}"
     pref = f.get('prefecture', '')
     city = f.get('city', '')
     # 市区町村が「不明」のみ（補足なし）の場合は「〇〇県 不明」と見えないよう都道府県だけを表示する
