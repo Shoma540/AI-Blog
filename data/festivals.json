@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 18:03",
+  "last_updated": "2026-12-23 12:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -70523,7 +70523,7 @@
       "video_url": "",
       "ticket_url": "",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "official_url": "",
       "visitors": "不明",
@@ -70568,7 +70568,7 @@
       "video_url": "",
       "ticket_url": "",
       "conflict_note": "",
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "official_url": "",
       "visitors": "不明",
@@ -70605,6 +70605,59 @@
           "retrieved_date": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "festival_1173",
+      "name": "KOIWAI Winter Lights 銀河農場の夜",
+      "alternate_names": [
+        "小岩井ウィンターライツ"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "岩手県",
+      "city": "岩手郡雫石町",
+      "date_start": "2026-12-01",
+      "date_end": "2027-01-17",
+      "date_note": "冬のイルミネーションイベント。花火打ち上げは2026年12月31日(木)18:30〜、2027年1月1日(金・祝)19:30〜。12月31日は16:00〜19:00（最終入場18:00）",
+      "time_start": "16:00",
+      "time_end": "20:00",
+      "rain_policy": "不明",
+      "organizer": "不明（問い合わせ：小岩井農場 019-692-4321）",
+      "genre": [
+        "イルミネーション",
+        "花火"
+      ],
+      "scale": "その他",
+      "is_free": false,
+      "price": "大人1,000円、小学生以下無料、ペット（犬）300円",
+      "ticket_url": "",
+      "history_years": "不明",
+      "history_description": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "JR田沢湖線「小岩井」駅からタクシー約5分。車は東北自動車道盛岡ICから約12km、無料駐車場あり（会場：小岩井農場まきば園 岩手県岩手郡雫石町丸谷地36-1）",
+      "official_url": "https://www.koiwaifarm.com/",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://sp.jorudan.co.jp/illumi/spot_105390.html",
+          "site_name": "ジョルダン イルミネーション特集",
+          "is_official": false,
+          "retrieved_date": "2026-12-23"
+        },
+        {
+          "url": "https://www.walkerplus.com/event/ar0203e84794/",
+          "site_name": "ウォーカープラス",
+          "is_official": false,
+          "retrieved_date": "2026-12-23"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": []
     }
   ]
 }
