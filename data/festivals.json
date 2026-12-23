@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 12:04",
+  "last_updated": "2026-12-23 18:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -64951,63 +64951,72 @@
     },
     {
       "id": "festival_1066",
-      "name": "十和田湖冬物語",
+      "name": "第29回 十和田湖冬物語2027",
       "alternate_names": [
+        "十和田湖冬物語",
         "十和田湖冬物語2026"
       ],
       "similar_name_warning": false,
       "prefecture": "青森県",
       "city": "十和田市",
-      "date_start": "2026-01-30",
-      "date_end": "2026-02-23",
-      "date_note": "金〜月曜・祝日開催（火・水・木は休止）。2026年2月11日(水・祝)は開催。",
-      "time_start": "不明",
-      "time_end": "不明",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-14",
+      "date_note": "2027年2月6日(土)〜14日(日)の連続9日間。冬花火は毎晩20:00〜（2月8日(月)・9日(火)は花火休止）",
+      "time_start": "11:00",
+      "time_end": "20:30",
       "rain_policy": "不明",
       "organizer": "十和田湖冬物語実行委員会事務局",
       "genre": [
         "花火"
       ],
       "scale": "その他",
-      "is_free": "不明",
-      "price": "不明",
+      "is_free": true,
+      "price": "スノーパーク入場無料。スノーチューブ10分300円、メッセージキャンドル1個700円など一部有料。休屋北駐車場 普通車500円/24時間",
       "ticket_url": "不明",
       "history_years": "不明",
       "history_description": "冬花火、雪あかり横丁の屋台、スノーパークなどが行われる十和田湖畔の冬季イベント。",
       "food_stalls": "雪あかり横丁の屋台",
       "crowd_level": "不明",
       "visitors": "不明",
-      "access": "十和田湖畔休屋多目的広場",
-      "official_url": "https://towadako-winter.com/",
+      "access": "十和田湖畔休屋 多目的広場（青森県十和田市奥瀬十和田湖畔休屋486）。十和田湖アクセスバス（事前予約制・片道1,650円）",
+      "official_url": "https://towadako-fes.com/winter/",
       "sns_accounts": {
         "instagram": "不明"
       },
       "video_url": "不明",
       "sources": [
         {
-          "url": "https://san-tatsu.jp/pressrelease/503152/",
-          "site_name": "さんたつ",
-          "is_official": false,
-          "retrieved_date": "2026-11-14"
-        },
-        {
-          "url": "https://tabi-mag.jp/towadako-winfes/",
-          "site_name": "タビマグ",
-          "is_official": false,
-          "retrieved_date": "2026-11-14"
-        },
-        {
-          "url": "https://www.tohokukanko.jp/festivals/detail_1011572.html",
-          "site_name": "東北観光推進機構",
+          "url": "https://towadako-fes.com/winter/",
+          "site_name": "十和田湖冬物語 公式特設サイト",
           "is_official": true,
-          "retrieved_date": "2026-11-14"
+          "retrieved_date": "2026-12-23"
+        },
+        {
+          "url": "https://watabi.org/articles/towadako-winter-story-2027",
+          "site_name": "watabi",
+          "is_official": false,
+          "retrieved_date": "2026-12-23"
         }
       ],
-      "trust_level": "高",
+      "trust_level": "中",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "UNCHANGED",
-      "updated_fields": [],
+      "diff_status": "UPDATED",
+      "updated_fields": [
+        "name",
+        "alternate_names",
+        "date_start",
+        "date_end",
+        "date_note",
+        "time_start",
+        "time_end",
+        "is_free",
+        "price",
+        "access",
+        "official_url",
+        "sources",
+        "trust_level"
+      ],
       "year_comparison": {
         "changed": false,
         "details": ""
@@ -70654,6 +70663,66 @@
         }
       ],
       "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1174",
+      "name": "第50回 上杉雪灯篭まつり",
+      "alternate_names": [
+        "上杉雪灯篭まつり",
+        "上杉雪燈籠まつり"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "山形県",
+      "city": "米沢市",
+      "date_start": "不明",
+      "date_end": "不明",
+      "date_note": "例年2月第2土曜・日曜の2日間開催。2027年（第50回）の正式日程は未発表",
+      "time_start": "不明",
+      "time_end": "不明",
+      "rain_policy": "不明",
+      "organizer": "上杉雪灯篭まつり実行委員会（0238-22-9607）",
+      "genre": [
+        "雪灯り",
+        "冬祭り"
+      ],
+      "scale": "その他",
+      "is_free": "不明",
+      "price": "不明",
+      "ticket_url": "",
+      "history_years": "不明",
+      "history_description": "上杉神社境内・松が岬公園一帯に雪灯篭が並び、夜にろうそくが灯される米沢の冬の祭り",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "JR山形新幹線「米沢」駅からタクシー約10分（会場：上杉神社・松が岬公園一帯）",
+      "official_url": "",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.tohokukanko.jp/festivals/detail_1009598.html",
+          "site_name": "東北観光推進機構",
+          "is_official": true,
+          "retrieved_date": "2026-12-23"
+        },
+        {
+          "url": "https://watabi.org/articles/uesugi-snow-lantern-festival-2027",
+          "site_name": "watabi",
+          "is_official": false,
+          "retrieved_date": "2026-12-23"
+        },
+        {
+          "url": "https://rurubu.jp/andmore/spot/20000989",
+          "site_name": "るるぶ&more.",
+          "is_official": false,
+          "retrieved_date": "2026-12-23"
+        }
+      ],
+      "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
       "diff_status": "NEW",
