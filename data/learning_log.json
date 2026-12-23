@@ -1043,6 +1043,18 @@
       "verify_after": "2026-12-25",
       "result": "",
       "commit": "40cbe1c43d76519a5a05b2279093a3287557e3fd"
+    },
+    {
+      "date": "2026-12-23 12:05",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期。祭りカードの日付は月日のみ表示のため、年をまたぐ開催期間（例: 12月1日〜1月17日、冬のイルミネーション等）はどの年の開催か分かりにくい（表示速度・アクセシビリティ/分かりやすさの改善テーマ）。",
+      "action": "scripts/generate_html.py に _spans_years() を追加し、date_time_html() に with_year 引数を追加。festival_card_html() で開始日と終了日の年が異なる場合のみ「2026年12月1日 〜 2027年1月17日」のように両端に年を表示するようにした（年をまたがないカードは従来どおり、<time datetime>は維持）。index・calendar・月別10/11/12・都道府県14ページに反映。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "年をまたぐ冬季イベントの開催期間が一目で正しく伝わり、カードの誤読が減ることで、該当ページ（12月・index・calendar）の平均エンゲージメント時間や回遊が改善するはず。",
+      "verify_after": "2026-12-26",
+      "result": "",
+      "commit": "5a272f6c89dd85e008475ef8056a9cd9c25f1d7c"
     }
   ]
 }
