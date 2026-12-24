@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 18:04",
+  "last_updated": "2026-12-24 12:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -65001,22 +65001,8 @@
       "trust_level": "中",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "UPDATED",
-      "updated_fields": [
-        "name",
-        "alternate_names",
-        "date_start",
-        "date_end",
-        "date_note",
-        "time_start",
-        "time_end",
-        "is_free",
-        "price",
-        "access",
-        "official_url",
-        "sources",
-        "trust_level"
-      ],
+      "diff_status": "UNCHANGED",
+      "updated_fields": [],
       "year_comparison": {
         "changed": false,
         "details": ""
@@ -70725,6 +70711,108 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1175",
+      "name": "おとふけ十勝川白鳥まつり「彩凛華」",
+      "alternate_names": [
+        "彩凛華",
+        "十勝川白鳥まつり 彩凛華"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "北海道",
+      "city": "音更町",
+      "date_start": "2027-01-23",
+      "date_end": "2027-02-14",
+      "date_note": "2027年1月23日(土)〜2月14日(日)（情報サイト掲載。公式発表は未確認）",
+      "time_start": "19:00",
+      "time_end": "21:00",
+      "rain_policy": "不明",
+      "organizer": "おとふけ十勝川白鳥まつり実行委員会（音更町十勝川温泉観光協会 0155-32-6633）",
+      "genre": [
+        "冬祭り",
+        "イルミネーション"
+      ],
+      "scale": "その他",
+      "is_free": false,
+      "price": "中学生以上500円、十勝川温泉観光協会加盟施設の宿泊者300円、小学生以下無料（2026年実績）",
+      "ticket_url": "不明",
+      "history_years": "不明",
+      "history_description": "十勝が丘公園の雪原に光のオブジェを並べ、音と光のショーを行う十勝川温泉の冬のイベント。2026年が第35回。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "会場：十勝が丘公園（北海道河東郡音更町）",
+      "official_url": "不明",
+      "sns_accounts": {},
+      "video_url": "不明",
+      "sources": [
+        {
+          "url": "https://weathernews.jp/illumi/spot/9009817/",
+          "site_name": "ウェザーニュース イルミネーション情報",
+          "is_official": false,
+          "retrieved_date": "2026-12-24"
+        },
+        {
+          "url": "https://www.gutabi.jp/event/202702",
+          "site_name": "ぐうたび北海道 イベントカレンダー",
+          "is_official": false,
+          "retrieved_date": "2026-12-24"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1176",
+      "name": "河口湖冬花火",
+      "alternate_names": [
+        "2027河口湖冬花火",
+        "河口湖・冬花火"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "山梨県",
+      "city": "富士河口湖町",
+      "date_start": "2027-01-23",
+      "date_end": "2027-02-23",
+      "date_note": "2027年1月23日〜2月21日の土・日曜と2月23日（富士山の日）の全11回（報道記事による。公式発表は未確認）",
+      "time_start": "20:00",
+      "time_end": "20:20",
+      "rain_policy": "強風・林野火災警報発令時などは中止の場合あり（2026年実績）",
+      "organizer": "不明",
+      "genre": [
+        "花火",
+        "冬祭り"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "観覧無料",
+      "ticket_url": "不明",
+      "history_years": "不明",
+      "history_description": "冬の河口湖畔で週末を中心に約20分間の花火を打ち上げるイベント。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "打ち上げ場所：大池公園（メイン）・畳岩・八木崎公園（山梨県南都留郡富士河口湖町）",
+      "official_url": "不明",
+      "sns_accounts": {},
+      "video_url": "不明",
+      "sources": [
+        {
+          "url": "https://www.peoplenews.tw/articles/sports-recreation/73503",
+          "site_name": "PeopleNews",
+          "is_official": false,
+          "retrieved_date": "2026-12-24"
+        }
+      ],
+      "trust_level": "低",
+      "conflict_note": "",
+      "requires_check": true,
       "diff_status": "NEW",
       "updated_fields": []
     }
