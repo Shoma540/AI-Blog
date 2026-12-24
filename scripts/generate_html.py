@@ -208,6 +208,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   background: #fff3e0;
   color: #e65100;
 }
+.badge-free {
+  background: #e3f2fd;
+  color: #1565c0;
+}
 .card-official-link {
   display: inline-block;
   align-self: flex-start;
@@ -461,6 +465,7 @@ button:focus-visible,
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
   .badge-trust-低 { background: #3a1e1e; color: #ff8a80; }
   .badge-check { background: #3a2c14; color: #ffb74d; }
+  .badge-free { background: #1a2a3a; color: #90caf9; }
   .badge-link { background: #2a2521; border-color: #4a4238; color: #ECE6DC; }
   .badge-link:hover { color: #fff; }
   footer { color: #8a8378; border-top-color: #3a332c; }
@@ -578,6 +583,8 @@ def festival_card_html(f, img_path_prefix="", index=None):
     genres = f.get('genre') or []
     # ジャンル名もデータ由来の文字列のため、祭り名・所在地と同様に HTML エスケープしてから表示する
     genre_badges = ''.join(f'<span class="badge badge-genre">{esc(g)}</span>' for g in genres[:2])
+    # 入場・観覧無料と判明している祭り（is_free が true）のみ「無料」バッジを表示する（不明・有料は表示しない）
+    free_badge = '<span class="badge badge-free">無料</span>' if f.get('is_free') is True else ''
     date_end = f.get('date_end', '')
     # 有効な日付（YYYY-MM-DD）は <time datetime> で囲み機械可読にする（表示文字列は従来どおり）
     date_start = f.get('date_start', '')
@@ -620,6 +627,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     <div class="card-location"><span aria-hidden="true">📍</span> {esc(location)}</div>
     <div class="card-badges">
       {genre_badges}
+      {free_badge}
       <span class="badge badge-trust-{trust}" style="background:{TRUST_COLORS.get(trust,'#eee')}1a;color:{trust_color};">[信頼度:{trust}]</span>
       {check_badge}
     </div>
