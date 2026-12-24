@@ -188,6 +188,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-time {
+  font-size: 0.82rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -464,6 +468,7 @@ button:focus-visible,
   .card-img { background: #3a332c; }
   .card-name { color: #F5F0E8; }
   .card-location { color: #b8b0a4; }
+  .card-time { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -505,6 +510,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">勝山左義長まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-02-21">2月21日</time> 〜 <time datetime="2026-02-22">2月22日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 勝山市</div>
     <div class="card-badges">
       <span class="badge badge-genre">その他</span>
@@ -519,6 +525,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">三国祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-19">5月19日</time> 〜 <time datetime="2026-05-21">5月21日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 坂井市三国町</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">屋台行事</span>
@@ -533,6 +540,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">鷹巣花火大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-11">7月11日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:30">19:30</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 福井市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -547,6 +555,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">福井フェニックスまつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-31">7月31日</time> 〜 <time datetime="2026-08-02">8月2日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:30">19:30</time>〜<time datetime="20:00">20:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 福井市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">パレード</span>
@@ -561,6 +570,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">あわら湯かけまつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-08">8月8日</time> 〜 <time datetime="2026-08-09">8月9日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="13:00">13:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 あわら市</div>
     <div class="card-badges">
       <span class="badge badge-genre">祭り</span><span class="badge badge-genre">神事</span>
@@ -575,6 +585,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">三国花火【2026年中止】</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-11">8月11日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:30">19:30</time>〜<time datetime="20:30">20:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 坂井市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -589,6 +600,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">おおの城まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-13">8月13日</time> 〜 <time datetime="2026-08-16">8月16日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:00">19:00</time>〜<time datetime="21:30">21:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 大野市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">盆踊り</span>
@@ -603,6 +615,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">敦賀まつり（氣比神宮例祭・とうろう流しと大花火大会）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-02">9月2日</time> 〜 <time datetime="2026-09-05">9月5日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 敦賀市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火大会</span><span class="badge badge-genre">とうろう流し</span>
@@ -617,6 +630,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">若狭おおいのスーパー大火勢</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-05">9月5日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="15:00">15:00</time>〜<time datetime="20:00">20:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 大飯郡おおい町</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">民俗芸能</span>
@@ -631,6 +645,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">小浜放生祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-19">9月19日</time> 〜 <time datetime="2026-09-20">9月20日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 小浜市</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">神輿</span>
@@ -645,6 +660,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">さばえやっしきまつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-19">9月19日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 鯖江市</div>
     <div class="card-badges">
       <span class="badge badge-genre">盆踊り</span><span class="badge badge-genre">パレード</span>
@@ -659,6 +675,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">さばえ門前まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-19">9月19日</time> 〜 <time datetime="2026-09-20">9月20日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 鯖江市</div>
     <div class="card-badges">
       <span class="badge badge-genre">民俗芸能</span>
@@ -673,6 +690,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">さばえまつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-26">9月26日</time> 〜 <time datetime="2026-09-27">9月27日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 鯖江市</div>
     <div class="card-badges">
       <span class="badge badge-genre">盆踊り</span><span class="badge badge-genre">マーケット</span>
@@ -687,6 +705,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">織田まつり（劔神社秋季例大祭）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-09">10月9日</time> 〜 <time datetime="2026-10-10">10月10日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 丹生郡越前町</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">神事</span>
@@ -701,6 +720,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">たけふ菊人形</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-09">10月9日</time> 〜 <time datetime="2026-11-08">11月8日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:00">09:00</time>〜<time datetime="17:00">17:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 越前市</div>
     <div class="card-badges">
       <span class="badge badge-genre">民俗芸能</span>
@@ -715,6 +735,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">越前かにまつり2026</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-14">11月14日</time> 〜 <time datetime="2026-11-22">11月22日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:00">09:00</time>〜<time datetime="15:00">15:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 福井県 越前町</div>
     <div class="card-badges">
       <span class="badge badge-genre">グルメ</span><span class="badge badge-genre">物産展</span>

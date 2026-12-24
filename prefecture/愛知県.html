@@ -188,6 +188,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-time {
+  font-size: 0.82rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -464,6 +468,7 @@ button:focus-visible,
   .card-img { background: #3a332c; }
   .card-name { color: #F5F0E8; }
   .card-location { color: #b8b0a4; }
+  .card-time { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -505,6 +510,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">犬山祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-04-04">4月4日</time> 〜 <time datetime="2026-04-05">4月5日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 犬山市</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">からくり</span>
@@ -519,6 +525,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">亀崎潮干祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-03">5月3日</time> 〜 <time datetime="2026-05-04">5月4日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 半田市（亀崎町）</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">祭礼</span>
@@ -533,6 +540,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">豊田おいでんまつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-06-06">6月6日</time> 〜 <time datetime="2026-07-26">7月26日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 豊田市</div>
     <div class="card-badges">
       <span class="badge badge-genre">踊り</span><span class="badge badge-genre">花火</span>
@@ -547,6 +555,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">豊橋祇園祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-17">7月17日</time> 〜 <time datetime="2026-07-19">7月19日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="16:00">16:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 豊橋市</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">花火</span>
@@ -561,6 +570,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">西尾祇園祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-17">7月17日</time> 〜 <time datetime="2026-07-19">7月19日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 西尾市</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">山車</span>
@@ -575,6 +585,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">豊川進雄神社例大祭（豊川夏まつり）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-17">7月17日</time> 〜 <time datetime="2026-07-19">7月19日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:30">17:30</time>〜<time datetime="21:45">21:45</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 豊川市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">神事</span>
@@ -589,6 +600,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">名古屋みなと祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-20">7月20日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 名古屋市（港区）</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">総おどり</span>
@@ -603,6 +615,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">おりもの感謝祭 一宮七夕まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-23">7月23日</time> 〜 <time datetime="2026-07-26">7月26日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 一宮市</div>
     <div class="card-badges">
       <span class="badge badge-genre">七夕</span>
@@ -617,6 +630,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">尾張津島天王祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-25">7月25日</time> 〜 <time datetime="2026-07-26">7月26日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 津島市・愛西市</div>
     <div class="card-badges">
       <span class="badge badge-genre">神事</span><span class="badge badge-genre">船渡御</span>
@@ -631,6 +645,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">蒲郡まつり納涼花火大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-25">7月25日</time> 〜 <time datetime="2026-07-26">7月26日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:30">19:30</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 蒲郡市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -645,6 +660,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">大須夏まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-31">7月31日</time> 〜 <time datetime="2026-08-02">8月2日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 名古屋市中区</div>
     <div class="card-badges">
       <span class="badge badge-genre">盆踊り</span><span class="badge badge-genre">花火</span>
@@ -659,6 +675,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">岡崎城下家康公夏まつり花火大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 岡崎市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -673,6 +690,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">須成祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time> 〜 <time datetime="2026-08-02">8月2日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 蟹江町</div>
     <div class="card-badges">
       <span class="badge badge-genre">船渡御</span><span class="badge badge-genre">神事</span>
@@ -687,6 +705,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">日本ライン夏まつり ロングラン花火</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time> 〜 <time datetime="2026-08-10">8月10日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="20:00">20:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 犬山市（岐阜県各務原市との木曽川沿い一帯を含む）</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -701,6 +720,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">モンパの夜まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-08">8月8日</time> 〜 <time datetime="2026-09-22">9月22日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:45">19:45</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 犬山市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -715,6 +735,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">名古屋城夏まつり 大盆踊り大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-08">8月8日</time> 〜 <time datetime="2026-08-16">8月16日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="18:00">18:00</time>〜<time datetime="20:00">20:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 名古屋市中区</div>
     <div class="card-badges">
       <span class="badge badge-genre">盆踊り</span>
@@ -729,6 +750,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">綾渡の夜念仏と盆踊</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-10">8月10日</time> 〜 <time datetime="2026-08-15">8月15日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:00">19:00</time>〜<time datetime="21:30">21:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 豊田市</div>
     <div class="card-badges">
       <span class="badge badge-genre">盆踊り</span><span class="badge badge-genre">神事</span>
@@ -743,6 +765,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">三河一色大提灯まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-22">8月22日</time> 〜 <time datetime="2026-08-23">8月23日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 西尾市一色町</div>
     <div class="card-badges">
       <span class="badge badge-genre">提灯まつり</span><span class="badge badge-genre">神事</span>
@@ -757,6 +780,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">にっぽんど真ん中祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-28">8月28日</time> 〜 <time datetime="2026-08-30">8月30日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 名古屋市</div>
     <div class="card-badges">
       <span class="badge badge-genre">踊り</span><span class="badge badge-genre">パレード</span>
@@ -771,6 +795,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">ふるさと全国県人会まつり2026</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-05">9月5日</time> 〜 <time datetime="2026-09-06">9月6日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:30">09:30</time>〜<time datetime="17:00">17:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 名古屋市中区</div>
     <div class="card-badges">
       <span class="badge badge-genre">物産展</span><span class="badge badge-genre">民俗芸能</span>
@@ -785,6 +810,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">せともの祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-12">9月12日</time> 〜 <time datetime="2026-09-13">9月13日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 瀬戸市</div>
     <div class="card-badges">
       <span class="badge badge-genre">産業まつり</span><span class="badge badge-genre">花火</span>
@@ -799,6 +825,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">白鳥庭園 秋露祭（観月茶会）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-15">9月15日</time> 〜 <time datetime="2026-10-25">10月25日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:00">09:00</time>〜<time datetime="17:00">17:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 名古屋市</div>
     <div class="card-badges">
       <span class="badge badge-genre">その他</span>
@@ -813,6 +840,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">月を掬う 徳川園観月会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-22">9月22日</time> 〜 <time datetime="2026-09-23">9月23日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:30">09:30</time>〜<time datetime="20:30">20:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 名古屋市</div>
     <div class="card-badges">
       <span class="badge badge-genre">その他</span>
@@ -827,6 +855,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">尾張横須賀まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-26">9月26日</time> 〜 <time datetime="2026-09-27">9月27日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 東海市</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">曳山</span>
@@ -841,6 +870,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">第31回来る福招き猫まつりin瀬戸</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-26">9月26日</time> 〜 <time datetime="2026-09-27">9月27日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="17:00">17:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 瀬戸市</div>
     <div class="card-badges">
       <span class="badge badge-genre">民俗芸能</span>
@@ -855,6 +885,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">彼岸花とごんの秋まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-26">9月26日</time> 〜 <time datetime="2026-10-04">10月4日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 半田市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花</span><span class="badge badge-genre">その他</span>
@@ -869,6 +900,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">尾張津島秋まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-03">10月3日</time> 〜 <time datetime="2026-10-04">10月4日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 津島市</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">民俗芸能</span>
@@ -883,6 +915,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">有松山車まつり（有松天満社秋季大祭）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-04">10月4日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:30">09:30</time>〜<time datetime="21:30">21:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 名古屋市緑区有松</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">曳山</span>
@@ -897,6 +930,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">田原まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-11">10月11日</time> 〜 <time datetime="2026-10-12">10月12日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 田原市</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">からくり人形</span>
@@ -911,6 +945,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">名古屋まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-17">10月17日</time> 〜 <time datetime="2026-10-18">10月18日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 名古屋市</div>
     <div class="card-badges">
       <span class="badge badge-genre">伝統行事</span><span class="badge badge-genre">パレード</span>
@@ -925,6 +960,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">ええじゃないか豊橋まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-31">10月31日</time> 〜 <time datetime="2026-11-01">11月1日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 豊橋市</div>
     <div class="card-badges">
       <span class="badge badge-genre">パレード</span><span class="badge badge-genre">神輿</span>
@@ -939,6 +975,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">香嵐渓もみじまつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-01">11月1日</time> 〜 <time datetime="2026-11-30">11月30日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 豊田市足助町</div>
     <div class="card-badges">
       <span class="badge badge-genre">紅葉</span><span class="badge badge-genre">ライトアップ</span>
@@ -953,6 +990,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">豊明秋まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-01">11月1日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="16:00">16:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 豊明市</div>
     <div class="card-badges">
       <span class="badge badge-genre">民俗芸能</span><span class="badge badge-genre">パレード</span>
@@ -967,6 +1005,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">豊橋炎の祭典</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-07">11月7日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:30">17:30</time>〜<time datetime="19:00">19:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 豊橋市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -981,6 +1020,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">東海秋まつり2026</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-07">11月7日</time> 〜 <time datetime="2026-11-08">11月8日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:30">09:30</time>〜<time datetime="16:00">16:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 東海市</div>
     <div class="card-badges">
       <span class="badge badge-genre">民俗芸能</span><span class="badge badge-genre">パレード</span>
@@ -995,6 +1035,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">稲武もみじまつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-07">11月7日</time> 〜 <time datetime="2026-11-23">11月23日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 豊田市</div>
     <div class="card-badges">
       <span class="badge badge-genre">農祭り</span>
@@ -1009,6 +1050,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">豊川稲荷 秋季大祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-21">11月21日</time> 〜 <time datetime="2026-11-22">11月22日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 豊川市</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span>
@@ -1023,6 +1065,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">花火スペクタキュラ「ラ・レーヴ・デ・ノエル」</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-12-24">12月24日</time> 〜 <time datetime="2026-12-30">12月30日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="20:15">20:15</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 蒲郡市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -1037,6 +1080,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">名古屋城冬まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-01-02">1月2日</time> 〜 <time datetime="2027-01-11">1月11日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:00">09:00</time>〜<time datetime="16:30">16:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 名古屋市中区</div>
     <div class="card-badges">
       <span class="badge badge-genre">正月行事</span><span class="badge badge-genre">伝統芸能</span>
@@ -1051,6 +1095,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">真清田神社 どんど焼き</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-01-15">1月15日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="08:30">08:30</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 一宮市</div>
     <div class="card-badges">
       <span class="badge badge-genre">火祭り</span><span class="badge badge-genre">どんど焼き</span>
@@ -1065,6 +1110,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">第36回佐布里池梅まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-02-13">2月13日</time> 〜 <time datetime="2027-03-14">3月14日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="16:00">16:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 知多市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花まつり</span><span class="badge badge-genre">梅まつり</span>
@@ -1079,6 +1125,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">鳥羽の火祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-02-14">2月14日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="15:00">15:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 西尾市</div>
     <div class="card-badges">
       <span class="badge badge-genre">火祭り</span><span class="badge badge-genre">神事</span>
@@ -1093,6 +1140,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">国府宮はだか祭（儺追神事）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-02-19">2月19日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="15:00">15:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 稲沢市</div>
     <div class="card-badges">
       <span class="badge badge-genre">裸祭り</span><span class="badge badge-genre">神事</span>
@@ -1107,6 +1155,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">名港水上芸術花火</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> 日程未定</div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 名古屋市港区</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -1121,6 +1170,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">衣浦みなとまつり花火大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> 日程未定</div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 碧南市・半田市・武豊町ほか衣浦港周辺</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>

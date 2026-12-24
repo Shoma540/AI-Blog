@@ -188,6 +188,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-time {
+  font-size: 0.82rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -464,6 +468,7 @@ button:focus-visible,
   .card-img { background: #3a332c; }
   .card-name { color: #F5F0E8; }
   .card-location { color: #b8b0a4; }
+  .card-time { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -505,6 +510,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">軽井沢ウインターフェスティバル</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2025-11-22">2025年11月22日</time> 〜 <time datetime="2026-02-28">2026年2月28日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="16:30">16:30</time>〜<time datetime="21:30">21:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 軽井沢町</div>
     <div class="card-badges">
       <span class="badge badge-genre">パレード</span>
@@ -519,6 +525,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">諏訪湖サマーナイト花火</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-24">7月24日</time> 〜 <time datetime="2026-08-23">8月23日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="20:30">20:30</time>〜<time datetime="20:40">20:40</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 諏訪市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -533,6 +540,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">戸狩温泉夏祭り～ドラゴンナイトフェスティバル～</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-25">7月25日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 飯山市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -547,6 +555,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">松本ぼんぼん</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:30">17:30</time>〜<time datetime="19:18">19:18</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 松本市</div>
     <div class="card-badges">
       <span class="badge badge-genre">盆踊り</span><span class="badge badge-genre">夏祭り</span>
@@ -561,6 +570,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">長野びんずる</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="11:00">11:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 長野市</div>
     <div class="card-badges">
       <span class="badge badge-genre">踊り</span><span class="badge badge-genre">パレード</span>
@@ -575,6 +585,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">第42回真田まつり～2026夏の陣～</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="15:50">15:50</time>〜<time datetime="20:30">20:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 上田市（真田町）</div>
     <div class="card-badges">
       <span class="badge badge-genre">パレード</span><span class="badge badge-genre">花火</span>
@@ -589,6 +600,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">伊那まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time> 〜 <time datetime="2026-08-11">8月11日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 伊那市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">その他</span>
@@ -603,6 +615,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">新野の盆踊り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-14">8月14日</time> 〜 <time datetime="2026-08-16">8月16日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 下伊那郡阿南町（新野地区）</div>
     <div class="card-badges">
       <span class="badge badge-genre">盆踊り</span><span class="badge badge-genre">民俗芸能</span>
@@ -617,6 +630,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">諏訪湖祭湖上花火大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-15">8月15日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:00">19:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 諏訪市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -631,6 +645,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">信州上田大花火大会（上田商工会議所創立130周年記念）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-29">8月29日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 上田市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -645,6 +660,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">佐久高原コスモスまつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-06">9月6日</time> 〜 <time datetime="2026-09-23">9月23日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:00">09:00</time>〜<time datetime="15:00">15:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 佐久市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花</span><span class="badge badge-genre">農祭り</span>
@@ -659,6 +675,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">穂高神社御船祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-26">9月26日</time> 〜 <time datetime="2026-09-27">9月27日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 安曇野市</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">例大祭</span>
@@ -673,6 +690,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">川中島古戦場まつり大花火大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-10">10月10日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="18:00">18:00</time>〜<time datetime="19:30">19:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 長野市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -687,6 +705,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">善光寺表参道イルミネーション2026-2027</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-14">2026年11月14日</time> 〜 <time datetime="2027-02-14">2027年2月14日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:00">17:00</time>〜<time datetime="22:00">22:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 長野市</div>
     <div class="card-badges">
       <span class="badge badge-genre">イルミネーション</span>
@@ -701,6 +720,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">長野えびす講煙火大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-23">11月23日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="18:00">18:00</time>〜<time datetime="19:30">19:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 長野市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -715,6 +735,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">新野の雪祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-01-14">1月14日</time> 〜 <time datetime="2027-01-15">1月15日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 下伊那郡阿南町</div>
     <div class="card-badges">
       <span class="badge badge-genre">伝統行事</span><span class="badge badge-genre">田楽</span>
@@ -729,6 +750,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">野沢温泉の道祖神祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-01-15">1月15日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 野沢温泉村</div>
     <div class="card-badges">
       <span class="badge badge-genre">神事</span>
@@ -743,6 +765,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">第24回長野灯明まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-02-10">2月10日</time> 〜 <time datetime="2027-02-14">2月14日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="18:00">18:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 長野市</div>
     <div class="card-badges">
       <span class="badge badge-genre">ライトアップ</span>
@@ -757,6 +780,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">いいやま雪まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-02-13">2月13日</time> 〜 <time datetime="2027-02-14">2月14日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 飯山市</div>
     <div class="card-badges">
       <span class="badge badge-genre">雪まつり</span>
@@ -771,6 +795,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">遠山の霜月祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> 日程未定</div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 飯田市（上村・南信濃）</div>
     <div class="card-badges">
       <span class="badge badge-genre">神事</span><span class="badge badge-genre">民俗芸能</span>
@@ -785,6 +810,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">第27回 信州木曽ふくしま雪灯りの散歩路</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> 日程未定</div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 長野県 木曽郡木曽町</div>
     <div class="card-badges">
       <span class="badge badge-genre">雪灯り</span><span class="badge badge-genre">冬祭り</span>

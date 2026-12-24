@@ -188,6 +188,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-time {
+  font-size: 0.82rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -464,6 +468,7 @@ button:focus-visible,
   .card-img { background: #3a332c; }
   .card-name { color: #F5F0E8; }
   .card-location { color: #b8b0a4; }
+  .card-time { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -505,6 +510,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">松山春まつり（お城まつり）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-04-04">4月4日</time> 〜 <time datetime="2026-04-05">4月5日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 松山市</div>
     <div class="card-badges">
       <span class="badge badge-genre">パレード</span><span class="badge badge-genre">武者行列</span>
@@ -519,6 +525,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">北条鹿島まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-03">5月3日</time> 〜 <time datetime="2026-05-04">5月4日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 松山市（旧北条市）</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">櫂練り</span>
@@ -533,6 +540,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">和霊大祭・うわじま牛鬼まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-22">7月22日</time> 〜 <time datetime="2026-07-24">7月24日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 宇和島市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">パレード</span>
@@ -547,6 +555,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">伊予彩まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-25">7月25日</time> 〜 <time datetime="2026-07-26">7月26日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="20:00">20:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 伊予市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">パレード</span>
@@ -561,6 +570,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">きうり封じ（世田薬師・栴檀寺）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-26">7月26日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 西条市</div>
     <div class="card-badges">
       <span class="badge badge-genre">神事</span><span class="badge badge-genre">厄除け</span>
@@ -575,6 +585,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">にいはま納涼花火大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-31">7月31日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="20:00">20:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 新居浜市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -589,6 +600,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">第74回 松山港まつり・三津浜花火大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="20:00">20:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 松山市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -603,6 +615,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">松山まつり（松山野球拳おどり）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-07">8月7日</time> 〜 <time datetime="2026-08-09">8月9日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 松山市</div>
     <div class="card-badges">
       <span class="badge badge-genre">おどり</span><span class="badge badge-genre">パレード</span>
@@ -617,6 +630,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">今治市民のまつり「おんまく」</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-08">8月8日</time> 〜 <time datetime="2026-08-09">8月9日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 今治市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">おどり</span>
@@ -631,6 +645,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">興居島の船踊り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-03">10月3日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="11:20">11:20</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 松山市</div>
     <div class="card-badges">
       <span class="badge badge-genre">民俗芸能</span><span class="badge badge-genre">踊り</span>
@@ -645,6 +660,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">松山秋祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-05">10月5日</time> 〜 <time datetime="2026-10-07">10月7日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 松山市</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span>
@@ -659,6 +675,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">勝岡八幡神社秋祭り（一体走り）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-07">10月7日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="06:00">06:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 松山市勝岡町</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">神事</span>
@@ -673,6 +690,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">西条まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-10">10月10日</time> 〜 <time datetime="2026-10-17">10月17日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 西条市</div>
     <div class="card-badges">
       <span class="badge badge-genre">だんじり</span><span class="badge badge-genre">神輿</span>
@@ -687,6 +705,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">川之江秋祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-13">10月13日</time> 〜 <time datetime="2026-10-15">10月15日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 四国中央市</div>
     <div class="card-badges">
       <span class="badge badge-genre">太鼓台</span><span class="badge badge-genre">神輿</span>
@@ -701,6 +720,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">土居秋まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-13">10月13日</time> 〜 <time datetime="2026-10-15">10月15日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 四国中央市</div>
     <div class="card-badges">
       <span class="badge badge-genre">太鼓台</span><span class="badge badge-genre">神事</span>
@@ -715,6 +735,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">西条まつり（伊曽乃神社祭礼）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-15">10月15日</time> 〜 <time datetime="2026-10-16">10月16日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 西条市</div>
     <div class="card-badges">
       <span class="badge badge-genre">曳山</span><span class="badge badge-genre">神輿</span>
@@ -729,6 +750,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">新居浜太鼓祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-16">10月16日</time> 〜 <time datetime="2026-10-18">10月18日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 新居浜市</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">屋台行事</span>
@@ -743,6 +765,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">保内秋祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-17">10月17日</time> 〜 <time datetime="2026-10-24">10月24日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 愛媛県 八幡浜市保内町</div>
     <div class="card-badges">
       <span class="badge badge-genre">四つ太鼓</span><span class="badge badge-genre">牛鬼</span>

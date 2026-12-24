@@ -188,6 +188,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-time {
+  font-size: 0.82rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -464,6 +468,7 @@ button:focus-visible,
   .card-img { background: #3a332c; }
   .card-name { color: #F5F0E8; }
   .card-location { color: #b8b0a4; }
+  .card-time { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -505,6 +510,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">宇倍神社例大祭・御幸祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-04-19">4月19日</time> 〜 <time datetime="2026-04-21">4月21日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="08:15">08:15</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 鳥取市</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">神事</span>
@@ -519,6 +525,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">若桜町納涼花火大会（土用縁日）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-18">7月18日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 八頭郡若桜町</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -533,6 +540,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">湯梨浜夏まつり 水郷祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-19">7月19日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:30">17:30</time>〜<time datetime="20:50">20:50</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 東伯郡湯梨浜町</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">神輿</span>
@@ -547,6 +555,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">浦富海岸元気フェスティバル（いわみ花火祭り）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-25">7月25日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 岩美町</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -561,6 +570,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">みなと祭花火大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-26">7月26日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 境港市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -575,6 +585,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">倉吉打吹まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time> 〜 <time datetime="2026-08-02">8月2日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="16:00">16:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 倉吉市</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">花火</span>
@@ -589,6 +600,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">鳥取市河原町あゆ祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="15:30">15:30</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 鳥取市河原町</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">民俗芸能</span>
@@ -603,6 +615,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">白鳳祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-02">8月2日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:00">17:00</time>〜<time datetime="20:30">20:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 東伯郡琴浦町</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">盆踊り</span>
@@ -617,6 +630,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">米子がいな祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-07">8月7日</time> 〜 <time datetime="2026-08-09">8月9日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 米子市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火大会</span><span class="badge badge-genre">パレード</span>
@@ -631,6 +645,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">鳥取しゃんしゃん祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-13">8月13日</time> 〜 <time datetime="2026-08-15">8月15日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:00">17:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 鳥取市</div>
     <div class="card-badges">
       <span class="badge badge-genre">踊り</span><span class="badge badge-genre">パレード</span>
@@ -645,6 +660,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">第19回北栄砂丘まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-23">8月23日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 東伯郡北栄町</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">地域行事</span>
@@ -659,6 +675,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">因州若桜弁天大祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-03">9月3日</time> 〜 <time datetime="2026-09-04">9月4日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 八頭郡若桜町</div>
     <div class="card-badges">
       <span class="badge badge-genre">神事</span>
@@ -673,6 +690,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">来んさい！見んさい！踊りん祭！！</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-05">9月5日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="13:00">13:00</time>〜<time datetime="20:00">20:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 八頭郡智頭町</div>
     <div class="card-badges">
       <span class="badge badge-genre">踊り</span><span class="badge badge-genre">パレード</span>
@@ -687,6 +705,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">鳥取三十二万石お城まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-03">10月3日</time> 〜 <time datetime="2026-10-04">10月4日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="16:00">16:00</time>〜<time datetime="20:00">20:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 鳥取市</div>
     <div class="card-badges">
       <span class="badge badge-genre">パレード</span><span class="badge badge-genre">民俗芸能</span>
@@ -701,6 +720,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">鹿野まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> 日程未定</div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 鳥取市</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">民俗芸能</span>
@@ -715,6 +735,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">酒津のトンドウ</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> 日程未定</div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 鳥取県 鳥取市気高町</div>
     <div class="card-badges">
       <span class="badge badge-genre">神事</span>
