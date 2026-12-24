@@ -1067,6 +1067,18 @@
       "verify_after": "2026-12-26",
       "result": "",
       "commit": "104227c1a716bb901fc05b74618004735c11eccb"
+    },
+    {
+      "date": "2026-12-24 12:06",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期が継続。verify_after到来の12-21の2entryは「変化なし」と記録。祭りカードには入場・観覧無料かどうかが表示されず、869件（約8割）の無料の祭りでも閲覧者がカードから料金負担の有無を判断できなかった（JSON-LDのisAccessibleForFreeのみで表示側は未対応）。",
+      "action": "scripts/generate_html.py の festival_card_html() で、is_free が true の祭りのカードにジャンルバッジの隣に「無料」バッジ（.badge-free、ライト/ダーク両対応のCSS）を表示するようにした。不明・有料の祭りには表示しない。カードを表示する全ページに反映。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "無料で楽しめる祭りが一覧で一目で分かり、気軽に行ける祭りを探す閲覧者のカード閲覧・回遊（エンゲージメント時間）が増え、直帰率が下がるはず。",
+      "verify_after": "2026-12-27",
+      "result": "",
+      "commit": "356c779f823a1e1d091356a02f951e0f12ef5231"
     }
   ]
 }
