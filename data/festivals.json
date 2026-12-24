@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 12:04",
+  "last_updated": "2026-12-24 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -70765,7 +70765,7 @@
       "trust_level": "中",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": []
     },
     {
@@ -70813,8 +70813,103 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": true,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": []
+    },
+    {
+      "similar_name_warning": false,
+      "ticket_url": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "sns_accounts": {},
+      "video_url": "不明",
+      "conflict_note": "",
+      "requires_check": true,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "scale": "その他",
+      "trust_level": "低",
+      "name": "楢下宿雪灯篭回廊",
+      "alternate_names": [
+        "楢下宿 雪灯篭回廊",
+        "楢下宿雪灯籠回廊"
+      ],
+      "prefecture": "山形県",
+      "city": "上山市",
+      "date_start": "2027-01-30",
+      "date_end": "2027-01-31",
+      "date_note": "2027年1月30日・31日の2夜（報道記事による。時間は暫定とされ、公式発表は未確認）",
+      "time_start": "17:30",
+      "time_end": "20:00",
+      "rain_policy": "不明",
+      "organizer": "不明",
+      "genre": [
+        "冬祭り",
+        "灯り"
+      ],
+      "is_free": true,
+      "price": "入場・灯篭貸出無料（飲食は別途有料）",
+      "history_years": "不明",
+      "history_description": "羽州街道の宿場町・楢下宿で、雪灯篭が宿場の町並みを照らす冬の行事。200年以上前の石橋や茅葺き屋根の家が残る。",
+      "food_stalls": "飲食の販売あり（有料）",
+      "access": "東地区公民館（上山市）の臨時駐車場から無料シャトルバスあり。最寄り駅はかみのやま温泉駅",
+      "official_url": "不明",
+      "sources": [
+        {
+          "url": "https://livejapan.com/zh-tw/in-tohoku/in-pref-yamagata/in-yamagata-suburbs/article-a3000383/",
+          "site_name": "LIVE JAPAN",
+          "is_official": false,
+          "retrieved_date": "2026-12-24"
+        }
+      ],
+      "id": "festival_1177"
+    },
+    {
+      "similar_name_warning": true,
+      "ticket_url": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "sns_accounts": {},
+      "video_url": "不明",
+      "conflict_note": "",
+      "requires_check": true,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "scale": "その他",
+      "trust_level": "低",
+      "name": "胡四王神社蘇民祭",
+      "alternate_names": [
+        "花巻 胡四王蘇民祭"
+      ],
+      "prefecture": "岩手県",
+      "city": "花巻市",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-02",
+      "date_note": "毎年1月2日に行われるとされる。掲載ページは2027年1月1日〜2日と表記（公式発表は未確認）。2024年で廃止された奥州市の黒石寺蘇民祭とは別の祭り",
+      "time_start": "不明",
+      "time_end": "不明",
+      "rain_policy": "不明",
+      "organizer": "不明",
+      "genre": [
+        "神事",
+        "火祭り"
+      ],
+      "is_free": true,
+      "price": "無料",
+      "history_years": "不明",
+      "history_description": "新年の厄払いの神事。餅つきやお祓いの後、松明を持って胡四王山を登り、最後に福を呼ぶとされる蘇民袋の争奪が行われる。",
+      "food_stalls": "不明",
+      "access": "胡四王神社（花巻市矢沢3-153）。新花巻駅から数分。花巻駅から釜石線でも可",
+      "official_url": "不明",
+      "sources": [
+        {
+          "url": "https://en.japantravel.com/iwate/hanamaki-souminsai/38781",
+          "site_name": "Japan Travel",
+          "is_official": false,
+          "retrieved_date": "2026-12-24"
+        }
+      ],
+      "id": "festival_1178"
     }
   ]
 }
