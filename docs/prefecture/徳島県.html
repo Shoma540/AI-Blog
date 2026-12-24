@@ -188,6 +188,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-time {
+  font-size: 0.82rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -464,6 +468,7 @@ button:focus-visible,
   .card-img { background: #3a332c; }
   .card-name { color: #F5F0E8; }
   .card-location { color: #b8b0a4; }
+  .card-time { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -505,6 +510,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">日和佐うみがめまつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-18">7月18日</time> 〜 <time datetime="2026-07-20">7月20日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="15:00">15:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 海部郡美波町</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">民俗芸能</span>
@@ -519,6 +525,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">阿南の夏まつり（阿波おどり）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-25">7月25日</time> 〜 <time datetime="2026-07-26">7月26日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 阿南市</div>
     <div class="card-badges">
       <span class="badge badge-genre">盆踊り</span><span class="badge badge-genre">踊り</span>
@@ -533,6 +540,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">吉野川市納涼花火大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-06">8月6日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="20:00">20:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 吉野川市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -547,6 +555,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">BOATRACE鳴門PRESENTS 鳴門の夏まつり～歌と花火のファンタジックショー～</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-07">8月7日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:30">17:30</time>〜<time datetime="21:30">21:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 鳴門市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -561,6 +570,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">鳴門市阿波おどり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-09">8月9日</time> 〜 <time datetime="2026-08-11">8月11日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:00">19:00</time>〜<time datetime="22:00">22:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 鳴門市</div>
     <div class="card-badges">
       <span class="badge badge-genre">踊り</span><span class="badge badge-genre">パレード</span>
@@ -575,6 +585,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">徳島市阿波おどり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-11">8月11日</time> 〜 <time datetime="2026-08-15">8月15日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="18:00">18:00</time>〜<time datetime="22:00">22:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 徳島市</div>
     <div class="card-badges">
       <span class="badge badge-genre">盆踊り</span><span class="badge badge-genre">踊り</span>
@@ -589,6 +600,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">美馬市花火大会・うだつのまちの阿波おどり大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-17">8月17日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="18:00">18:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 美馬市（脇町）</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">おどり</span>
@@ -603,6 +615,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">由岐の連続秋祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-06">9月6日</time> 〜 <time datetime="2026-10-15">10月15日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 海部郡美波町由岐</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">太鼓御輿</span>
@@ -617,6 +630,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">宍喰八幡神社祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-26">9月26日</time> 〜 <time datetime="2026-09-27">9月27日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 海部郡海陽町</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">船渡御</span>
@@ -631,6 +645,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">橘けんかだんじり祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-01">10月1日</time> 〜 <time datetime="2026-10-03">10月3日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 阿南市橘町</div>
     <div class="card-badges">
       <span class="badge badge-genre">だんじり</span><span class="badge badge-genre">鉢合わせ</span>
@@ -645,6 +660,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">大里八幡神社秋祭り（女だんじり）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-11">10月11日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 海部郡海陽町</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">船渡御</span>
@@ -659,6 +675,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">伊座利新田八幡神社祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-14">10月14日</time> 〜 <time datetime="2026-10-15">10月15日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 海部郡美波町</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">太鼓御輿</span>
@@ -673,6 +690,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">徳島おどりフェスタ2026</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-31">10月31日</time> 〜 <time datetime="2026-11-01">11月1日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 徳島市</div>
     <div class="card-badges">
       <span class="badge badge-genre">踊り</span><span class="badge badge-genre">パレード</span>
@@ -687,6 +705,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">第5回全国花火師競技大会 にし阿波の花火</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-14">11月14日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:00">19:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 徳島県 三好市（美馬市・三好市にまたがる会場）</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>

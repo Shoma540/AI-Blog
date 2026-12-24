@@ -188,6 +188,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-time {
+  font-size: 0.82rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -464,6 +468,7 @@ button:focus-visible,
   .card-img { background: #3a332c; }
   .card-name { color: #F5F0E8; }
   .card-location { color: #b8b0a4; }
+  .card-time { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -505,6 +510,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">天草ほんどハイヤ祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-25">7月25日</time> 〜 <time datetime="2026-08-09">8月9日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="13:00">13:00</time>〜<time datetime="20:40">20:40</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 天草市（本渡）</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">踊り</span>
@@ -519,6 +525,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">火の国まつり【2026年中止】</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-31">7月31日</time> 〜 <time datetime="2026-08-02">8月2日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 熊本市中央区</div>
     <div class="card-badges">
       <span class="badge badge-genre">総踊り</span><span class="badge badge-genre">花火</span>
@@ -533,6 +540,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">山鹿灯籠まつり【2026年大幅縮小・神事のみ実施】</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-15">8月15日</time> 〜 <time datetime="2026-08-16">8月16日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 山鹿市</div>
     <div class="card-badges">
       <span class="badge badge-genre">踊り</span><span class="badge badge-genre">民俗芸能</span>
@@ -547,6 +555,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">スマイルin阿蘇 大阿蘇火の山まつり 花火大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-22">8月22日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="15:00">15:00</time>〜<time datetime="20:30">20:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 阿蘇市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -561,6 +570,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">TKU江津湖花火大会【2026年中止】</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-29">8月29日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 熊本市東区（下江津湖周辺）</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -575,6 +585,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">八朔祭（矢部の八朔祭）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-05">9月5日</time> 〜 <time datetime="2026-09-06">9月6日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 上益城郡山都町</div>
     <div class="card-badges">
       <span class="badge badge-genre">大造り物</span><span class="badge badge-genre">花火</span>
@@ -589,6 +600,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">不知火・海の火まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-10">9月10日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 宇城市不知火町</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -603,6 +615,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">藤崎八旛宮例大祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-20">9月20日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 熊本市中央区</div>
     <div class="card-badges">
       <span class="badge badge-genre">神事</span>
@@ -617,6 +630,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">人吉おくんち祭り（青井阿蘇神社例大祭）</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-03">10月3日</time> 〜 <time datetime="2026-10-11">10月11日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 人吉市</div>
     <div class="card-badges">
       <span class="badge badge-genre">神事</span><span class="badge badge-genre">神輿</span>
@@ -631,6 +645,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">八代妙見祭</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-22">11月22日</time> 〜 <time datetime="2026-11-23">11月23日</time></div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 八代市</div>
     <div class="card-badges">
       <span class="badge badge-genre">神事</span><span class="badge badge-genre">パレード</span>
@@ -645,6 +660,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">第50回戦国肥後国衆まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-02-14">2月14日</time></div>
+    <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:30">09:30</time>〜<time datetime="15:30">15:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 玉名郡和水町</div>
     <div class="card-badges">
       <span class="badge badge-genre">歴史祭り</span><span class="badge badge-genre">武者行列</span>
@@ -659,6 +675,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">御船があーっぱ祭り</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> 中止</div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 上益城郡御船町</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -673,6 +690,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">やつしろ全国花火競技大会</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> 中止</div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 八代市</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
@@ -687,6 +705,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">うと地蔵まつり</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> 延期</div>
+    
     <div class="card-location"><span aria-hidden="true">📍</span> 熊本県 宇土市</div>
     <div class="card-badges">
       

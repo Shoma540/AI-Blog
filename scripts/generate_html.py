@@ -184,6 +184,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-time {
+  font-size: 0.82rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -460,6 +464,7 @@ button:focus-visible,
   .card-img { background: #3a332c; }
   .card-name { color: #F5F0E8; }
   .card-location { color: #b8b0a4; }
+  .card-time { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -593,6 +598,16 @@ def festival_card_html(f, img_path_prefix="", index=None):
     date_label = date_time_html(date_start, with_year=with_year)
     if date_end and date_end != date_start:
         date_label += f" 〜 {date_time_html(date_end, with_year=with_year)}"
+    # 開始時刻が妥当な HH:MM の場合のみ、日付の下に時刻を表示する（「不明」「頃」等は表示しない）
+    # 終了時刻も妥当なら「17:30〜20:00」、無ければ「17:30〜」とする
+    time_html = ''
+    t_start = _jsonld_time(f.get('time_start'))
+    if t_start:
+        t_end = _jsonld_time(f.get('time_end'))
+        t_label = f'<time datetime="{t_start}">{t_start}</time>〜'
+        if t_end:
+            t_label += f'<time datetime="{t_end}">{t_end}</time>'
+        time_html = f'<div class="card-time"><span aria-hidden="true">🕒</span> {t_label}</div>'
     pref = f.get('prefecture', '')
     city = f.get('city', '')
     # 市区町村が「不明」のみ（補足なし）の場合は「〇〇県 不明」と見えないよう都道府県だけを表示する
@@ -624,6 +639,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
   <div class="card-body">
     <h3 class="card-name">{esc(f.get('name',''))}</h3>
     <div class="card-date"><span aria-hidden="true">📅</span> {date_label}</div>
+    {time_html}
     <div class="card-location"><span aria-hidden="true">📍</span> {esc(location)}</div>
     <div class="card-badges">
       {genre_badges}
