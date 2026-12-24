@@ -1079,6 +1079,18 @@
       "verify_after": "2026-12-27",
       "result": "",
       "commit": "356c779f823a1e1d091356a02f951e0f12ef5231"
+    },
+    {
+      "date": "2026-12-24 18:05",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期が継続。verify_after到来のentryは無し。祭りカードには開始・終了時刻が表示されず、HH:MM形式の開始時刻を持つ564件の祭りでも閲覧者が何時に行けばよいかをカードから判断できなかった（時刻はJSON-LDのstartDateのみに反映）。",
+      "action": "scripts/generate_html.py の festival_card_html() で、time_start が妥当な HH:MM の場合に日付の下へ「🕒 17:30〜20:00」（time_end が妥当でなければ「17:30〜」）の時刻行（.card-time、<time datetime>付き、ライト/ダーク両対応CSS）を表示するようにした。「不明」「頃」等は表示しない。カードを表示する全ページに反映。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "開催時刻がカードで一目で分かることで、訪問計画を立てたい閲覧者の満足度が上がり、エンゲージメント時間の増加・直帰率の低下につながるはず。",
+      "verify_after": "2026-12-27",
+      "result": "",
+      "commit": "df1dea2263707af75cc9e6145ee75600e0313995"
     }
   ]
 }
