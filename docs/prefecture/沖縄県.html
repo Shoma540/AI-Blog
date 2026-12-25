@@ -192,6 +192,11 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-alt {
+  margin: -0.2rem 0 0;
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -469,6 +474,7 @@ button:focus-visible,
   .card-name { color: #F5F0E8; }
   .card-location { color: #b8b0a4; }
   .card-time { color: #b8b0a4; }
+  .card-alt { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -509,6 +515,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="eager" fetchpriority="high" decoding="async">
   <div class="card-body">
     <h3 class="card-name">糸満ハーレー（海神祭）</h3>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-06-18">6月18日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 糸満市</div>
@@ -524,6 +531,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/hanabi_ill.png" alt="花火のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">海洋博美ら海花火大会2026</h3>
+    <p class="card-alt">別表記：海洋博公園サマーフェスティバル2026</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-04">7月4日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="20:00">20:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 国頭郡本部町</div>
@@ -539,6 +547,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/odori_ill.png" alt="踊りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">金武町青年エイサーまつり</h3>
+    <p class="card-alt">別表記：第24回金武町青年エイサーまつり・金武青年エイサーまつり</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-19">7月19日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:30">17:30</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 国頭郡金武町</div>
@@ -554,6 +563,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/hanabi_ill.png" alt="花火のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">与那原大綱曳まつり</h3>
+    <p class="card-alt">別表記：与那原大綱曳</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-15">8月15日</time> 〜 <time datetime="2026-08-16">8月16日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 与那原町</div>
@@ -569,6 +579,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/odori_ill.png" alt="踊りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">沖縄全島エイサーまつり</h3>
+    <p class="card-alt">別表記：第71回沖縄全島エイサーまつり</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-04">9月4日</time> 〜 <time datetime="2026-09-06">9月6日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="15:00">15:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 沖縄市</div>
@@ -584,6 +595,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/hanabi_ill.png" alt="花火のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">久米島まつり</h3>
+    <p class="card-alt">別表記：第25回 久米島まつり</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-05">9月5日</time> 〜 <time datetime="2026-09-06">9月6日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 久米島町</div>
@@ -599,6 +611,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">多良間の八月踊り</h3>
+    <p class="card-alt">別表記：多良間島八月踊り・八月踊り</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-18">9月18日</time> 〜 <time datetime="2026-09-20">9月20日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 宮古郡多良間村</div>
@@ -614,6 +627,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/hanabi_ill.png" alt="花火のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">沖縄かなさ花火</h3>
+    <p class="card-alt">別表記：沖縄かなさ花火 supported by セブン-イレブン・沖縄</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-19">9月19日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="20:00">20:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 宜野湾市</div>
@@ -629,6 +643,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/odori_ill.png" alt="パレードのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">うるま市エイサーまつり</h3>
+    <p class="card-alt">別表記：第21回うるま市エイサーまつり</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-19">9月19日</time> 〜 <time datetime="2026-09-20">9月20日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 うるま市</div>
@@ -644,6 +659,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/shinji_ill.png" alt="神事のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">糸満大綱引（糸満大綱引行事）</h3>
+    <p class="card-alt">別表記：いとまんおおつなひき</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-25">9月25日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 糸満市</div>
@@ -659,6 +675,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/odori_ill.png" alt="踊りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">宜野湾はごろも祭り</h3>
+    <p class="card-alt">別表記：第49回宜野湾はごろも祭り</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-26">9月26日</time> 〜 <time datetime="2026-09-27">9月27日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 宜野湾市</div>
@@ -674,6 +691,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/shinji_ill.png" alt="神事のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">那覇大綱挽まつり</h3>
+    <p class="card-alt">別表記：那覇大綱挽・那覇大綱引き・第56回那覇大綱挽</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-10">10月10日</time> 〜 <time datetime="2026-10-12">10月12日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 那覇市</div>
@@ -689,6 +707,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">第50回沖縄の産業まつり</h3>
+    <p class="card-alt">別表記：沖縄の産業まつり</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-23">10月23日</time> 〜 <time datetime="2026-10-25">10月25日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 那覇市</div>
@@ -704,6 +723,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">読谷まつり</h3>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-24">10月24日</time> 〜 <time datetime="2026-10-25">10月25日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 読谷村</div>
@@ -719,6 +739,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">首里城復興祭（首里城祭）</h3>
+    <p class="card-alt">別表記：首里城祭</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-01">11月1日</time> 〜 <time datetime="2026-11-03">11月3日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 那覇市</div>
@@ -734,6 +755,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">竹富島 種子取祭（タナドゥイ）</h3>
+    <p class="card-alt">別表記：種子取祭</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-16">11月16日</time> 〜 <time datetime="2026-11-18">11月18日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 八重山郡竹富町（竹富島）</div>
@@ -749,6 +771,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/odori_ill.png" alt="パレードのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">一万人のエイサー踊り隊</h3>
+    <p class="card-alt">別表記：夏祭りin那覇 一万人のエイサー踊り隊</p>
     <div class="card-date"><span aria-hidden="true">📅</span> 日程未定</div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 沖縄県 那覇市</div>

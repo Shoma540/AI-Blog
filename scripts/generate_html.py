@@ -188,6 +188,11 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-alt {
+  margin: -0.2rem 0 0;
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -465,6 +470,7 @@ button:focus-visible,
   .card-name { color: #F5F0E8; }
   .card-location { color: #b8b0a4; }
   .card-time { color: #b8b0a4; }
+  .card-alt { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -633,11 +639,20 @@ def festival_card_html(f, img_path_prefix="", index=None):
             f'rel="noopener noreferrer" aria-label="{esc(f.get("name",""))}の公式サイト（新しいタブで開きます）">'
             f'<span aria-hidden="true">🔗</span> 公式サイト</a>'
         )
+    # 別表記（空・「不明」・正式名称と同じものは除き、重複除外で最大3件）を祭り名の下に小さく表示する
+    alt_seen = []
+    for a in (f.get('alternate_names') or []):
+        if isinstance(a, str):
+            a = a.strip()
+            if a and a != '不明' and a != f.get('name', '') and a not in alt_seen:
+                alt_seen.append(a)
+    alt_html = f'<p class="card-alt">別表記：{esc("・".join(alt_seen[:3]))}</p>' if alt_seen else ''
     # 各カードは単独で完結した祭り情報のため、意味的な区切りとして <article> で囲む（見た目はクラスのCSSで従来どおり）
     return f"""<article class="festival-card">
   <img class="card-img" src="{img_url}" alt="{esc(img_alt)}" width="928" height="1152" {img_attrs}>
   <div class="card-body">
     <h3 class="card-name">{esc(f.get('name',''))}</h3>
+    {alt_html}
     <div class="card-date"><span aria-hidden="true">📅</span> {date_label}</div>
     {time_html}
     <div class="card-location"><span aria-hidden="true">📍</span> {esc(location)}</div>

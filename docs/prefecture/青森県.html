@@ -192,6 +192,11 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-alt {
+  margin: -0.2rem 0 0;
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -469,6 +474,7 @@ button:focus-visible,
   .card-name { color: #F5F0E8; }
   .card-location { color: #b8b0a4; }
   .card-time { color: #b8b0a4; }
+  .card-alt { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -509,6 +515,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="eager" fetchpriority="high" decoding="async">
   <div class="card-body">
     <h3 class="card-name">黒石ねぷた祭り</h3>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-30">7月30日</time> 〜 <time datetime="2026-08-05">8月5日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:30">17:30</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 黒石市</div>
@@ -524,6 +531,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/dashi_ill.png" alt="山車のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">八戸三社大祭</h3>
+    <p class="card-alt">別表記：Hachinohe Sansha Taisai</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-31">7月31日</time> 〜 <time datetime="2026-08-04">8月4日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 八戸市</div>
@@ -539,6 +547,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/dashi_ill.png" alt="山車のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">弘前ねぷたまつり</h3>
+    <p class="card-alt">別表記：Hirosaki Neputa Matsuri</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time> 〜 <time datetime="2026-08-07">8月7日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:00">19:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 弘前市</div>
@@ -554,6 +563,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/nebuta_ill.png" alt="ねぶたのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">青森ねぶた祭</h3>
+    <p class="card-alt">別表記：Aomori Nebuta Matsuri・第72回青森花火大会・青森ねぶた祭協賛 青森花火大会</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-02">8月2日</time> 〜 <time datetime="2026-08-07">8月7日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="18:45">18:45</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 青森市</div>
@@ -569,6 +579,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/hanabi_ill.png" alt="花火のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">五所川原花火大会</h3>
+    <p class="card-alt">別表記：第74回五所川原花火大会</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-03">8月3日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 五所川原市</div>
@@ -584,6 +595,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/dashi_ill.png" alt="山車のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">五所川原立佞武多</h3>
+    <p class="card-alt">別表記：Goshogawara Tachineputa</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-04">8月4日</time> 〜 <time datetime="2026-08-08">8月8日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 五所川原市</div>
@@ -599,6 +611,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/hanabi_ill.png" alt="花火のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">青森港まつり花火大会</h3>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-07">8月7日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:15">19:15</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 青森市</div>
@@ -614,6 +627,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/nebuta_ill.png" alt="ねぶたのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">大湊ネブタ</h3>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-08">8月8日</time> 〜 <time datetime="2026-08-09">8月9日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:50">17:50</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 むつ市</div>
@@ -629,6 +643,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/odori_ill.png" alt="流し踊りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">黒石よされ</h3>
+    <p class="card-alt">別表記：黒石よされ流し踊り</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-14">8月14日</time> 〜 <time datetime="2026-08-18">8月18日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 黒石市</div>
@@ -644,6 +659,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/dashi_ill.png" alt="山車のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">十和田市秋まつり</h3>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-04">9月4日</time> 〜 <time datetime="2026-09-06">9月6日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="13:00">13:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 十和田市</div>
@@ -659,6 +675,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/dashi_ill.png" alt="山車のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">しちのへ秋まつり</h3>
+    <p class="card-alt">別表記：七戸秋まつり</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-04">9月4日</time> 〜 <time datetime="2026-09-06">9月6日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="20:00">20:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 上北郡七戸町</div>
@@ -674,6 +691,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">お山参詣（岩木山お山参詣）</h3>
+    <p class="card-alt">別表記：岩木山お山参詣</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-09">9月9日</time> 〜 <time datetime="2026-09-11">9月11日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 弘前市</div>
@@ -689,6 +707,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/shinji_ill.png" alt="神事のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">黒石こみせまつり</h3>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-20">9月20日</time> 〜 <time datetime="2026-09-21">9月21日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="20:00">20:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 黒石市（中町・前町・横町）</div>
@@ -704,6 +723,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">弘前城菊と紅葉まつり</h3>
+    <p class="card-alt">別表記：弘前公園菊と紅葉まつり</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-30">10月30日</time> 〜 <time datetime="2026-11-08">11月8日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:00">09:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 弘前市（弘前公園）</div>
@@ -719,6 +739,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/hanabi_ill.png" alt="花火のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">第29回 十和田湖冬物語2027</h3>
+    <p class="card-alt">別表記：十和田湖冬物語・十和田湖冬物語2026</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-02-06">2月6日</time> 〜 <time datetime="2027-02-14">2月14日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="11:00">11:00</time>〜<time datetime="20:30">20:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 十和田市</div>
@@ -734,6 +755,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">弘前城雪燈籠まつり</h3>
+    <p class="card-alt">別表記：第51回弘前城雪燈籠まつり</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-02-10">2月10日</time> 〜 <time datetime="2027-02-14">2月14日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 弘前市</div>
@@ -749,6 +771,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/shinji_ill.png" alt="神事のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">八戸えんぶり</h3>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-02-17">2月17日</time> 〜 <time datetime="2027-02-20">2月20日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 青森県 八戸市</div>
