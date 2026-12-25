@@ -197,6 +197,11 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #666;
 }
+.card-similar {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -475,6 +480,7 @@ button:focus-visible,
   .card-location { color: #b8b0a4; }
   .card-time { color: #b8b0a4; }
   .card-alt { color: #b8b0a4; }
+  .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -516,6 +522,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">住吉だんじり祭り（東灘だんじりウィーク）</h3>
     <p class="card-alt">別表記：東灘だんじりウィーク・本住吉神社だんじり祭</p>
+    <p class="card-similar">※名称が似た別の祭りがある可能性があります</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-04">5月4日</time> 〜 <time datetime="2026-05-05">5月5日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:30">09:30</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 神戸市東灘区</div>
@@ -531,6 +538,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/odori_ill.png" alt="パレードのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">神戸まつり</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-17">5月17日</time></div>
     
@@ -548,6 +556,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">姫路ゆかたまつり</h3>
     <p class="card-alt">別表記：令和8年度姫路ゆかたまつり</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-06-20">6月20日</time> 〜 <time datetime="2026-06-21">6月21日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="16:30">16:30</time>〜<time datetime="21:30">21:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 姫路市</div>
@@ -564,6 +573,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">川下祭り・浜坂ふるさと夏まつり花火大会</h3>
     <p class="card-alt">別表記：川下祭り・浜坂川下祭・浜坂川下祭・浜坂ふるさと夏まつり花火大会</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-18">7月18日</time> 〜 <time datetime="2026-07-20">7月20日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="20:00">20:00</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 美方郡新温泉町</div>
@@ -579,6 +589,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/hanabi_ill.png" alt="花火のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">城崎温泉夢花火2026</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-30">7月30日</time> 〜 <time datetime="2026-08-21">8月21日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="21:00">21:00</time>〜</div>
@@ -596,6 +607,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">豊岡柳まつり</h3>
     <p class="card-alt">別表記：柳まつり・豊岡柳祭り</p>
+    <p class="card-similar">※名称が似た別の祭りがある可能性があります</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time> 〜 <time datetime="2026-08-02">8月2日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="16:00">16:00</time>〜<time datetime="22:00">22:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 豊岡市</div>
@@ -612,6 +624,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">第48回芦屋サマーカーニバル花火大会</h3>
     <p class="card-alt">別表記：芦屋花火大会</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:45">19:45</time>〜<time datetime="20:30">20:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 芦屋市（潮芦屋ビーチ）</div>
@@ -627,6 +640,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/bon_ill.png" alt="盆踊りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">こうべ海の盆踊り2026</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-15">8月15日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="18:00">18:00</time>〜<time datetime="20:30">20:30</time></div>
@@ -644,6 +658,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">姫路夏祭り2026</h3>
     
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-05">9月5日</time> 〜 <time datetime="2026-09-06">9月6日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="16:00">16:00</time>〜<time datetime="22:00">22:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 姫路市（大手前公園）</div>
@@ -660,6 +675,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">姫路みなと祭海上花火大会2026</h3>
     <p class="card-alt">別表記：姫路みなと祭</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-20">9月20日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:40">19:40</time>〜<time datetime="20:50">20:50</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 姫路市</div>
@@ -676,6 +692,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">KOBE AUTUMN FESTIVAL（神戸オータムフェスティバル）</h3>
     <p class="card-alt">別表記：神戸オータムフェスティバル</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-03">10月3日</time> 〜 <time datetime="2026-10-04">10月4日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="20:00">20:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 神戸市</div>
@@ -692,6 +709,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">恵美酒宮天満神社秋季例大祭（台場練り）</h3>
     <p class="card-alt">別表記：飾磨祭り</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-08">10月8日</time> 〜 <time datetime="2026-10-09">10月9日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 姫路市</div>
@@ -707,6 +725,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">三木秋まつり（大宮八幡宮秋祭り）</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-10">10月10日</time> 〜 <time datetime="2026-10-11">10月11日</time></div>
     
@@ -724,6 +743,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">高砂神社秋祭り</h3>
     <p class="card-alt">別表記：高砂神社秋季例大祭</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-10">10月10日</time> 〜 <time datetime="2026-10-11">10月11日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 高砂市</div>
@@ -740,6 +760,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">海神社秋祭り</h3>
     <p class="card-alt">別表記：海神社 秋祭り・海神社秋季例大祭</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-10">10月10日</time> 〜 <time datetime="2026-10-12">10月12日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="16:10">16:10</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 神戸市垂水区</div>
@@ -755,6 +776,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/shinji_ill.png" alt="神事のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">稲爪神社秋例大祭</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-10">10月10日</time> 〜 <time datetime="2026-10-12">10月12日</time></div>
     
@@ -772,6 +794,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">津田天満神社秋季大祭</h3>
     
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-10">10月10日</time> 〜 <time datetime="2026-10-11">10月11日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 姫路市</div>
@@ -788,6 +811,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">曽根天満宮秋祭り</h3>
     <p class="card-alt">別表記：曽根の秋祭り・曽根天満宮秋季例大祭</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-13">10月13日</time> 〜 <time datetime="2026-10-14">10月14日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 高砂市</div>
@@ -803,6 +827,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/shinji_ill.png" alt="神事のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">湊神社秋季例大祭</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-13">10月13日</time> 〜 <time datetime="2026-10-14">10月14日</time></div>
     
@@ -820,6 +845,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">灘のけんか祭り</h3>
     <p class="card-alt">別表記：松原八幡神社秋季例大祭</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-14">10月14日</time> 〜 <time datetime="2026-10-15">10月15日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 姫路市白浜町</div>
@@ -836,6 +862,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">大塩天満宮秋季例祭</h3>
     <p class="card-alt">別表記：大塩天満宮秋祭り・大塩の秋祭り</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-14">10月14日</time> 〜 <time datetime="2026-10-15">10月15日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 姫路市</div>
@@ -852,6 +879,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">英賀神社秋季例大祭</h3>
     <p class="card-alt">別表記：播州姫路秋祭り（英賀神社）</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-17">10月17日</time> 〜 <time datetime="2026-10-18">10月18日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 姫路市</div>
@@ -868,6 +896,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">荒川神社秋季例大祭（小芋祭り）</h3>
     <p class="card-alt">別表記：小芋祭り・荒川神社例祭風流</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-17">10月17日</time> 〜 <time datetime="2026-10-18">10月18日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 姫路市</div>
@@ -883,6 +912,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/hanabi_ill.png" alt="花火のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">みなとHANABI2026-神戸を彩る5日間-</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-19">10月19日</time> 〜 <time datetime="2026-10-23">10月23日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="18:30">18:30</time>〜<time datetime="18:50">18:50</time></div>
@@ -900,6 +930,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">魚吹八幡神社秋季例祭（提灯祭り）</h3>
     <p class="card-alt">別表記：魚吹八幡神社秋季例祭・ちょうちん祭り・提灯練り</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-21">10月21日</time> 〜 <time datetime="2026-10-22">10月22日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 姫路市</div>
@@ -916,6 +947,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">神戸イルミナージュ2026</h3>
     <p class="card-alt">別表記：神戸イルミナージュ</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-23">2026年10月23日</time> 〜 <time datetime="2027-02-14">2027年2月14日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:00">17:00</time>〜<time datetime="22:00">22:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 神戸市</div>
@@ -931,6 +963,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/hanabi_ill.png" alt="花火のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">淡路島まつり花火大会</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-08">11月8日</time></div>
     
@@ -948,6 +981,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">Himeji大手前通り・姫路城イルミネーション</h3>
     <p class="card-alt">別表記：姫路城イルミネーション</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-20">2026年11月20日</time> 〜 <time datetime="2027-01-11">2027年1月11日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:00">17:00</time>〜<time datetime="22:00">22:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 姫路市</div>
@@ -963,6 +997,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/odori_ill.png" alt="パレードのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">たかさご万灯祭2026</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-21">11月21日</time> 〜 <time datetime="2026-11-22">11月22日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="17:00">17:00</time>〜<time datetime="20:00">20:00</time></div>
@@ -980,6 +1015,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">第123回赤穂義士祭</h3>
     <p class="card-alt">別表記：赤穂義士祭</p>
+    <p class="card-similar">※名称が似た別の祭りがある可能性があります</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-12-14">12月14日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="16:00">16:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 赤穂市</div>
@@ -996,6 +1032,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">西宮神社 十日戎</h3>
     <p class="card-alt">別表記：西宮えびす・十日えびす</p>
+    <p class="card-similar">※名称が似た別の祭りがある可能性があります</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-01-09">1月9日</time> 〜 <time datetime="2027-01-11">1月11日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 西宮市</div>
@@ -1012,6 +1049,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">第32回神戸ルミナリエ</h3>
     <p class="card-alt">別表記：神戸ルミナリエ</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-01-29">1月29日</time> 〜 <time datetime="2027-02-07">2月7日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 神戸市</div>
@@ -1027,6 +1065,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">上鴨川住吉神社神事舞</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> 日程未定</div>
     

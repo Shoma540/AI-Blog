@@ -195,6 +195,11 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #666;
 }
+.card-similar {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -473,6 +478,7 @@ button:focus-visible,
   .card-location { color: #b8b0a4; }
   .card-time { color: #b8b0a4; }
   .card-alt { color: #b8b0a4; }
+  .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -514,6 +520,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">青柏祭の曳山行事</h3>
     <p class="card-alt">別表記：青柏祭・でか山</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-02">5月2日</time> 〜 <time datetime="2026-05-05">5月5日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 石川県 七尾市</div>
@@ -529,6 +536,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/odori_ill.png" alt="パレードのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">博多どんたく港まつり</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-03">5月3日</time> 〜 <time datetime="2026-05-04">5月4日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="08:30">08:30</time>〜<time datetime="19:00">19:00</time></div>
@@ -546,6 +554,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">亀崎潮干祭</h3>
     <p class="card-alt">別表記：半田亀崎潮干祭</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-03">5月3日</time> 〜 <time datetime="2026-05-04">5月4日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 愛知県 半田市（亀崎町）</div>
@@ -561,6 +570,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">浜松まつり</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-03">5月3日</time> 〜 <time datetime="2026-05-05">5月5日</time></div>
     
@@ -578,6 +588,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">竹鼻まつり</h3>
     
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-03">5月3日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 岐阜県 羽島市</div>
@@ -593,6 +604,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/default_ill.png" alt="祭りのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">春日部大凧あげ祭り</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-03">5月3日</time> 〜 <time datetime="2026-05-05">5月5日</time></div>
     
@@ -610,6 +622,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">小田原北條五代祭り</h3>
     
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-03">5月3日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 神奈川県 小田原市</div>
@@ -625,6 +638,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/hanabi_ill.png" alt="花火のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">北条鹿島まつり</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-03">5月3日</time> 〜 <time datetime="2026-05-04">5月4日</time></div>
     
@@ -642,6 +656,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">住吉だんじり祭り（東灘だんじりウィーク）</h3>
     <p class="card-alt">別表記：東灘だんじりウィーク・本住吉神社だんじり祭</p>
+    <p class="card-similar">※名称が似た別の祭りがある可能性があります</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-04">5月4日</time> 〜 <time datetime="2026-05-05">5月5日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:30">09:30</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 兵庫県 神戸市東灘区</div>
@@ -658,6 +673,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">大垣祭（大垣まつり）</h3>
     <p class="card-alt">別表記：大垣まつり</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-09">5月9日</time> 〜 <time datetime="2026-05-10">5月10日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 岐阜県 大垣市</div>
@@ -673,6 +689,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/mikoshi_ill.png" alt="神輿のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">神田祭</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-14">5月14日</time> 〜 <time datetime="2026-05-15">5月15日</time></div>
     
@@ -690,6 +707,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">三社祭</h3>
     <p class="card-alt">別表記：浅草神社例大祭</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-15">5月15日</time> 〜 <time datetime="2026-05-17">5月17日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 東京都 台東区（浅草）</div>
@@ -706,6 +724,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">葵祭（賀茂祭）</h3>
     <p class="card-alt">別表記：賀茂祭</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-15">5月15日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 京都府 京都市</div>
@@ -722,6 +741,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">椙森神社例大祭</h3>
     <p class="card-alt">別表記：椙森神社大祭・椙森神社例大祭本祭</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-15">5月15日</time> 〜 <time datetime="2026-05-16">5月16日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:20">09:20</time>〜<time datetime="20:00">20:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 東京都 中央区</div>
@@ -738,6 +758,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">川渡り神幸祭</h3>
     <p class="card-alt">別表記：風治八幡宮川渡り神幸祭</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-16">5月16日</time> 〜 <time datetime="2026-05-17">5月17日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 福岡県 田川市</div>
@@ -753,6 +774,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/odori_ill.png" alt="パレードのイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">神戸まつり</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-17">5月17日</time></div>
     
@@ -770,6 +792,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">和歌祭</h3>
     
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-17">5月17日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 和歌山県 和歌山市（和歌浦）</div>
@@ -785,6 +808,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/dashi_ill.png" alt="山車のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">三国祭</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-19">5月19日</time> 〜 <time datetime="2026-05-21">5月21日</time></div>
     
@@ -802,6 +826,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">酒田まつり（山王祭）</h3>
     
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-19">5月19日</time> 〜 <time datetime="2026-05-21">5月21日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 山形県 酒田市</div>
@@ -817,6 +842,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/shinji_ill.png" alt="神事のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">相馬野馬追</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-23">5月23日</time> 〜 <time datetime="2026-05-25">5月25日</time></div>
     
@@ -834,6 +860,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">鶴岡天神祭（化けものまつり）</h3>
     <p class="card-alt">別表記：化け物まつり</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-23">5月23日</time> 〜 <time datetime="2026-05-25">5月25日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 山形県 鶴岡市</div>
@@ -850,6 +877,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">東北絆まつり2026盛岡</h3>
     <p class="card-alt">別表記：東北絆まつり in 盛岡・東北絆まつり2026</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-23">5月23日</time> 〜 <time datetime="2026-05-24">5月24日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="19:00">19:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 岩手県 盛岡市</div>
@@ -865,6 +893,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/dashi_ill.png" alt="山車のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">阿知須浦まつり十七夜祭・花火大会</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-05-30">5月30日</time> 〜 <time datetime="2026-05-31">5月31日</time></div>
     
