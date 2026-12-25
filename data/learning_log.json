@@ -1091,6 +1091,18 @@
       "verify_after": "2026-12-27",
       "result": "",
       "commit": "df1dea2263707af75cc9e6145ee75600e0313995"
+    },
+    {
+      "date": "2026-12-25 12:10",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期。festivals.json には別表記（alternate_names）が多数記録されているが、公開ページでは JSON-LD の alternateName にしか出ておらず、別名で探しに来た閲覧者がカードを見ても同じ祭りだと気付きにくい。",
+      "action": "scripts/generate_html.py の festival_card_html() で、alternate_names のうち空・「不明」・正式名称と同じものを除き重複除外した最大3件を、祭り名の下に「別表記：A・B」として小さく表示する <p class=\"card-alt\"> を追加した（ライト/ダーク両対応のCSS付き）。index・都道府県・月別・カレンダーのカードに反映。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "別名（通称）で検索・流入した閲覧者が目的の祭りだと即座に認識でき、ページ内テキストに通称が入ることで通称検索からの流入と滞在時間が増える。",
+      "verify_after": "2026-12-28",
+      "result": "",
+      "commit": "e1472c147dc5156c1239910a220cd9bd5361203c"
     }
   ]
 }
