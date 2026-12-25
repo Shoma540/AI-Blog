@@ -197,6 +197,11 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #666;
 }
+.card-similar {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -475,6 +480,7 @@ button:focus-visible,
   .card-location { color: #b8b0a4; }
   .card-time { color: #b8b0a4; }
   .card-alt { color: #b8b0a4; }
+  .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -516,6 +522,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">山王祭（日吉大社）</h3>
     <p class="card-alt">別表記：日吉大社山王祭</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-04-12">4月12日</time> 〜 <time datetime="2026-04-15">4月15日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 滋賀県 大津市</div>
@@ -532,6 +539,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">長浜曳山まつり</h3>
     <p class="card-alt">別表記：長浜曳山祭</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-04-13">4月13日</time> 〜 <time datetime="2026-04-16">4月16日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 滋賀県 長浜市</div>
@@ -548,6 +556,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">やっさ！今津！！2026</h3>
     <p class="card-alt">別表記：近江今津ふるさと夏まつり</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="16:00">16:00</time>〜<time datetime="21:30">21:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 滋賀県 高島市</div>
@@ -564,6 +573,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">多賀大社 万灯祭</h3>
     <p class="card-alt">別表記：まんとうさい</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-03">8月3日</time> 〜 <time datetime="2026-08-05">8月5日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:00">19:00</time>〜<time datetime="21:30">21:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 滋賀県 犬上郡多賀町</div>
@@ -580,6 +590,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">びわ湖大花火大会</h3>
     <p class="card-alt">別表記：第40回記念大会 2026びわ湖大花火大会・第40回記念大会 びわ湖大花火大会</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-06">8月6日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:30">19:30</time>〜<time datetime="20:30">20:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 滋賀県 大津市</div>
@@ -595,6 +606,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/shinji_ill.png" alt="船渡御のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">建部大社 納涼船幸祭</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-17">8月17日</time></div>
     
@@ -612,6 +624,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">木之本地蔵大縁日・木之本大花火大会</h3>
     <p class="card-alt">別表記：木之本大花火大会・ふるさと夏まつり</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-22">8月22日</time> 〜 <time datetime="2026-08-25">8月25日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:00">09:00</time>〜<time datetime="21:30">21:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 滋賀県 長浜市</div>
@@ -628,6 +641,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">琵琶湖三市同時花火大会【2026年中止・無許可疑義】</h3>
     <p class="card-alt">別表記：琵琶湖三市同時花火大会</p>
+    <p class="card-similar">※名称が似た別の祭りがある可能性があります</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-22">8月22日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 滋賀県 不明（長浜市・彦根市・高島市の名を冠するが3市とも関与を否定）</div>
@@ -644,6 +658,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">多賀大社 九月古例祭</h3>
     <p class="card-alt">別表記：九月古例祭・これいさい</p>
+    <p class="card-similar">※名称が似た別の祭りがある可能性があります</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-09">9月9日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 滋賀県 犬上郡多賀町</div>
@@ -660,6 +675,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">長浜・北びわ湖大花火大会（長浜の陣）</h3>
     <p class="card-alt">別表記：北びわ湖大花火大会 長浜の陣</p>
+    <p class="card-similar">※名称が似た別の祭りがある可能性があります</p>
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-16">9月16日</time> 〜 <time datetime="2026-09-18">9月18日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="20:00">20:00</time>〜<time datetime="20:20">20:20</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 滋賀県 長浜市</div>
@@ -675,6 +691,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/hanabi_ill.png" alt="花火のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">氏郷まつり</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-26">9月26日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="11:00">11:00</time>〜<time datetime="20:00">20:00</time></div>
@@ -692,6 +709,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">大津祭</h3>
     
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-10">10月10日</time> 〜 <time datetime="2026-10-11">10月11日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 滋賀県 大津市</div>
@@ -708,6 +726,7 @@ button:focus-visible,
   <div class="card-body">
     <h3 class="card-name">米原曳山まつり</h3>
     <p class="card-alt">別表記：米原曳山祭・本曳山まつり</p>
+    
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-10">10月10日</time> 〜 <time datetime="2026-10-12">10月12日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 滋賀県 米原市</div>
@@ -723,6 +742,7 @@ button:focus-visible,
   <img class="card-img" src="https://raw.githubusercontent.com/Shoma540/AI-Blog/main/assets/images/shinji_ill.png" alt="神事のイメージイラスト" width="928" height="1152" loading="lazy" decoding="async">
   <div class="card-body">
     <h3 class="card-name">近江源氏祭</h3>
+    
     
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-11">10月11日</time></div>
     

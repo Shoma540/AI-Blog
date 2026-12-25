@@ -193,6 +193,11 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #666;
 }
+.card-similar {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #666;
+}
 .card-badges {
   display: flex;
   gap: 0.4rem;
@@ -471,6 +476,7 @@ button:focus-visible,
   .card-location { color: #b8b0a4; }
   .card-time { color: #b8b0a4; }
   .card-alt { color: #b8b0a4; }
+  .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
   .badge-trust-中 { background: #3a3318; color: #f2c94c; }
@@ -647,12 +653,18 @@ def festival_card_html(f, img_path_prefix="", index=None):
             if a and a != '不明' and a != f.get('name', '') and a not in alt_seen:
                 alt_seen.append(a)
     alt_html = f'<p class="card-alt">別表記：{esc("・".join(alt_seen[:3]))}</p>' if alt_seen else ''
+    # 名称が似ているだけで別の祭りの可能性がある場合（similar_name_warning が true）は小さく注記する
+    similar_html = (
+        '<p class="card-similar">※名称が似た別の祭りがある可能性があります</p>'
+        if f.get('similar_name_warning') is True else ''
+    )
     # 各カードは単独で完結した祭り情報のため、意味的な区切りとして <article> で囲む（見た目はクラスのCSSで従来どおり）
     return f"""<article class="festival-card">
   <img class="card-img" src="{img_url}" alt="{esc(img_alt)}" width="928" height="1152" {img_attrs}>
   <div class="card-body">
     <h3 class="card-name">{esc(f.get('name',''))}</h3>
     {alt_html}
+    {similar_html}
     <div class="card-date"><span aria-hidden="true">📅</span> {date_label}</div>
     {time_html}
     <div class="card-location"><span aria-hidden="true">📍</span> {esc(location)}</div>
