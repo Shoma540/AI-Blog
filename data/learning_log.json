@@ -1103,6 +1103,18 @@
       "verify_after": "2026-12-28",
       "result": "",
       "commit": "e1472c147dc5156c1239910a220cd9bd5361203c"
+    },
+    {
+      "date": "2026-12-25 18:04",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期が継続。verify_after到来のentryは無し。festivals.json で similar_name_warning が true の祭りが120件あるが、公開ページでは一切表示されておらず、名称が似た別の祭りと混同する恐れを閲覧者が知る手段がなかった（STEP3の「公開ページに小さく注記」要件が未実装）。",
+      "action": "scripts/generate_html.py の festival_card_html() で、similar_name_warning が true の祭りのカードに、別表記の下へ「※名称が似た別の祭りがある可能性があります」の小さな注記（<p class=\"card-similar\">、ライト/ダーク両対応CSS）を表示するようにした。カードを表示する全ページに反映。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "名称が似た祭りの混同を防ぐ注記で情報の信頼性が伝わり、目的の祭りを探す閲覧者が他の候補ページ（都道府県・月別）も確認するようになり、回遊（ページ/セッション）とエンゲージメント時間が増えるはず。",
+      "verify_after": "2026-12-28",
+      "result": "",
+      "commit": "a07c2cbd6175fa931f3aa3c318a015d55f7d82cb"
     }
   ]
 }
