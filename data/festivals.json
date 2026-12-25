@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 12:03",
+  "last_updated": "2026-12-25 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -70948,6 +70948,53 @@
         {
           "url": "https://rurubu.jp/andmore/spot/20006061",
           "site_name": "るるぶ&more.",
+          "is_official": false,
+          "retrieved_date": "2026-12-25"
+        }
+      ],
+      "trust_level": "低",
+      "conflict_note": "",
+      "requires_check": true,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1180",
+      "name": "亀戸天神社 鷽替え神事",
+      "alternate_names": [
+        "うそかえ神事",
+        "うそ替え神事"
+      ],
+      "similar_name_warning": true,
+      "prefecture": "東京都",
+      "city": "江東区",
+      "date_start": "2027-01-24",
+      "date_end": "2027-01-25",
+      "date_note": "東京都観光公式サイト（2026年12月1日更新）に2027年1月24日～25日と記載。神社公式の2027年告知は未確認",
+      "time_start": "08:30",
+      "time_end": "不明",
+      "rain_policy": "不明",
+      "organizer": "亀戸天神社",
+      "genre": [
+        "神事"
+      ],
+      "scale": "その他",
+      "is_free": false,
+      "price": "木彫りの鷽 500～8,000円（数量限定・なくなり次第終了）",
+      "ticket_url": "不明",
+      "history_years": "不明",
+      "history_description": "前年の木彫りの鷽を納め、新しい鷽と取り替えることで、前年の悪いことを「うそ」にして吉に取り替える神事。亀戸天神社では文政3年（1820年）から続くとされる。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "JR亀戸駅・錦糸町駅から徒歩約10分、東京メトロ押上駅から徒歩約15分。会場：東京都江東区亀戸3-6-1",
+      "official_url": "不明",
+      "sns_accounts": {},
+      "video_url": "不明",
+      "sources": [
+        {
+          "url": "https://www.gotokyo.org/jp/spot/ev178/index.html",
+          "site_name": "GO TOKYO（東京の観光公式サイト）",
           "is_official": false,
           "retrieved_date": "2026-12-25"
         }
