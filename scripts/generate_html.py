@@ -188,6 +188,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-rain {
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-alt {
   margin: -0.2rem 0 0;
   font-size: 0.78rem;
@@ -476,6 +480,7 @@ button:focus-visible,
   .card-location { color: #b8b0a4; }
   .card-time { color: #b8b0a4; }
   .card-alt { color: #b8b0a4; }
+  .card-rain { color: #b8b0a4; }
   .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
@@ -627,6 +632,15 @@ def festival_card_html(f, img_path_prefix="", index=None):
     if isinstance(city, str) and city.strip() == '不明':
         city = ''
     location = f"{pref} {city}".strip()
+    # 雨天時の対応（雨天決行・荒天中止・順延など）が判明している場合のみ、所在地の下に小さく表示する
+    # （空・「不明」で始まるものは推測せず表示しない。長文は80文字で省略）
+    rain = f.get('rain_policy')
+    rain_html = ''
+    if isinstance(rain, str) and rain.strip() and not rain.strip().startswith('不明'):
+        rain_text = rain.strip()
+        if len(rain_text) > 80:
+            rain_text = rain_text[:80] + '…'
+        rain_html = f'<div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：{esc(rain_text)}</div>'
     img_url = get_image_url(f)
     img_attrs = 'loading="eager" fetchpriority="high" decoding="async"' if index == 0 else 'loading="lazy" decoding="async"'
     # カード画像は祭り本体の写真ではなくジャンル別の共通イラストのため、直後の見出し（祭り名）の重複読み上げを避け、
@@ -668,6 +682,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     <div class="card-date"><span aria-hidden="true">📅</span> {date_label}</div>
     {time_html}
     <div class="card-location"><span aria-hidden="true">📍</span> {esc(location)}</div>
+    {rain_html}
     <div class="card-badges">
       {genre_badges}
       {free_badge}
