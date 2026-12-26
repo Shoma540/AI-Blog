@@ -1127,6 +1127,18 @@
       "verify_after": "2026-12-29",
       "result": "",
       "commit": "7bb735e97bafdbd3a28da6fa660a71d2f53041b9"
+    },
+    {
+      "date": "2026-12-26 18:05",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期が継続。verify_after到来のentryは無し。festivals.json で is_free が false かつ料金情報（price）が判明している祭りが99件あるが、公開ページのカードには料金が一切表示されておらず、有料観覧席やチケット制の有無を閲覧者がカードで確認できなかった。",
+      "action": "scripts/generate_html.py の festival_card_html() で、is_free が false かつ price が空・「不明」始まりでない場合に、雨天時の下へ「💴 料金：…」（80文字超は省略）を小さく表示する <div class=\"card-price\"> を追加（ライト/ダーク両対応CSS付き）。カードを表示する全ページに反映。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "有料席・チケット制の情報がカードで分かることで、来訪計画を立てる閲覧者の疑問が解消され、エンゲージメント時間の増加・公式サイトリンクへの遷移増につながるはず。",
+      "verify_after": "2026-12-29",
+      "result": "",
+      "commit": "95e64748509c953a4874834db0723229ea93644e"
     }
   ]
 }
