@@ -1115,6 +1115,18 @@
       "verify_after": "2026-12-28",
       "result": "",
       "commit": "a07c2cbd6175fa931f3aa3c318a015d55f7d82cb"
+    },
+    {
+      "date": "2026-12-26 12:04",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期が継続。verify_after到来の2件は変化なしで記録。festivals.json の rain_policy（雨天決行・荒天中止・順延など）は約200件で判明しているが、公開ページには一切表示されておらず、天候が気になる閲覧者が開催可否の方針をカードで確認できなかった。",
+      "action": "scripts/generate_html.py の festival_card_html() で、rain_policy が空・「不明」始まりでない場合に、所在地の下へ「☔ 雨天時：…」（80文字超は省略）を小さく表示する <div class=\"card-rain\"> を追加（ライト/ダーク両対応CSS付き）。カードを表示する全ページに反映。",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "雨天時の対応がカードで分かることで、来訪計画を立てる閲覧者の疑問が解消され、エンゲージメント時間の増加・直帰率の低下につながるはず。",
+      "verify_after": "2026-12-29",
+      "result": "",
+      "commit": "7bb735e97bafdbd3a28da6fa660a71d2f53041b9"
     }
   ]
 }
