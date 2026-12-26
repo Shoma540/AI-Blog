@@ -192,6 +192,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.82rem;
   color: #666;
 }
+.card-rain {
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-alt {
   margin: -0.2rem 0 0;
   font-size: 0.78rem;
@@ -480,6 +484,7 @@ button:focus-visible,
   .card-location { color: #b8b0a4; }
   .card-time { color: #b8b0a4; }
   .card-alt { color: #b8b0a4; }
+  .card-rain { color: #b8b0a4; }
   .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
@@ -526,6 +531,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-04-05">4月5日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="13:00">13:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 香取市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">農祭り</span><span class="badge badge-genre">神事</span>
       <span class="badge badge-free">無料</span>
@@ -543,6 +549,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-10">7月10日</time> 〜 <time datetime="2026-07-12">7月12日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="22:00">22:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 香取市</div>
+    <div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：雨天決行（山車人形にはビニールシートを着用）</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">屋台行事</span>
       <span class="badge badge-free">無料</span>
@@ -560,6 +567,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-10">7月10日</time> 〜 <time datetime="2026-07-12">7月12日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 成田市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">曳山</span>
       <span class="badge badge-free">無料</span>
@@ -577,6 +585,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-07-18">7月18日</time> 〜 <time datetime="2026-07-19">7月19日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="18:30">18:30</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 南房総市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">盆踊り</span>
       <span class="badge badge-free">無料</span>
@@ -594,6 +603,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-01">8月1日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:30">19:30</time>〜<time datetime="20:30">20:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 千葉市美浜区</div>
+    <div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：荒天・強風時は中止（当日9:00に決定予定）</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
       <span class="badge badge-free">無料</span>
@@ -611,6 +621,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-04">8月4日</time> 〜 <time datetime="2026-08-05">8月5日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 匝瑳市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">祇園祭</span>
       <span class="badge badge-free">無料</span>
@@ -628,6 +639,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-08">8月8日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 銚子市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
       <span class="badge badge-free">無料</span>
@@ -645,6 +657,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-09">8月9日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 銚子市</div>
+    <div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：小雨決行／荒天時は8/16に延期、両日荒天なら中止</div>
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">パレード</span>
       
@@ -662,6 +675,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-11">8月11日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 鎌ケ谷市</div>
+    <div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：荒天時中止（今回は台風接近のため中止決定）</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
       <span class="badge badge-free">無料</span>
@@ -679,6 +693,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-14">8月14日</time> 〜 <time datetime="2026-08-15">8月15日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 木更津市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">花火</span><span class="badge badge-genre">踊り</span>
       
@@ -696,6 +711,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-15">8月15日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 木更津市</div>
+    <div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：順延なし（雨天決行）</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
       
@@ -713,6 +729,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-15">8月15日</time> 〜 <time datetime="2026-08-16">8月16日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="11:00">11:00</time>〜<time datetime="20:00">20:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 千葉市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">その他</span>
       <span class="badge badge-free">無料</span>
@@ -730,6 +747,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-22">8月22日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="16:00">16:00</time>〜<time datetime="20:00">20:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 八千代市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
       
@@ -747,6 +765,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-08-23">8月23日</time> 〜 <time datetime="2026-08-24">8月24日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="18:30">18:30</time>〜<time datetime="21:00">21:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 成田市</div>
+    <div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：雨天順延（8/25に順延）</div>
     <div class="card-badges">
       <span class="badge badge-genre">盆踊り</span>
       <span class="badge badge-free">無料</span>
@@ -764,6 +783,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-08">9月8日</time> 〜 <time datetime="2026-09-14">9月14日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="14:35">14:35</time>〜<time datetime="16:00">16:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 長生郡一宮町</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">神事</span>
       <span class="badge badge-free">無料</span>
@@ -781,6 +801,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-18">9月18日</time> 〜 <time datetime="2026-09-21">9月21日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 勝浦市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">山車</span>
       <span class="badge badge-free">無料</span>
@@ -798,6 +819,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-19">9月19日</time> 〜 <time datetime="2026-09-20">9月20日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="13:00">13:00</time>〜<time datetime="19:00">19:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 柏市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">パレード</span><span class="badge badge-genre">山車</span>
       <span class="badge badge-free">無料</span>
@@ -815,6 +837,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-19">9月19日</time> 〜 <time datetime="2026-09-20">9月20日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 館山市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">山車</span>
       <span class="badge badge-free">無料</span>
@@ -832,6 +855,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-19">9月19日</time> 〜 <time datetime="2026-09-27">9月27日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="15:30">15:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 八千代市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">花</span><span class="badge badge-genre">その他</span>
       <span class="badge badge-free">無料</span>
@@ -849,6 +873,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-09-23">9月23日</time> 〜 <time datetime="2026-09-24">9月24日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 いすみ市大原</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">神輿渡御</span><span class="badge badge-genre">汐ふみ</span>
       <span class="badge badge-free">無料</span>
@@ -866,6 +891,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-03">10月3日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="18:00">18:00</time>〜</div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 流山市</div>
+    <div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：荒天中止（順延なし）</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
       
@@ -883,6 +909,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-03">10月3日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 君津市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
       <span class="badge badge-free">無料</span>
@@ -900,6 +927,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-04">10月4日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="12:00">12:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 千葉市若葉区</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">農祭り</span>
       
@@ -917,6 +945,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-09">10月9日</time> 〜 <time datetime="2026-10-11">10月11日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="15:00">15:00</time>〜<time datetime="22:00">22:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 佐倉市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">神輿</span><span class="badge badge-genre">山車</span>
       <span class="badge badge-free">無料</span>
@@ -934,6 +963,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-09">10月9日</time> 〜 <time datetime="2026-10-11">10月11日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="22:00">22:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 香取市</div>
+    <div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：雨天決行</div>
     <div class="card-badges">
       <span class="badge badge-genre">山車</span><span class="badge badge-genre">伝統行事</span>
       <span class="badge badge-free">無料</span>
@@ -951,6 +981,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-10-31">2026年10月31日</time> 〜 <time datetime="2027-04-04">2027年4月4日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 袖ケ浦市</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">イルミネーション</span>
       
@@ -968,6 +999,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-11-08">11月8日</time></div>
     
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 山武郡芝山町</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">古代コスプレ</span><span class="badge badge-genre">町おこしイベント</span>
       <span class="badge badge-free">無料</span>
@@ -985,6 +1017,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2026-12-24">12月24日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:00">19:00</time>〜<time datetime="19:15">19:15</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 南房総市</div>
+    <div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：荒天時順延（12月25日）</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
       <span class="badge badge-free">無料</span>
@@ -1002,6 +1035,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-01-09">1月9日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="10:00">10:00</time>〜<time datetime="12:00">12:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 印旛郡栄町</div>
+    
     <div class="card-badges">
       <span class="badge badge-genre">火祭り</span><span class="badge badge-genre">どんど焼き</span>
       
@@ -1019,6 +1053,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> <time datetime="2027-02-20">2月20日</time> 〜 <time datetime="2027-03-03">3月3日</time></div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="09:00">09:00</time>〜<time datetime="18:00">18:00</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 勝浦市</div>
+    <div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：遠見岬神社の石段飾りは雨天時パネル展示</div>
     <div class="card-badges">
       <span class="badge badge-genre">ひな祭り</span>
       
@@ -1036,6 +1071,7 @@ button:focus-visible,
     <div class="card-date"><span aria-hidden="true">📅</span> 日程未定</div>
     <div class="card-time"><span aria-hidden="true">🕒</span> <time datetime="19:20">19:20</time>〜<time datetime="20:30">20:30</time></div>
     <div class="card-location"><span aria-hidden="true">📍</span> 千葉県 佐倉市</div>
+    <div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：小雨決行、荒天の場合は翌日に順延</div>
     <div class="card-badges">
       <span class="badge badge-genre">花火</span>
       <span class="badge badge-free">無料</span>
