@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26 12:03",
+  "last_updated": "2026-12-26 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -71046,6 +71046,60 @@
         }
       ],
       "trust_level": "低",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1182",
+      "name": "越後妻有 雪花火",
+      "alternate_names": [
+        "越後妻有雪花火2027",
+        "大地の芸術祭 雪花火"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "新潟県",
+      "city": "十日町市",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-27",
+      "date_note": "大地の芸術祭 第10回展記念事業として6年ぶりに開催。16:00屋台エリア、17:00「光の花畑」オープン、18:00〜18:30頃 雪花火打ち上げ開始",
+      "time_start": "16:00",
+      "time_end": "不明",
+      "rain_policy": "不明（天災等のやむを得ない事情で中止の場合あり・払い戻しなし）",
+      "organizer": "不明（大地の芸術祭 実行委員会関連／問い合わせ：「大地の芸術祭の里」総合案内所 025-761-7767）",
+      "genre": [
+        "花火",
+        "雪まつり"
+      ],
+      "scale": "その他",
+      "is_free": false,
+      "price": "一般8,000円・高校生6,000円・小中学生3,000円（十日町市・津南町在住在学の高校生2,000円、小中学生無料）",
+      "ticket_url": "https://www.asoview.com/channel/ticket/9nqy9Vjt7P/ticket0000056855/",
+      "history_years": null,
+      "history_description": "大地の芸術祭の冬の企画。第10回展記念事業として6年ぶりに復活（初開催年は不明）",
+      "food_stalls": "屋台エリアあり（16:00オープン）",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "会場：ナカゴグリーンパーク（十日町市上野）。自家用車・タクシー・徒歩での来場不可。十日町市内発着の無料シャトルバスまたは越後湯沢駅発着の有料シャトルバスを利用",
+      "official_url": "https://www.echigo-tsumari.jp/event/2027yukihanabi/",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.echigo-tsumari.jp/event/2027yukihanabi/",
+          "site_name": "大地の芸術祭 公式サイト",
+          "is_official": true,
+          "retrieved_date": "2026-12-26"
+        },
+        {
+          "url": "https://niigata-kankou.or.jp/spot/detail_12395.html",
+          "site_name": "にいがた観光ナビ",
+          "is_official": false,
+          "retrieved_date": "2026-12-26"
+        }
+      ],
+      "trust_level": "中",
       "conflict_note": "",
       "requires_check": false,
       "diff_status": "NEW",
