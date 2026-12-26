@@ -192,6 +192,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #666;
 }
+.card-price {
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-alt {
   margin: -0.2rem 0 0;
   font-size: 0.78rem;
@@ -481,6 +485,7 @@ button:focus-visible,
   .card-time { color: #b8b0a4; }
   .card-alt { color: #b8b0a4; }
   .card-rain { color: #b8b0a4; }
+  .card-price { color: #b8b0a4; }
   .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
@@ -641,6 +646,15 @@ def festival_card_html(f, img_path_prefix="", index=None):
         if len(rain_text) > 80:
             rain_text = rain_text[:80] + '…'
         rain_html = f'<div class="card-rain"><span aria-hidden="true">☔</span> 雨天時：{esc(rain_text)}</div>'
+    # 有料と判明している祭り（is_free が false）で料金情報がある場合のみ、雨天時の下に小さく表示する
+    # （空・「不明」で始まるものは推測せず表示しない。長文は80文字で省略）
+    price = f.get('price')
+    price_html = ''
+    if f.get('is_free') is False and isinstance(price, str) and price.strip() and not price.strip().startswith('不明'):
+        price_text = price.strip()
+        if len(price_text) > 80:
+            price_text = price_text[:80] + '…'
+        price_html = f'<div class="card-price"><span aria-hidden="true">💴</span> 料金：{esc(price_text)}</div>'
     img_url = get_image_url(f)
     img_attrs = 'loading="eager" fetchpriority="high" decoding="async"' if index == 0 else 'loading="lazy" decoding="async"'
     # カード画像は祭り本体の写真ではなくジャンル別の共通イラストのため、直後の見出し（祭り名）の重複読み上げを避け、
@@ -683,6 +697,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     {time_html}
     <div class="card-location"><span aria-hidden="true">📍</span> {esc(location)}</div>
     {rain_html}
+    {price_html}
     <div class="card-badges">
       {genre_badges}
       {free_badge}
