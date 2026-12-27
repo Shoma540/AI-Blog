@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 12:04",
+  "last_updated": "2026-12-27 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -71155,6 +71155,60 @@
         {
           "url": "https://www.tohokukanko.jp/festivals/detail_1009598.html",
           "site_name": "東北観光推進機構（旅東北）",
+          "is_official": false,
+          "retrieved_date": "2026-12-27"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1184",
+      "name": "氷点下の森",
+      "alternate_names": [
+        "飛騨高山氷点下の森ライトアップ",
+        "秋神温泉 氷点下の森"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "岐阜県",
+      "city": "高山市",
+      "date_start": "2027-01-01",
+      "date_end": "2027-02-28",
+      "date_note": "2027年1月1日（金・祝）〜2月28日（日）。毎年1月1日〜2月末日。期間中に行われる「氷まつり」の2027年の日程は未発表",
+      "time_start": "不明",
+      "time_end": "21:00",
+      "rain_policy": "不明",
+      "organizer": "不明（問い合わせ先：秋神温泉旅館 0577-56-1021）",
+      "genre": [
+        "氷まつり",
+        "ライトアップ"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "一般車両は無料（観光バスは1台3,000円＋人数×100円）",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "秋神温泉旅館が1971年（昭和46年）から毎年制作している冬の風物詩。山中の谷から引いた水を木々にかけて凍らせ、巨大な氷の造形をつくる。日没から21時までライトアップされる",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "会場：岐阜県高山市朝日町胡桃島355（秋神温泉）。JR高山駅から濃飛バスで約1時間（本数が少ないため事前確認が必要）",
+      "official_url": "",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.kankou-gifu.jp/event/detail_9112.html",
+          "site_name": "岐阜の旅ガイド（岐阜県観光連盟）",
+          "is_official": false,
+          "retrieved_date": "2026-12-27"
+        },
+        {
+          "url": "https://rurubu.jp/andmore/spot/20004329",
+          "site_name": "るるぶ&more.",
           "is_official": false,
           "retrieved_date": "2026-12-27"
         }
