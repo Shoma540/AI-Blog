@@ -1139,6 +1139,18 @@
       "verify_after": "2026-12-29",
       "result": "",
       "commit": "95e64748509c953a4874834db0723229ea93644e"
+    },
+    {
+      "date": "2026-12-27 12:06",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期。カードには日付・時刻・所在地・雨天時・料金は出るが、festivals.json に約285件ある history_years（歴史年数）が一覧に出ておらず、祭りの由緒の深さが一目で分からない",
+      "action": "scripts/generate_html.py の festival_card_html() で、history_years が1以上の整数の場合に料金の下へ「📜 歴史：約N年」（3桁区切り）を小さく表示する <div class=\"card-history\"> を追加し、COMMON_CSS にライト/ダーク両対応のスタイルを追加した。0・空・文字列・不明は表示しない",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "伝統ある祭りの歴史年数がカード上で分かることで興味を引き、カードの公式サイトリンクのクリックやページ滞在時間・回遊が増える",
+      "verify_after": "2026-12-30",
+      "result": "",
+      "commit": "15e360e2c981e50111065f3e65e8070439d36e1c"
     }
   ]
 }
