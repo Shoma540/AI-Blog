@@ -200,6 +200,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #666;
 }
+.card-visitors {
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-alt {
   margin: -0.2rem 0 0;
   font-size: 0.78rem;
@@ -491,6 +495,7 @@ button:focus-visible,
   .card-rain { color: #b8b0a4; }
   .card-price { color: #b8b0a4; }
   .card-history { color: #b8b0a4; }
+  .card-visitors { color: #b8b0a4; }
   .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
@@ -666,6 +671,16 @@ def festival_card_html(f, img_path_prefix="", index=None):
     history_html = ''
     if isinstance(hist, int) and not isinstance(hist, bool) and hist >= 1:
         history_html = f'<div class="card-history"><span aria-hidden="true">📜</span> 歴史：約{hist:,}年</div>'
+    # 来場者数・参加者数（visitors）が判明している場合のみ、歴史の下に「人出・規模：…」と小さく表示する
+    # （空・「不明」で始まるもの、人数を表す「人」「名」を含まない値は推測せず表示しない。長文は60文字で省略）
+    visitors = f.get('visitors')
+    visitors_html = ''
+    if isinstance(visitors, str):
+        v_text = visitors.strip()
+        if v_text and not v_text.startswith('不明') and ('人' in v_text or '名' in v_text):
+            if len(v_text) > 60:
+                v_text = v_text[:60] + '…'
+            visitors_html = f'<div class="card-visitors"><span aria-hidden="true">👥</span> 人出・規模：{esc(v_text)}</div>'
     img_url = get_image_url(f)
     img_attrs = 'loading="eager" fetchpriority="high" decoding="async"' if index == 0 else 'loading="lazy" decoding="async"'
     # カード画像は祭り本体の写真ではなくジャンル別の共通イラストのため、直後の見出し（祭り名）の重複読み上げを避け、
@@ -710,6 +725,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     {rain_html}
     {price_html}
     {history_html}
+    {visitors_html}
     <div class="card-badges">
       {genre_badges}
       {free_badge}
