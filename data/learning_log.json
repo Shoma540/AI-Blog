@@ -1151,6 +1151,18 @@
       "verify_after": "2026-12-30",
       "result": "",
       "commit": "15e360e2c981e50111065f3e65e8070439d36e1c"
+    },
+    {
+      "date": "2026-12-27 18:05",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期が継続。verify_after到来のentryは無し。festivals.json に来場者数・参加者数（visitors）が判明している祭りが56件あるが、カードに表示されておらず祭りの規模感・混雑の目安が一覧で分からなかった",
+      "action": "scripts/generate_html.py の festival_card_html() で、visitors が空・「不明」始まりでなく「人」「名」を含む場合に、歴史の下へ「👥 人出・規模：…」（60文字超は省略）を小さく表示する <div class=\"card-visitors\"> を追加し、COMMON_CSS にライト/ダーク両対応のスタイルを追加した",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "祭りの人出・規模がカードで分かることで、来訪計画（混雑回避や大規模祭りの選択）に役立ち、エンゲージメント時間の増加・公式サイトリンクへの遷移増につながるはず",
+      "verify_after": "2026-12-30",
+      "result": "",
+      "commit": "d8fd26dda5854369c45069d56aaa59f5a2e7bbaf"
     }
   ]
 }
