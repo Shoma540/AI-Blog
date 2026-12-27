@@ -196,6 +196,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #666;
 }
+.card-history {
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-alt {
   margin: -0.2rem 0 0;
   font-size: 0.78rem;
@@ -486,6 +490,7 @@ button:focus-visible,
   .card-alt { color: #b8b0a4; }
   .card-rain { color: #b8b0a4; }
   .card-price { color: #b8b0a4; }
+  .card-history { color: #b8b0a4; }
   .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
@@ -655,6 +660,12 @@ def festival_card_html(f, img_path_prefix="", index=None):
         if len(price_text) > 80:
             price_text = price_text[:80] + '…'
         price_html = f'<div class="card-price"><span aria-hidden="true">💴</span> 料金：{esc(price_text)}</div>'
+    # 歴史年数（history_years）が1以上の整数で判明している場合のみ、料金の下に「歴史：約N年」と小さく表示する
+    # （0・空・不明・数値以外は推測せず表示しない。伝承に基づく年数も含むため「約」を付ける）
+    hist = f.get('history_years')
+    history_html = ''
+    if isinstance(hist, int) and not isinstance(hist, bool) and hist >= 1:
+        history_html = f'<div class="card-history"><span aria-hidden="true">📜</span> 歴史：約{hist:,}年</div>'
     img_url = get_image_url(f)
     img_attrs = 'loading="eager" fetchpriority="high" decoding="async"' if index == 0 else 'loading="lazy" decoding="async"'
     # カード画像は祭り本体の写真ではなくジャンル別の共通イラストのため、直後の見出し（祭り名）の重複読み上げを避け、
@@ -698,6 +709,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     <div class="card-location"><span aria-hidden="true">📍</span> {esc(location)}</div>
     {rain_html}
     {price_html}
+    {history_html}
     <div class="card-badges">
       {genre_badges}
       {free_badge}
