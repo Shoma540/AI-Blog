@@ -204,6 +204,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #666;
 }
+.card-access {
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-alt {
   margin: -0.2rem 0 0;
   font-size: 0.78rem;
@@ -496,6 +500,7 @@ button:focus-visible,
   .card-price { color: #b8b0a4; }
   .card-history { color: #b8b0a4; }
   .card-visitors { color: #b8b0a4; }
+  .card-access { color: #b8b0a4; }
   .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
@@ -681,6 +686,15 @@ def festival_card_html(f, img_path_prefix="", index=None):
             if len(v_text) > 60:
                 v_text = v_text[:60] + '…'
             visitors_html = f'<div class="card-visitors"><span aria-hidden="true">👥</span> 人出・規模：{esc(v_text)}</div>'
+    # アクセス（会場への行き方）が判明している場合は、人出の下に小さく表示する（長文は省略）
+    access = f.get('access')
+    access_html = ''
+    if isinstance(access, str):
+        a_text = access.strip()
+        if a_text and not a_text.startswith('不明'):
+            if len(a_text) > 60:
+                a_text = a_text[:60] + '…'
+            access_html = f'<div class="card-access"><span aria-hidden="true">🚃</span> アクセス：{esc(a_text)}</div>'
     img_url = get_image_url(f)
     img_attrs = 'loading="eager" fetchpriority="high" decoding="async"' if index == 0 else 'loading="lazy" decoding="async"'
     # カード画像は祭り本体の写真ではなくジャンル別の共通イラストのため、直後の見出し（祭り名）の重複読み上げを避け、
@@ -726,6 +740,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     {price_html}
     {history_html}
     {visitors_html}
+    {access_html}
     <div class="card-badges">
       {genre_badges}
       {free_badge}
