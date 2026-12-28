@@ -1175,6 +1175,18 @@
       "verify_after": "2026-12-31",
       "result": "",
       "commit": "021d6fd2ba221e3b423139146bec929644d4df4c"
+    },
+    {
+      "date": "2026-12-28 18:05",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期が継続。verify_after到来のentryは無し。festivals.json の food_stalls（屋台・出店情報）が1116件中191件で判明しているが、カードに表示されておらず、屋台の有無など祭りの楽しみ方の情報が一覧で分からなかった",
+      "action": "scripts/generate_html.py の festival_card_html() で、food_stalls が空・「不明」始まりでない場合に、アクセスの下へ「🍢 屋台・出店：…」（60文字超は省略）を小さく表示する <div class=\"card-food\"> を追加し、COMMON_CSS にライト/ダーク両対応の .card-food スタイルを追加した",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "屋台・出店の有無がカードで分かることで、来訪を検討する閲覧者の情報充足度が上がり、一覧ページの滞在時間・回遊（エンゲージメント率）が向上する",
+      "verify_after": "2026-12-31",
+      "result": "",
+      "commit": "55072ace97b32f053fe684cf58196bbea3b49794"
     }
   ]
 }
