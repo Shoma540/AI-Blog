@@ -1163,6 +1163,18 @@
       "verify_after": "2026-12-30",
       "result": "",
       "commit": "d8fd26dda5854369c45069d56aaa59f5a2e7bbaf"
+    },
+    {
+      "date": "2026-12-28 12:08",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期。祭りカードは日付・所在地・雨天・料金・歴史・人出を表示しているが、access（会場への行き方）は1115件中651件で判明しているのにカードに出ておらず、訪問計画に必要な情報が公式サイトを見ないと分からない状態だった",
+      "action": "scripts/generate_html.py の festival_card_html() で、access が空・「不明」始まりでない場合に、人出の下へ「🚃 アクセス：…」（60文字超は省略）を小さく表示する <div class=\"card-access\"> を追加し、COMMON_CSSにライト/ダークの .card-access スタイルを追加した",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "カード上で会場への行き方が分かることで、訪問を検討する閲覧者のページ滞在・回遊が増え、離脱率が下がる。また本文テキストに駅名・会場名が増え、「〇〇駅 祭り」等の地名検索での流入が増える",
+      "verify_after": "2026-12-31",
+      "result": "",
+      "commit": "021d6fd2ba221e3b423139146bec929644d4df4c"
     }
   ]
 }
