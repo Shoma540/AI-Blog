@@ -208,6 +208,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #666;
 }
+.card-food {
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-alt {
   margin: -0.2rem 0 0;
   font-size: 0.78rem;
@@ -501,6 +505,7 @@ button:focus-visible,
   .card-history { color: #b8b0a4; }
   .card-visitors { color: #b8b0a4; }
   .card-access { color: #b8b0a4; }
+  .card-food { color: #b8b0a4; }
   .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
@@ -695,6 +700,16 @@ def festival_card_html(f, img_path_prefix="", index=None):
             if len(a_text) > 60:
                 a_text = a_text[:60] + '…'
             access_html = f'<div class="card-access"><span aria-hidden="true">🚃</span> アクセス：{esc(a_text)}</div>'
+    # 屋台・出店の情報（food_stalls）が判明している場合のみ、アクセスの下に小さく表示する
+    # （空・「不明」で始まるものは推測せず表示しない。「露店なし」等もそのまま情報として表示。長文は60文字で省略）
+    food = f.get('food_stalls')
+    food_html = ''
+    if isinstance(food, str):
+        fs_text = food.strip()
+        if fs_text and not fs_text.startswith('不明'):
+            if len(fs_text) > 60:
+                fs_text = fs_text[:60] + '…'
+            food_html = f'<div class="card-food"><span aria-hidden="true">🍢</span> 屋台・出店：{esc(fs_text)}</div>'
     img_url = get_image_url(f)
     img_attrs = 'loading="eager" fetchpriority="high" decoding="async"' if index == 0 else 'loading="lazy" decoding="async"'
     # カード画像は祭り本体の写真ではなくジャンル別の共通イラストのため、直後の見出し（祭り名）の重複読み上げを避け、
@@ -741,6 +756,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     {history_html}
     {visitors_html}
     {access_html}
+    {food_html}
     <div class="card-badges">
       {genre_badges}
       {free_badge}
