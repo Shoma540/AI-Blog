@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 12:04",
+  "last_updated": "2026-12-28 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -65430,17 +65430,8 @@
       "trust_level": "中",
       "conflict_note": "",
       "requires_check": true,
-      "diff_status": "UPDATED",
-      "updated_fields": [
-        "alternate_names",
-        "date_note",
-        "official_url",
-        "access",
-        "price",
-        "visitors",
-        "history_description",
-        "sources"
-      ],
+      "diff_status": "UNCHANGED",
+      "updated_fields": [],
       "year_comparison": {
         "changed": false,
         "details": ""
@@ -71240,6 +71231,60 @@
       "conflict_note": "",
       "requires_check": false,
       "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1185",
+      "name": "川崎大師 節分会",
+      "alternate_names": [
+        "平間寺 節分会",
+        "川崎大師 豆まき式"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "神奈川県",
+      "city": "川崎市川崎区",
+      "date_start": "2027-02-03",
+      "date_end": "2027-02-03",
+      "date_note": "令和9年2月3日（水）。大本堂で大護摩供の後、境内特設舞台で豆まき式を3回（11:30・14:00・16:30）実施",
+      "time_start": "11:30",
+      "time_end": "17:00",
+      "rain_policy": "不明",
+      "organizer": "大本山川崎大師平間寺",
+      "genre": [
+        "節分",
+        "豆まき"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "見学の料金は記載なし。豆をまく側（各回50名・計150名）は冥加料1名70,000円、申込期間 令和8年11月1日〜令和9年1月21日",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "不明",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "所在地：神奈川県川崎市川崎区大師町4-48",
+      "official_url": "https://www.kawasakidaishi.com/event/feb/setsubune/",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.kawasakidaishi.com/event/feb/setsubune/",
+          "site_name": "川崎大師 平間寺 公式",
+          "is_official": true,
+          "retrieved_date": "2026-12-28"
+        },
+        {
+          "url": "https://eleschool-compass.com/taiken/column/setsubun-mamemaki-2027.html",
+          "site_name": "スクールコンパス",
+          "is_official": false,
+          "retrieved_date": "2026-12-28"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
       "updated_fields": []
     }
   ]
