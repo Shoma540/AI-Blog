@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 12:03",
+  "last_updated": "2026-12-28 12:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -65362,14 +65362,16 @@
       "name": "西宮神社 十日戎",
       "alternate_names": [
         "西宮えびす",
-        "十日えびす"
+        "十日えびす",
+        "西宮のえべっさん",
+        "開門神事福男選び"
       ],
       "similar_name_warning": true,
       "prefecture": "兵庫県",
       "city": "西宮市",
       "date_start": "2027-01-09",
       "date_end": "2027-01-11",
-      "date_note": "宵えびす1/9(土)・本えびす1/10(日、福男選び）・残り福1/11(月・祝)。毎年1月9〜11日固定の年中行事だが、2027年分の西宮神社公式による個別告知は本実行時点で未確認。大阪・今宮戎神社の十日戎（festival_1082）とは別の神社・別の祭りのためsimilar_name_warning付与。",
+      "date_note": "毎年1月9日 宵宮祭、10日 十日戎大祭・早朝の開門神事福男選び、11日 残り福（神社公式の年中行事より）。2027年は1月9日（土）〜11日（月・祝）。福笹の授与は令和9年1月4日〜2月末（公式）。福男選びの2027年の詳細時刻は二次情報で1月10日6:00とされるが公式未確認。大阪・今宮戎神社の十日戎（festival_1082）とは別の神社・別の祭り",
       "time_start": "不明",
       "time_end": "不明",
       "rain_policy": "不明",
@@ -65380,26 +65382,20 @@
       ],
       "scale": "その他",
       "is_free": true,
-      "price": "不明",
+      "price": "参拝無料（福笹・縁起物は有料）",
       "ticket_url": "不明",
       "history_years": "不明",
-      "history_description": "えびす宮総本社とされる西宮神社で毎年1月9〜11日に行われる商売繁盛を願う祭り。10日早朝の表大門からの「開門神事福男選び」で知られる。",
+      "history_description": "全国のえびす宮の総本社・西宮神社の新春大祭。10日早朝、表大門の開門と同時に本殿まで約230mを駆ける「開門神事福男選び」で全国に知られる",
       "food_stalls": "福笹・縁起物の授与あり",
       "crowd_level": "不明",
-      "visitors": "不明",
-      "access": "阪神電車「西宮」駅すぐ",
-      "official_url": "https://www.nishi.or.jp/",
+      "visitors": "不明（期間中約100万人とされる）",
+      "access": "会場：西宮神社（兵庫県西宮市社家町1-17）。阪神西宮駅から徒歩約5分、JRさくら夙川駅から徒歩約10分。期間中は駐車場利用不可",
+      "official_url": "https://nishinomiya-ebisu.com/",
       "sns_accounts": {
         "instagram": "不明"
       },
       "video_url": "不明",
       "sources": [
-        {
-          "url": "https://www.nishi.or.jp/",
-          "site_name": "西宮神社（公式）",
-          "is_official": true,
-          "retrieved_date": "2026-11-14"
-        },
         {
           "url": "https://bestcalendar.jp/koyomi/toka-ebisu",
           "site_name": "ベストカレンダー",
@@ -65407,17 +65403,44 @@
           "retrieved_date": "2026-11-14"
         },
         {
+          "url": "https://nishinomiya-ebisu.com/event/",
+          "site_name": "西宮神社 公式サイト（年中行事）",
+          "is_official": true,
+          "retrieved_date": "2026-12-28"
+        },
+        {
+          "url": "https://nishinomiya-ebisu.com/2026/11/28/2026-12event/",
+          "site_name": "西宮神社 公式サイト（お知らせ）",
+          "is_official": true,
+          "retrieved_date": "2026-12-28"
+        },
+        {
           "url": "https://rurubu.jp/andmore/spot/20000953",
-          "site_name": "るるぶ&more",
+          "site_name": "るるぶ&more.",
           "is_official": false,
-          "retrieved_date": "2026-11-14"
+          "retrieved_date": "2026-12-28"
+        },
+        {
+          "url": "https://todolist-japan.com/zh/nishinomiya-toka-ebisu/",
+          "site_name": "todolist-japan",
+          "is_official": false,
+          "retrieved_date": "2026-12-28"
         }
       ],
       "trust_level": "中",
       "conflict_note": "",
       "requires_check": true,
-      "diff_status": "UNCHANGED",
-      "updated_fields": [],
+      "diff_status": "UPDATED",
+      "updated_fields": [
+        "alternate_names",
+        "date_note",
+        "official_url",
+        "access",
+        "price",
+        "visitors",
+        "history_description",
+        "sources"
+      ],
       "year_comparison": {
         "changed": false,
         "details": ""
@@ -71218,73 +71241,6 @@
       "requires_check": false,
       "diff_status": "UNCHANGED",
       "updated_fields": []
-    },
-    {
-      "id": "festival_1185",
-      "similar_name_warning": false,
-      "rain_policy": "不明（神事のため原則斎行）",
-      "sns_accounts": {},
-      "video_url": "",
-      "conflict_note": "",
-      "requires_check": false,
-      "diff_status": "NEW",
-      "updated_fields": [],
-      "history_years": null,
-      "ticket_url": "",
-      "crowd_level": "非常に混雑",
-      "name": "西宮神社 十日えびす",
-      "alternate_names": [
-        "十日えびす（西宮神社）",
-        "西宮のえべっさん",
-        "開門神事福男選び"
-      ],
-      "prefecture": "兵庫県",
-      "city": "西宮市",
-      "date_start": "2027-01-09",
-      "date_end": "2027-01-11",
-      "date_note": "毎年1月9日 宵宮祭、10日 十日戎大祭・早朝の開門神事福男選び、11日 残り福（神社公式の年中行事より）。2027年は1月9日（土）〜11日（月・祝）。福笹の授与は令和9年1月4日〜2月末（公式）。福男選びの2027年の詳細時刻は二次情報で1月10日6:00とされるが公式未確認",
-      "time_start": "不明",
-      "time_end": "不明",
-      "organizer": "西宮神社",
-      "genre": [
-        "神事",
-        "縁日"
-      ],
-      "scale": "その他",
-      "is_free": true,
-      "price": "参拝無料（福笹・縁起物は有料）",
-      "history_description": "全国のえびす宮の総本社・西宮神社の新春大祭。10日早朝、表大門の開門と同時に本殿まで約230mを駆ける「開門神事福男選び」で全国に知られる",
-      "food_stalls": "露店多数（例年）",
-      "visitors": "不明（期間中約100万人とされる）",
-      "access": "会場：西宮神社（兵庫県西宮市社家町1-17）。阪神西宮駅から徒歩約5分、JRさくら夙川駅から徒歩約10分。期間中は駐車場利用不可",
-      "official_url": "https://nishinomiya-ebisu.com/",
-      "sources": [
-        {
-          "url": "https://nishinomiya-ebisu.com/event/",
-          "site_name": "西宮神社 公式サイト（年中行事）",
-          "is_official": true,
-          "retrieved_date": "2026-12-28"
-        },
-        {
-          "url": "https://nishinomiya-ebisu.com/2026/11/28/2026-12event/",
-          "site_name": "西宮神社 公式サイト（お知らせ）",
-          "is_official": true,
-          "retrieved_date": "2026-12-28"
-        },
-        {
-          "url": "https://rurubu.jp/andmore/spot/20000953",
-          "site_name": "るるぶ&more.",
-          "is_official": false,
-          "retrieved_date": "2026-12-28"
-        },
-        {
-          "url": "https://todolist-japan.com/zh/nishinomiya-toka-ebisu/",
-          "site_name": "todolist-japan",
-          "is_official": false,
-          "retrieved_date": "2026-12-28"
-        }
-      ],
-      "trust_level": "中"
     }
   ]
 }
