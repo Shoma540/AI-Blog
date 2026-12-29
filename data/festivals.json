@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 12:03",
+  "last_updated": "2026-12-29 18:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -71331,8 +71331,109 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": []
+    },
+    {
+      "alternate_names": [
+        "せたがや梅まつり",
+        "羽根木公園 梅まつり"
+      ],
+      "similar_name_warning": false,
+      "ticket_url": "",
+      "sns_accounts": {},
+      "video_url": "",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "id": "festival_1187",
+      "name": "第48回せたがや梅まつり",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-28",
+      "date_note": "2027年2月6日（土）〜2月28日（日）。催しの詳細は公式サイトで順次更新予定",
+      "time_start": "10:00",
+      "time_end": "16:00",
+      "rain_policy": "不明",
+      "organizer": "せたがや梅まつり実行委員会（担当：世田谷区北沢総合支所地域振興課）",
+      "genre": [
+        "梅まつり",
+        "花まつり"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "入園無料（公園のため）",
+      "history_years": 49,
+      "history_description": "1978年（昭和53年）に第1回が開催され、以来毎年羽根木公園で開かれている梅まつり。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "会場：羽根木公園（東京都世田谷区代田4-38-52）",
+      "official_url": "https://setagaya-umematsuri.com/",
+      "sources": [
+        {
+          "url": "https://setagaya-umematsuri.com/",
+          "site_name": "せたがや梅まつり 公式",
+          "is_official": true,
+          "retrieved_date": "2026-12-29"
+        },
+        {
+          "url": "https://eleschool-compass.com/taiken/column/ume-matsuri-2027.html",
+          "site_name": "スクールコンパス",
+          "is_official": false,
+          "retrieved_date": "2026-12-29"
+        }
+      ],
+      "trust_level": "中"
+    },
+    {
+      "alternate_names": [
+        "ぎふ梅まつり"
+      ],
+      "similar_name_warning": false,
+      "ticket_url": "",
+      "sns_accounts": {},
+      "video_url": "",
+      "conflict_note": "⚠️ 矛盾：同じ公式サイトのお知らせ欄には「2027年3月27日（土）・28日（日）」とあり、日付が食い違っている",
+      "requires_check": true,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "id": "festival_1188",
+      "name": "第74回ぎふ梅まつり",
+      "prefecture": "岐阜県",
+      "city": "岐阜市",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-28",
+      "date_note": "公式サイト本文は2027年2月27日（土）・28日（日）。梅のライトアップは2月10日（水）点灯式〜3月上旬",
+      "time_start": "10:00",
+      "time_end": "15:00",
+      "rain_policy": "不明",
+      "organizer": "第74回ぎふ梅まつり実行委員会",
+      "genre": [
+        "梅まつり",
+        "花まつり"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "記載なし",
+      "history_years": null,
+      "history_description": "地域住民が準備する手作りのおまつりで、2027年で第74回。芝生ステージのプログラム、D51展示・ミニSL運行、恒例の写生大会などがある。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "会場：岐阜市梅林公園一帯。駐車場なし（障害者用数台のみ）、公共交通機関または柳ヶ瀬周辺の有料駐車場を利用",
+      "official_url": "https://www.asahi-net.or.jp/~ru5y-htt/",
+      "sources": [
+        {
+          "url": "https://www.asahi-net.or.jp/~ru5y-htt/",
+          "site_name": "第74回ぎふ梅まつり実行委員会公式ホームページ",
+          "is_official": true,
+          "retrieved_date": "2026-12-29"
+        }
+      ],
+      "trust_level": "低"
     }
   ]
 }
