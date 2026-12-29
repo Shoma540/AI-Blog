@@ -212,6 +212,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #666;
 }
+.card-crowd {
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-alt {
   margin: -0.2rem 0 0;
   font-size: 0.78rem;
@@ -506,6 +510,7 @@ button:focus-visible,
   .card-visitors { color: #b8b0a4; }
   .card-access { color: #b8b0a4; }
   .card-food { color: #b8b0a4; }
+  .card-crowd { color: #b8b0a4; }
   .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
@@ -710,6 +715,16 @@ def festival_card_html(f, img_path_prefix="", index=None):
             if len(fs_text) > 60:
                 fs_text = fs_text[:60] + '…'
             food_html = f'<div class="card-food"><span aria-hidden="true">🍢</span> 屋台・出店：{esc(fs_text)}</div>'
+    # 混雑度（crowd_level）が判明している場合のみ、屋台の下に小さく表示する
+    # （空・「不明」で始まるものは推測せず表示しない。長文は60文字で省略）
+    crowd = f.get('crowd_level')
+    crowd_html = ''
+    if isinstance(crowd, str):
+        c_text = crowd.strip()
+        if c_text and not c_text.startswith('不明'):
+            if len(c_text) > 60:
+                c_text = c_text[:60] + '…'
+            crowd_html = f'<div class="card-crowd"><span aria-hidden="true">🚶</span> 混雑：{esc(c_text)}</div>'
     img_url = get_image_url(f)
     img_attrs = 'loading="eager" fetchpriority="high" decoding="async"' if index == 0 else 'loading="lazy" decoding="async"'
     # カード画像は祭り本体の写真ではなくジャンル別の共通イラストのため、直後の見出し（祭り名）の重複読み上げを避け、
@@ -757,6 +772,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     {visitors_html}
     {access_html}
     {food_html}
+    {crowd_html}
     <div class="card-badges">
       {genre_badges}
       {free_badge}
