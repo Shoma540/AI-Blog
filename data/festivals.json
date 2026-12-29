@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 18:03",
+  "last_updated": "2026-12-29 12:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -71282,6 +71282,53 @@
         }
       ],
       "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1186",
+      "name": "大岩山 明王寺 節分会",
+      "alternate_names": [
+        "明王寺 節分会"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "石川県",
+      "city": "加賀市",
+      "date_start": "2027-02-03",
+      "date_end": "2027-02-03",
+      "date_note": "2027年2月3日（水）。10:00〜不動護摩祈祷・鳴り釜による祈祷、10:30頃から豆まき・ぜんざいのふるまい（〜12:00頃）。イベント紹介サイトの情報で寺の公式発表は未確認",
+      "time_start": "10:00",
+      "time_end": "12:00",
+      "rain_policy": "不明",
+      "organizer": "大岩山 明王寺",
+      "genre": [
+        "節分",
+        "豆まき"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "入場料の記載なし（ぜんざいは無料ふるまい）",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "不明",
+      "food_stalls": "ぜんざいのふるまい",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "所在地：石川県加賀市大聖寺西町6乙18（問合せ 0761-72-0927）",
+      "official_url": "",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.iwafu.com/jp/events/1025760",
+          "site_name": "iwafu",
+          "is_official": false,
+          "retrieved_date": "2026-12-29"
+        }
+      ],
+      "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
       "diff_status": "NEW",
