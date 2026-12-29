@@ -1187,6 +1187,18 @@
       "verify_after": "2026-12-31",
       "result": "",
       "commit": "55072ace97b32f053fe684cf58196bbea3b49794"
+    },
+    {
+      "date": "2026-12-29 12:04",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期。カードには混雑度（crowd_level）が表示されておらず、判明している約34件の混雑情報が閲覧者に伝わっていない",
+      "action": "scripts/generate_html.py の festival_card_html() で、crowd_level が空・「不明」始まりでない場合に、屋台の下へ「🚶 混雑：…」（60文字で省略、HTMLエスケープ）を小さく表示し、.card-crowd のCSS（ライト・ダーク）を追加した",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "混雑の目安がカードで分かることで来場計画に役立ち、ページ滞在時間・回遊が増える",
+      "verify_after": "2027-01-01",
+      "result": "",
+      "commit": "67464506d657e72b49823ecc6191f90dfb1e6ca5"
     }
   ]
 }
