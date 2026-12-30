@@ -220,6 +220,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #8a4b00;
 }
+.card-organizer {
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-alt {
   margin: -0.2rem 0 0;
   font-size: 0.78rem;
@@ -516,6 +520,7 @@ button:focus-visible,
   .card-food { color: #b8b0a4; }
   .card-crowd { color: #b8b0a4; }
   .card-conflict { color: #e8b86a; }
+  .card-organizer { color: #b8b0a4; }
   .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
@@ -667,6 +672,16 @@ def festival_card_html(f, img_path_prefix="", index=None):
     if isinstance(city, str) and city.strip() == '不明':
         city = ''
     location = f"{pref} {city}".strip()
+    # 主催団体（organizer）が判明している場合のみ、所在地の下に小さく表示する
+    # （空・「不明」で始まるものは推測せず表示しない。長文は60文字で省略）
+    organizer = f.get('organizer')
+    organizer_html = ''
+    if isinstance(organizer, str):
+        o_text = ' '.join(organizer.split())
+        if o_text and not o_text.startswith('不明'):
+            if len(o_text) > 60:
+                o_text = o_text[:60] + '…'
+            organizer_html = f'<div class="card-organizer"><span aria-hidden="true">🏮</span> 主催：{esc(o_text)}</div>'
     # 雨天時の対応（雨天決行・荒天中止・順延など）が判明している場合のみ、所在地の下に小さく表示する
     # （空・「不明」で始まるものは推測せず表示しない。長文は80文字で省略）
     rain = f.get('rain_policy')
@@ -782,6 +797,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     <div class="card-date"><span aria-hidden="true">📅</span> {date_label}</div>
     {time_html}
     <div class="card-location"><span aria-hidden="true">📍</span> {esc(location)}</div>
+    {organizer_html}
     {rain_html}
     {price_html}
     {history_html}
