@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 18:04",
+  "last_updated": "2026-12-30 12:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -71345,7 +71345,7 @@
       "video_url": "",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "id": "festival_1187",
       "name": "第48回せたがや梅まつり",
@@ -71398,7 +71398,7 @@
       "video_url": "",
       "conflict_note": "⚠️ 矛盾：同じ公式サイトのお知らせ欄には「2027年3月27日（土）・28日（日）」とあり、日付が食い違っている",
       "requires_check": true,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": [],
       "id": "festival_1188",
       "name": "第74回ぎふ梅まつり",
@@ -71434,6 +71434,51 @@
         }
       ],
       "trust_level": "低"
+    },
+    {
+      "id": "festival_1189",
+      "name": "日向恵比須神社例大祭",
+      "alternate_names": [],
+      "similar_name_warning": true,
+      "prefecture": "宮崎県",
+      "city": "日向市",
+      "date_start": "2027-01-09",
+      "date_end": "2027-01-10",
+      "date_note": "2027年1月9日（土）・10日（日）。イベント案内サイト1件のみの情報で、神社公式の発表は未確認",
+      "time_start": "09:00",
+      "time_end": "19:00",
+      "rain_policy": "雨天決行",
+      "organizer": "不明",
+      "genre": [
+        "えびす祭",
+        "神社例大祭"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "参拝無料（縁起物は有料、価格不明）",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "商売繁盛・家内安全・交通安全を祈る恵比須神社の例大祭。甘酒の無料振る舞い、お守り・お札など縁起物の授与、縁起物購入者向けの抽選会があり、両日16:30から歌謡ショーと餅まきが予定されている。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "会場：日向恵比須神社（宮崎県日向市日知屋 原町周辺）。交通手段の案内は不明",
+      "official_url": "",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.iwafu.com/en/events/1180331",
+          "site_name": "iwafu",
+          "is_official": false,
+          "retrieved_date": "2026-12-30"
+        }
+      ],
+      "trust_level": "低",
+      "conflict_note": "",
+      "requires_check": true,
+      "diff_status": "NEW",
+      "updated_fields": []
     }
   ]
 }
