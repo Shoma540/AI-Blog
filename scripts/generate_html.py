@@ -216,6 +216,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #666;
 }
+.card-conflict {
+  font-size: 0.78rem;
+  color: #8a4b00;
+}
 .card-alt {
   margin: -0.2rem 0 0;
   font-size: 0.78rem;
@@ -511,6 +515,7 @@ button:focus-visible,
   .card-access { color: #b8b0a4; }
   .card-food { color: #b8b0a4; }
   .card-crowd { color: #b8b0a4; }
+  .card-conflict { color: #e8b86a; }
   .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
@@ -725,6 +730,17 @@ def festival_card_html(f, img_path_prefix="", index=None):
             if len(c_text) > 60:
                 c_text = c_text[:60] + '…'
             crowd_html = f'<div class="card-crowd"><span aria-hidden="true">🚶</span> 混雑：{esc(c_text)}</div>'
+    # ソース間で情報が矛盾している場合（conflict_note が「⚠️ 矛盾：」「⚠️ 矛盾:」で始まるもののみ）、混雑の下に注記する
+    # （「矛盾は解消」等の解消済みメモや内部向けメモは表示しない。長文は60文字で省略）
+    conflict = f.get('conflict_note')
+    conflict_html = ''
+    if isinstance(conflict, str):
+        m = re.match(r'^\s*⚠\ufe0f?\s*矛盾\s*[：:]\s*(.+)$', conflict, re.S)
+        if m:
+            cf_text = ' '.join(m.group(1).split())
+            if len(cf_text) > 60:
+                cf_text = cf_text[:60] + '…'
+            conflict_html = f'<div class="card-conflict"><span aria-hidden="true">⚠️</span> 矛盾：{esc(cf_text)}</div>'
     img_url = get_image_url(f)
     img_attrs = 'loading="eager" fetchpriority="high" decoding="async"' if index == 0 else 'loading="lazy" decoding="async"'
     # カード画像は祭り本体の写真ではなくジャンル別の共通イラストのため、直後の見出し（祭り名）の重複読み上げを避け、
@@ -773,6 +789,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     {access_html}
     {food_html}
     {crowd_html}
+    {conflict_html}
     <div class="card-badges">
       {genre_badges}
       {free_badge}
