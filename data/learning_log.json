@@ -1211,6 +1211,18 @@
       "verify_after": "",
       "result": "見送り（未push）",
       "commit": ""
+    },
+    {
+      "date": "2026-12-30 12:05",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期。conflict_note（ソース間の矛盾注記）のうち公開向けの「⚠️ 矛盾：」形式が30件あるがカードに表示されておらず、日時・料金等の食い違いが閲覧者に伝わっていない（前回12-29 18:05は正規表現が『矛盾は解消』にも一致して見送り）",
+      "action": "scripts/generate_html.py の festival_card_html() で、conflict_note が「⚠️ 矛盾：」「⚠️ 矛盾:」で始まる場合のみ（『矛盾は解消』等は除外）、混雑の下に「⚠️ 矛盾：…」（60文字で省略、HTMLエスケープ）を表示する .card-conflict を追加し、ライト/ダークのCSSを追加した",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "矛盾がある情報に注記が付くことで閲覧者が公式確認の必要性を理解でき、サイトの信頼性と公式サイトリンクのクリックが上がる",
+      "verify_after": "2027-01-02",
+      "result": "",
+      "commit": "e92448b4efae6ee0f799140c6970c9b96106bcb7"
     }
   ]
 }
