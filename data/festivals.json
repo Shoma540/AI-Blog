@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 12:03",
+  "last_updated": "2026-12-30 18:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -71477,6 +71477,54 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": true,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1190",
+      "name": "冠山パーク 梅まつり2027",
+      "alternate_names": [
+        "冠山総合公園 梅まつり",
+        "DS Life Design 冠山パーク 梅まつり"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "山口県",
+      "city": "光市",
+      "date_start": "2027-02-07",
+      "date_end": "2027-02-21",
+      "date_note": "2027年2月7日（日）〜2月21日（日）（山口県観光サイト詳細ページ）。同サイトの一覧表示では「2月上旬〜2月下旬（予定）」の表記もある",
+      "time_start": "09:00",
+      "time_end": "17:00",
+      "rain_policy": "不明",
+      "organizer": "梅まつり運営協議会（冠山総合公園管理事務所内）",
+      "genre": [
+        "梅まつり",
+        "花まつり"
+      ],
+      "scale": "その他",
+      "is_free": false,
+      "price": "まつり期間中の土・日・祝日は入園料100円（中学生以下無料）",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "約2,000本の梅が咲く冠山総合公園で毎年開かれる梅まつり。野点、邦楽演奏、舞踊、特産品販売、フリーマーケットなどが催され、期間限定の「梅大福」も販売される。",
+      "food_stalls": "冠梅広場で飲食・植木の販売（10:00〜16:00）、修景池前でお茶席（10:00〜15:00）",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "JR光駅からJRバス室積方面行き約12分「戸仲」下車徒歩約3分。山陽道熊毛ICから車で約20分。無料駐車場約120台（期間中は臨時駐車場あり）",
+      "official_url": "https://yamaguchi-tourism.jp/event/detail_11906.html",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://yamaguchi-tourism.jp/event/detail_11906.html",
+          "site_name": "おいでませ山口へ（山口県観光サイト）",
+          "is_official": true,
+          "retrieved_date": "2026-12-30"
+        }
+      ],
+      "trust_level": "低",
+      "conflict_note": "",
+      "requires_check": false,
       "diff_status": "NEW",
       "updated_fields": []
     }
