@@ -262,6 +262,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   background: #e3f2fd;
   color: #1565c0;
 }
+.badge-heritage {
+  background: #f3e5f5;
+  color: #6a1b9a;
+}
 .card-official-link {
   display: inline-block;
   align-self: flex-start;
@@ -528,6 +532,7 @@ button:focus-visible,
   .badge-trust-低 { background: #3a1e1e; color: #ff8a80; }
   .badge-check { background: #3a2c14; color: #ffb74d; }
   .badge-free { background: #1a2a3a; color: #90caf9; }
+  .badge-heritage { background: #2a1a33; color: #ce93d8; }
   .badge-link { background: #2a2521; border-color: #4a4238; color: #ECE6DC; }
   .badge-link:hover { color: #fff; }
   footer { color: #8a8378; border-top-color: #3a332c; }
@@ -638,6 +643,34 @@ def _spans_years(date_start, date_end):
         return False
 
 
+HERITAGE_PREFIX = '国指定重要無形民俗文化財'
+# scale は国指定で始まるが、指定対象が祭りの中で奉納される芸能・別行事であり、
+# 祭り（催し）そのものの指定とは言い切れないもの（鷲宮催馬楽神楽→夏越祭、男鹿のナマハゲ→柴灯まつり、黒川能→王祇祭）
+HERITAGE_EXCLUDE_IDS = {'festival_144', 'festival_168', 'festival_1131'}
+# 括弧書きの補足が「指定年・ユネスコ登録・三大〇〇」等の注記である場合だけ、祭り自体の指定とみなす
+_HERITAGE_NOTE_RE = re.compile(r'^(?:[0-9０-９]{4}年|昭和|平成|令和|ユネスコ|日本三|第1回)')
+
+
+def is_national_heritage(f):
+    """scale が「国指定重要無形民俗文化財」で始まり、祭りそのものが指定を受けていると読める場合のみ True。
+    - 「〇〇は国指定…」「〜を奉奏（国指定…）」など、祭りの一部・別の芸能の指定は先頭一致しないので除外
+    - 直後の括弧が「（〇〇神楽）」「（〇〇行事）」など別名称の補足なら、指定対象が祭りの一部の可能性があるため除外
+    - 特別公演など、伝統行事そのものではない催しは除外
+    """
+    scale = f.get('scale')
+    if not isinstance(scale, str):
+        return False
+    s = scale.strip()
+    if not s.startswith(HERITAGE_PREFIX):
+        return False
+    if f.get('id') in HERITAGE_EXCLUDE_IDS or '公演' in (f.get('name') or ''):
+        return False
+    rest = s[len(HERITAGE_PREFIX):]
+    if rest.startswith(('（', '(')):
+        return bool(_HERITAGE_NOTE_RE.match(rest[1:].strip()))
+    return True
+
+
 def festival_card_html(f, img_path_prefix="", index=None):
     trust = f.get('trust_level', '低')
     trust_color = TRUST_COLORS.get(trust, '#999')
@@ -647,6 +680,8 @@ def festival_card_html(f, img_path_prefix="", index=None):
     genre_badges = ''.join(f'<span class="badge badge-genre">{esc(g)}</span>' for g in genres[:2])
     # 入場・観覧無料と判明している祭り（is_free が true）のみ「無料」バッジを表示する（不明・有料は表示しない）
     free_badge = '<span class="badge badge-free">無料</span>' if f.get('is_free') is True else ''
+    # 祭りそのものが国指定重要無形民俗文化財と判断できる場合のみ指定バッジを表示する（判定は is_national_heritage）
+    heritage_badge = f'<span class="badge badge-heritage">{HERITAGE_PREFIX}</span>' if is_national_heritage(f) else ''
     date_end = f.get('date_end', '')
     # 有効な日付（YYYY-MM-DD）は <time datetime> で囲み機械可読にする（表示文字列は従来どおり）
     date_start = f.get('date_start', '')
@@ -808,7 +843,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     {conflict_html}
     <div class="card-badges">
       {genre_badges}
-      {free_badge}
+      {free_badge}{heritage_badge}
       <span class="badge badge-trust-{trust}" style="background:{TRUST_COLORS.get(trust,'#eee')}1a;color:{trust_color};">[信頼度:{trust}]</span>
       {check_badge}
     </div>
