@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 12:04",
+  "last_updated": "2026-12-31 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -71124,11 +71124,8 @@
       "trust_level": "中",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "UPDATED",
-      "updated_fields": [
-        "sources",
-        "alternate_names"
-      ]
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
     },
     {
       "id": "festival_1184",
@@ -71531,8 +71528,116 @@
       "trust_level": "中",
       "conflict_note": "⚠️ 矛盾：旅行会社（阪急交通社）特集では終了日を2027年3月15日（予定）と記載。北海道公式観光サイトでは2月28日",
       "requires_check": false,
-      "diff_status": "NEW",
+      "diff_status": "UNCHANGED",
       "updated_fields": []
+    },
+    {
+      "similar_name_warning": false,
+      "sns_accounts": {},
+      "video_url": "",
+      "ticket_url": "",
+      "price": "",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "history_years": null,
+      "visitors": "不明",
+      "crowd_level": "不明",
+      "food_stalls": "不明",
+      "name": "加茂神社 鰤分け神事",
+      "alternate_names": [
+        "鰤分け神事",
+        "下村加茂神社 鰤分け神事"
+      ],
+      "prefecture": "富山県",
+      "city": "射水市",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-01",
+      "date_note": "毎年元日に斎行",
+      "time_start": "10:00",
+      "time_end": "11:30",
+      "rain_policy": "不明",
+      "organizer": "加茂神社（下村加茂神社）",
+      "genre": [
+        "神事",
+        "正月行事"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "history_description": "元旦の朝、拝殿に塩鰤6尾を供え、読み上げ役が鰤を一尾ずつ掲げて奉納した地区名を読み上げる。神事の後、奉納された塩鰤と鏡餅を料理役が切り分け、氏子3地区の全世帯に配る。京へ塩蔵した鰤を現物税として納めていた名残りの行事と推測されている。",
+      "access": "駐車場なし（問い合わせ：0766-51-6676）",
+      "official_url": "",
+      "sources": [
+        {
+          "url": "https://www.walkerplus.com/article/1471818/",
+          "site_name": "ウォーカープラス",
+          "is_official": false,
+          "retrieved_date": "2026-12-31"
+        },
+        {
+          "url": "https://www.nta.co.jp/kokunai/special/eventinfo/10656988.htm",
+          "site_name": "日本旅行 富山県のお出かけイベント情報",
+          "is_official": false,
+          "retrieved_date": "2026-12-31"
+        },
+        {
+          "url": "https://tabi-mag.jp/kamo-buriwake/",
+          "site_name": "ニッポン旅マガジン",
+          "is_official": false,
+          "retrieved_date": "2026-12-31"
+        }
+      ],
+      "trust_level": "高",
+      "id": "festival_1192"
+    },
+    {
+      "similar_name_warning": false,
+      "sns_accounts": {},
+      "video_url": "",
+      "ticket_url": "",
+      "price": "",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": [],
+      "history_years": null,
+      "visitors": "不明",
+      "crowd_level": "不明",
+      "food_stalls": "不明",
+      "name": "美保神社 初ゑびす祭",
+      "alternate_names": [
+        "美保神社 初えびす",
+        "美保関 初ゑびす"
+      ],
+      "prefecture": "島根県",
+      "city": "松江市",
+      "date_start": "2027-01-06",
+      "date_end": "2027-01-08",
+      "date_note": "1月6日（水）宵ゑびす、7日（木）本ゑびす、8日（金）残ゑびす。初詣行事として12月31日23:55〜大鼕連打、1月1日5:00〜歳旦祭、2日6:00〜日供始祭、3日6:00〜元始祭",
+      "time_start": "不明",
+      "time_end": "不明",
+      "rain_policy": "不明",
+      "organizer": "美保神社",
+      "genre": [
+        "神事",
+        "正月行事"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "history_description": "松江市美保関町の美保神社で行われる新年のえびす祭り。宵ゑびす・本ゑびす・残ゑびすの3日間にわたり行われる。",
+      "access": "1月1日〜3日は臨時駐車場と神社を結ぶ無料シャトルバス運行、美保関コミュニティバスは特別ダイヤ（シャトルバスは初ゑびす祭期間は対象外の可能性あり、要確認）",
+      "official_url": "https://mihojinja.or.jp/",
+      "sources": [
+        {
+          "url": "https://www.iwafu.com/jp/events/1179189",
+          "site_name": "iwafu（美保神社公式サイトの記事を出典として掲載）",
+          "is_official": false,
+          "retrieved_date": "2026-12-31"
+        }
+      ],
+      "trust_level": "低",
+      "id": "festival_1193"
     }
   ]
 }
