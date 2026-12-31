@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 18:04",
+  "last_updated": "2026-12-31 12:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -70669,66 +70669,6 @@
       "updated_fields": []
     },
     {
-      "id": "festival_1174",
-      "name": "第50回 上杉雪灯篭まつり",
-      "alternate_names": [
-        "上杉雪灯篭まつり",
-        "上杉雪燈籠まつり"
-      ],
-      "similar_name_warning": false,
-      "prefecture": "山形県",
-      "city": "米沢市",
-      "date_start": "不明",
-      "date_end": "不明",
-      "date_note": "例年2月第2土曜・日曜の2日間開催。2027年（第50回）の正式日程は未発表",
-      "time_start": "不明",
-      "time_end": "不明",
-      "rain_policy": "不明",
-      "organizer": "上杉雪灯篭まつり実行委員会（0238-22-9607）",
-      "genre": [
-        "雪灯り",
-        "冬祭り"
-      ],
-      "scale": "その他",
-      "is_free": "不明",
-      "price": "不明",
-      "ticket_url": "",
-      "history_years": "不明",
-      "history_description": "上杉神社境内・松が岬公園一帯に雪灯篭が並び、夜にろうそくが灯される米沢の冬の祭り",
-      "food_stalls": "不明",
-      "crowd_level": "不明",
-      "visitors": "不明",
-      "access": "JR山形新幹線「米沢」駅からタクシー約10分（会場：上杉神社・松が岬公園一帯）",
-      "official_url": "",
-      "sns_accounts": {},
-      "video_url": "",
-      "sources": [
-        {
-          "url": "https://www.tohokukanko.jp/festivals/detail_1009598.html",
-          "site_name": "東北観光推進機構",
-          "is_official": true,
-          "retrieved_date": "2026-12-23"
-        },
-        {
-          "url": "https://watabi.org/articles/uesugi-snow-lantern-festival-2027",
-          "site_name": "watabi",
-          "is_official": false,
-          "retrieved_date": "2026-12-23"
-        },
-        {
-          "url": "https://rurubu.jp/andmore/spot/20000989",
-          "site_name": "るるぶ&more.",
-          "is_official": false,
-          "retrieved_date": "2026-12-23"
-        }
-      ],
-      "trust_level": "低",
-      "conflict_note": "",
-      "requires_check": false,
-      "diff_status": "UNCHANGED",
-      "updated_fields": []
-    },
-    {
       "id": "festival_1175",
       "name": "おとふけ十勝川白鳥まつり「彩凛華」",
       "alternate_names": [
@@ -71124,7 +71064,9 @@
       "name": "第50回上杉雪灯篭まつり",
       "alternate_names": [
         "上杉雪灯篭まつり",
-        "上杉雪灯籠まつり"
+        "上杉雪灯籠まつり",
+        "上杉雪燈籠まつり",
+        "第50回 上杉雪灯篭まつり"
       ],
       "similar_name_warning": false,
       "prefecture": "山形県",
@@ -71171,13 +71113,22 @@
           "site_name": "東北観光推進機構（旅東北）",
           "is_official": false,
           "retrieved_date": "2026-12-27"
+        },
+        {
+          "url": "https://rurubu.jp/andmore/spot/20000989",
+          "site_name": "るるぶ&more.",
+          "is_official": false,
+          "retrieved_date": "2026-12-23"
         }
       ],
       "trust_level": "中",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "UNCHANGED",
-      "updated_fields": []
+      "diff_status": "UPDATED",
+      "updated_fields": [
+        "sources",
+        "alternate_names"
+      ]
     },
     {
       "id": "festival_1184",
@@ -71524,6 +71475,61 @@
       ],
       "trust_level": "低",
       "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1191",
+      "name": "阿寒湖氷上フェスティバル ICE・愛す・阿寒「冬華美」",
+      "alternate_names": [
+        "阿寒湖氷上フェスティバル",
+        "阿寒湖ICE・愛す・阿寒「冬華美」",
+        "冬華美"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "北海道",
+      "city": "釧路市",
+      "date_start": "2027-02-01",
+      "date_end": "2027-02-28",
+      "date_note": "北海道公式観光サイトでは2027年2月1日〜2月28日。旅行会社特集では2月1日（月）〜3月15日（月）予定（3月は花火のみの期間を含む可能性）",
+      "time_start": "20:30",
+      "time_end": "不明",
+      "rain_policy": "不明",
+      "organizer": "不明（問い合わせ：阿寒観光協会まちづくり推進機構 0154-67-3200）",
+      "genre": [
+        "冬まつり",
+        "花火"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "結氷した阿寒湖の氷上特設会場で開かれる冬のフェスティバル。打ち上げ前にアイヌの人々による「炎のセレモニー」が行われ、夜はスターマインなどの花火が上がる。日中は「あいすランド阿寒」でスノーモービルなどの氷上アクティビティを体験できる。",
+      "food_stalls": "甘酒、わかさぎの天ぷらなど",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "道東自動車道足寄ICから車で約60分、たんちょう釧路空港から車で約80分",
+      "official_url": "https://ja.kushiro-lakeakan.com/things_to_do/1855/",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.visit-hokkaido.jp/event/detail_11028.html",
+          "site_name": "HOKKAIDO LOVE!（北海道公式観光サイト）",
+          "is_official": true,
+          "retrieved_date": "2026-12-31"
+        },
+        {
+          "url": "https://www.hankyu-travel.com/t/osa-d/hkd-winter/",
+          "site_name": "阪急交通社 北海道冬まつり特集",
+          "is_official": false,
+          "retrieved_date": "2026-12-31"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "⚠️ 矛盾：旅行会社（阪急交通社）特集では終了日を2027年3月15日（予定）と記載。北海道公式観光サイトでは2月28日",
       "requires_check": false,
       "diff_status": "NEW",
       "updated_fields": []
