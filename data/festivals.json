@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 12:10",
+  "last_updated": "2027-01-01 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -30835,14 +30835,8 @@
       "trust_level": "低",
       "conflict_note": "",
       "requires_check": false,
-      "diff_status": "UPDATED",
-      "updated_fields": [
-        "date_start",
-        "date_end",
-        "date_note",
-        "sources",
-        "trust_level"
-      ],
+      "diff_status": "UNCHANGED",
+      "updated_fields": [],
       "year_comparison": {
         "changed": false,
         "details": ""
@@ -71650,6 +71644,60 @@
       ],
       "trust_level": "低",
       "id": "festival_1193"
+    },
+    {
+      "id": "festival_1194",
+      "name": "柳原蛭子神社 十日えびす大祭",
+      "alternate_names": [
+        "柳原えびす",
+        "兵庫えびす 十日えびす"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "兵庫県",
+      "city": "神戸市兵庫区",
+      "date_start": "2027-01-09",
+      "date_end": "2027-01-11",
+      "date_note": "1月9日（土）宵えびす、10日（日）本えびす、11日（月・祝）残りえびす",
+      "time_start": "不明",
+      "time_end": "不明",
+      "rain_policy": "不明",
+      "organizer": "不明",
+      "genre": [
+        "神事",
+        "正月行事"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "神戸市兵庫区西柳原町の柳原蛭子神社で行われる十日えびす。兵庫駅から蛭子神社・大黒天福海寺周辺が参拝者で賑わう。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "JR神戸線「兵庫」駅から徒歩約3〜5分。駐車場なし",
+      "official_url": "https://www.hyogo-ebisu.com/",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.iwafu.com/en/events/1180993",
+          "site_name": "iwafu",
+          "is_official": false,
+          "retrieved_date": "2027-01-01"
+        },
+        {
+          "url": "https://www.nta.co.jp/kokunai/special/eventinfo/10650840.htm",
+          "site_name": "日本旅行 イベント情報",
+          "is_official": false,
+          "retrieved_date": "2027-01-01"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "NEW",
+      "updated_fields": []
     }
   ]
 }
