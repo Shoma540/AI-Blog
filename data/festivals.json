@@ -71650,55 +71650,6 @@
       ],
       "trust_level": "低",
       "id": "festival_1193"
-    },
-    {
-      "id": "festival_1194",
-      "name": "鷲尾愛宕神社 大節分祭",
-      "alternate_names": [
-        "愛宕神社 節分祭"
-      ],
-      "similar_name_warning": false,
-      "prefecture": "福岡県",
-      "city": "福岡市西区",
-      "date_start": "2027-02-03",
-      "date_end": "2027-02-03",
-      "date_note": "毎年2月3日。御神殿で「幸せ星まつり神事」の後、11:30から巫女による福豆まき。",
-      "time_start": "11:30",
-      "time_end": "不明",
-      "rain_policy": "不明",
-      "organizer": "鷲尾愛宕神社",
-      "genre": [
-        "神事",
-        "節分"
-      ],
-      "scale": "その他",
-      "is_free": true,
-      "price": "",
-      "ticket_url": "",
-      "history_years": null,
-      "history_description": "福岡市西区愛宕山に鎮座する鷲尾愛宕神社で毎年節分の日に行われる節分祭。厄除け・家内安全を祈る。",
-      "food_stalls": "不明",
-      "crowd_level": "不明",
-      "visitors": "不明",
-      "access": "福岡市地下鉄空港線「室見駅」から徒歩約15〜20分、西鉄バス「愛宕神社前」「愛宕下」から徒歩約10〜20分。駐車場あり",
-      "official_url": "https://washioatago-jinja.com",
-      "sns_accounts": {
-        "instagram": "https://www.instagram.com/washioatagojinja.official/"
-      },
-      "video_url": "",
-      "sources": [
-        {
-          "url": "https://www.crossroadfukuoka.jp/event/13573",
-          "site_name": "クロスロードふくおか（福岡県観光情報）",
-          "is_official": false,
-          "retrieved_date": "2027-01-01"
-        }
-      ],
-      "trust_level": "低",
-      "conflict_note": "",
-      "requires_check": false,
-      "diff_status": "NEW",
-      "updated_fields": []
     }
   ]
 }
