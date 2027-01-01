@@ -1259,6 +1259,18 @@
       "verify_after": "2027-01-03",
       "result": "",
       "commit": "afb116163b10a0307f3fddbf569d2c85d4d84a40"
+    },
+    {
+      "date": "2027-01-01 12:20",
+      "analysis": "GA4過去7日セッション0件でデータ不十分期が継続。verify_after到来のentryは無し（最短2027-01-02）。ticket_url は64件で判明しているが、カードに表示されずJSON-LDのoffersにしか出ていないため、有料観覧席のある祭りで購入先が閲覧者に分からない",
+      "action": "検証失敗のため見送り: 確認役の理由「横浜七夕祭り2026 の『チケット情報』リンク（eplus.jp/sf/detail/4562150001-P0030001）が404でリンク切れ」。（試行内容: festival_card_html() で ticket_url が http(s) 始まりかつ公式サイトと異なる場合に「🎫 チケット情報」リンク .card-ticket-link を公式サイトリンクの下に表示。再試行するなら、開催済み（date_end が過去）の祭りの ticket_url は表示しない等、古いチケットURLを除外すること。l-tike.com・7ticket.jp・rockinstarcarnival.jp も応答なし/403で未確認）",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "チケット購入先がカードで分かることで有料観覧席のある祭りの利便性が上がり、外部リンクのクリックと再訪が増える",
+      "verify_after": "",
+      "result": "見送り（未push）",
+      "commit": ""
     }
   ]
 }
