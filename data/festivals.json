@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 18:03",
+  "last_updated": "2027-01-02 12:04",
   "festivals": [
     {
       "id": "festival_001",
@@ -71695,6 +71695,59 @@
       ],
       "trust_level": "中",
       "conflict_note": "",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1195",
+      "name": "青梅だるま市",
+      "alternate_names": [
+        "青梅のだるま市"
+      ],
+      "similar_name_warning": false,
+      "prefecture": "東京都",
+      "city": "青梅市",
+      "date_start": "2027-01-12",
+      "date_end": "2027-01-12",
+      "date_note": "毎年1月12日に開催（2027年は火曜日）",
+      "time_start": "13:30",
+      "time_end": "20:00",
+      "rain_policy": "荒天中止・延期なし（公式）",
+      "organizer": "青梅だるま市保存会",
+      "genre": [
+        "縁日",
+        "正月行事"
+      ],
+      "scale": "その他",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "六斎市を起源とし、正月の松の内を避けて年明け最初の市が1月12日に開かれるようになった。だるまが並ぶようになったのは約190年前とされ、養蚕とも関わりがあるとされる。",
+      "food_stalls": "露店217店（うちだるま店33店）",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "JR青梅線「青梅」駅前の旧青梅街道（住江町交差点〜S&Dたまぐーセンター交差点）。13:00〜21:00交通規制のため車での来場は控えるよう案内あり",
+      "official_url": "https://www.omekanko.gr.jp/event/5064/",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://www.omekanko.gr.jp/event/5064/",
+          "site_name": "おうめ観光ガイド（青梅市観光協会）",
+          "is_official": true,
+          "retrieved_date": "2027-01-02"
+        },
+        {
+          "url": "https://matcha-jp.com/jp/28040",
+          "site_name": "MATCHA",
+          "is_official": false,
+          "retrieved_date": "2027-01-02"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "⚠️ 矛盾：一部記事に「荒天でも中止・延期なし」との記載あり（公式は「荒天中止・延期なし」）",
       "requires_check": false,
       "diff_status": "NEW",
       "updated_fields": []
