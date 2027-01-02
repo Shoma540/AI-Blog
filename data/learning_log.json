@@ -1295,6 +1295,18 @@
       "verify_after": "2027-01-05",
       "result": "",
       "commit": "a1deee486a7efac520c4566b2213c309abbffb85"
+    },
+    {
+      "date": "2027-01-02 18:05",
+      "analysis": "GA4過去7日セッション0件・ページ0件でデータ不十分期（週50未満）。祭り情報は日程・アクセス等を紙に印刷して持ち歩く用途も想定されるが、印刷用スタイルが無く、赤いナビ・大きなイメージ画像・カードの影がそのまま印刷されインクと紙を浪費し、カードがページ境界で分断される",
+      "action": "scripts/generate_html.py の COMMON_CSS 末尾（ダークモードブロックの後）に @media print ブロックを追加。印刷時のみ nav・スキップリンク・カード画像を非表示、白地黒文字、カードグリッドを縦並び、各カードに枠線と break-inside: avoid、content-visibility を visible にして全カードを印刷対象にした。画面表示は変更なし（全63ページ共通）",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "印刷・PDF保存したときに読みやすくなり、祭りページを保存・共有する人が増えて再訪・直接流入（direct）がわずかに増える",
+      "verify_after": "2027-01-05",
+      "result": "",
+      "commit": "867f100096caab8a04ea5d2df44fc315bd7aa99f"
     }
   ]
 }
