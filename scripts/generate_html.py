@@ -224,6 +224,10 @@ nav a:hover, nav a.active, nav a[aria-current="page"] {
   font-size: 0.78rem;
   color: #666;
 }
+.card-sources {
+  font-size: 0.78rem;
+  color: #666;
+}
 .card-alt {
   margin: -0.2rem 0 0;
   font-size: 0.78rem;
@@ -525,6 +529,7 @@ button:focus-visible,
   .card-crowd { color: #b8b0a4; }
   .card-conflict { color: #e8b86a; }
   .card-organizer { color: #b8b0a4; }
+  .card-sources { color: #b8b0a4; }
   .card-similar { color: #b8b0a4; }
   .badge-genre { background: #4a2e2a; color: #ff8a75; }
   .badge-trust-高 { background: #1e3a20; color: #7bc97e; }
@@ -791,6 +796,21 @@ def festival_card_html(f, img_path_prefix="", index=None):
             if len(cf_text) > 60:
                 cf_text = cf_text[:60] + '…'
             conflict_html = f'<div class="card-conflict"><span aria-hidden="true">⚠️</span> 矛盾：{esc(cf_text)}</div>'
+    # 信頼度の根拠として、確認した情報源（http(s)のURLがあるもの・URL重複除外）の件数を表示する
+    src_urls = set()
+    src_official = set()
+    for src in (f.get('sources') or []):
+        if isinstance(src, dict):
+            u = src.get('url')
+            if isinstance(u, str) and u.strip().startswith(('http://', 'https://')):
+                u = u.strip()
+                src_urls.add(u)
+                if src.get('is_official') is True:
+                    src_official.add(u)
+    sources_html = ''
+    if src_urls:
+        official_part = f'（うち公式{len(src_official)}件）' if src_official else ''
+        sources_html = f'<div class="card-sources"><span aria-hidden="true">🔎</span> 情報源：{len(src_urls)}件{official_part}</div>'
     img_url = get_image_url(f)
     img_attrs = 'loading="eager" fetchpriority="high" decoding="async"' if index == 0 else 'loading="lazy" decoding="async"'
     # カード画像は祭り本体の写真ではなくジャンル別の共通イラストのため、直後の見出し（祭り名）の重複読み上げを避け、
@@ -841,6 +861,7 @@ def festival_card_html(f, img_path_prefix="", index=None):
     {food_html}
     {crowd_html}
     {conflict_html}
+    {sources_html}
     <div class="card-badges">
       {genre_badges}
       {free_badge}{heritage_badge}
