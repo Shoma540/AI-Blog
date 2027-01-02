@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 12:04",
+  "last_updated": "2027-01-02 18:03",
   "festivals": [
     {
       "id": "festival_001",
@@ -71748,6 +71748,60 @@
       ],
       "trust_level": "中",
       "conflict_note": "⚠️ 矛盾：一部記事に「荒天でも中止・延期なし」との記載あり（公式は「荒天中止・延期なし」）",
+      "requires_check": false,
+      "diff_status": "UNCHANGED",
+      "updated_fields": []
+    },
+    {
+      "id": "festival_1196",
+      "name": "左義長まつり（日牟禮八幡宮）",
+      "alternate_names": [
+        "近江八幡左義長まつり",
+        "左義長祭"
+      ],
+      "similar_name_warning": true,
+      "prefecture": "滋賀県",
+      "city": "近江八幡市",
+      "date_start": "2027-03-13",
+      "date_end": "2027-03-14",
+      "date_note": "毎年3月14・15日に近い土・日。前日3月12日（金）に御鬮祭・左義長清祓式。13日は渡御（13:30頃出発）、14日は自由練り歩き・奉火（20:00に5基一斉奉火、最終22:40）",
+      "time_start": "13:00",
+      "time_end": "22:40",
+      "rain_policy": "不明",
+      "organizer": "日牟禮八幡宮（各奉納町）",
+      "genre": [
+        "火祭り",
+        "山車"
+      ],
+      "scale": "県指定",
+      "is_free": true,
+      "price": "",
+      "ticket_url": "",
+      "history_years": null,
+      "history_description": "左義長は中国伝来の正月行事。安土城下の左義長に織田信長が参加した記録が『信長記』に残り、八幡城下町を開いた安土の商人らが厄除・火防を願い日牟禮八幡宮に奉納したと伝わる。1991年滋賀県無形民俗文化財指定、1992年国の選択無形民俗文化財に選択。",
+      "food_stalls": "不明",
+      "crowd_level": "不明",
+      "visitors": "不明",
+      "access": "JR近江八幡駅北口からバス（長命寺・船木方面）「小幡町資料館前」下車。駅から徒歩約30分。期間中は旧市街で交通規制あり",
+      "official_url": "https://himure.jp/event/sagicho/",
+      "sns_accounts": {},
+      "video_url": "",
+      "sources": [
+        {
+          "url": "https://himure.jp/event/sagicho/",
+          "site_name": "日牟禮八幡宮",
+          "is_official": true,
+          "retrieved_date": "2027-01-02"
+        },
+        {
+          "url": "https://todolist-japan.com/zh/omihachiman-sagicho-festival/",
+          "site_name": "todolist-japan",
+          "is_official": false,
+          "retrieved_date": "2027-01-02"
+        }
+      ],
+      "trust_level": "中",
+      "conflict_note": "",
       "requires_check": false,
       "diff_status": "NEW",
       "updated_fields": []
