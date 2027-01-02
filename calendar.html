@@ -550,6 +550,24 @@ button:focus-visible,
   .geo-pref { background: #2a2521; border-color: #4a4238; color: #b8b0a4; }
   .skip-link { background: #2a2521; color: #ff8a75; }
 }
+
+/* 印刷時：ナビ・スキップリンク・画像を省き、白地に黒文字でカードを途中で切らずに印刷する */
+@media print {
+  body { background: #fff !important; color: #000 !important; }
+  nav, .skip-link { display: none !important; }
+  .card-img { display: none !important; }
+  .card-grid { display: block !important; }
+  .festival-card {
+    background: #fff !important; color: #000 !important;
+    box-shadow: none !important; border: 1px solid #999;
+    margin-bottom: 0.6rem; break-inside: avoid; page-break-inside: avoid;
+    content-visibility: visible !important;
+  }
+  .festival-card:hover { transform: none !important; }
+  .card-name, .card-location, .card-time, .card-alt, .card-rain, .card-price,
+  .card-history, .card-visitors, .card-access, .card-food, .card-crowd,
+  .card-conflict, .card-organizer, .card-sources, .card-similar { color: #000 !important; }
+}
 </style>
   <script>
 function showMonth(m) {
