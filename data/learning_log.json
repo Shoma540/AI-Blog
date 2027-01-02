@@ -1283,6 +1283,18 @@
       "verify_after": "",
       "result": "見送り（未push）",
       "commit": ""
+    },
+    {
+      "date": "2027-01-02 12:06",
+      "analysis": "GA4過去7日セッション0件・ページ0件でデータ不十分期（週50未満）。カードには信頼度バッジがあるが、その根拠（何件の情報源を確認したか・公式情報を含むか）が読者に見えず、情報の確からしさを判断しにくい",
+      "action": "scripts/generate_html.py の festival_card_html() で、sources のうち http(s) 始まりのURL（重複除外）の件数と、is_official が true の件数を数え、矛盾表示の下（バッジの直前）に「🔎 情報源：N件（うち公式M件）」を小さく表示する .card-sources（ライト・ダーク）を追加した。リンクは出さず件数のみ。URLが1件もない場合は非表示",
+      "target_files": [
+        "scripts/generate_html.py"
+      ],
+      "hypothesis": "信頼度の根拠が見えることで情報への信頼感が上がり、都道府県・月別ページの滞在時間・回遊（ページ/セッション）がわずかに改善し、直帰率が下がる",
+      "verify_after": "2027-01-05",
+      "result": "",
+      "commit": "a1deee486a7efac520c4566b2213c309abbffb85"
     }
   ]
 }
